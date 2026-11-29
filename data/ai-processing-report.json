@@ -1,728 +1,818 @@
 {
-  "updated_at": "2026-11-28T04:09:28.075Z",
+  "updated_at": "2026-11-28T21:03:34.204Z",
   "model": "gemini-3.5-flash-lite",
   "processed": [
     {
-      "id": "f9fe2b41-f714-4877-89d0-fbc2482c8ab8",
-      "title": "Partido Liberal Democrático do Japão propõe benefício de 10 milhões de ienes para o terceiro filho",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Japan LDP population strategy child benefit",
-        "images": [
-          {
-            "anchor": "Proposta de Benefício Financeiro",
-            "query_en": "Liberal Democratic Party Japan building Tokyo"
-          },
-          {
-            "anchor": "Medidas Fiscais e Nova Agência Governamental",
-            "query_en": "Japanese government meeting room Tokyo"
-          },
-          {
-            "anchor": "Declarações Oficiais",
-            "query_en": "Hakubun Shimomura politician Japan"
-          }
-        ]
-      }
+      "id": "5d5a1056-2bdb-4a59-9140-3cf83ace71a9",
+      "title": "Through the Lens: Taiwan's democratic spectacle",
+      "status": "error",
+      "error": "Categoria inválida retornada pelo Gemini: Política"
     },
     {
-      "id": "794dcf82-5da0-42db-8085-8e3fd24e492e",
-      "title": "Dois corpos são encontrados em encosta de montanha em Miyagi durante buscas por garota desaparecida de Yokohama",
-      "category": "Segurança",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Japan police investigation Miyagi bodies found Yokohama missing girl",
-        "images": [
-          {
-            "anchor": "Descoberta em Miyagi",
-            "query_en": "Miyagi mountainside Japan landscape"
-          },
-          {
-            "anchor": "Conexão com o caso de Yokohama",
-            "query_en": "Japanese police crime scene investigation"
-          },
-          {
-            "anchor": "Próximos passos da investigação",
-            "query_en": "Japan police press conference investigation"
-          }
-        ]
-      }
-    },
-    {
-      "id": "0c8fa4a5-7d28-4553-a613-312e595c775e",
-      "title": "Ilia Malinin quebra recorde mundial de programa curto de Nathan Chen no Troféu NHK",
-      "category": "Games",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Ilia Malinin breaks world record NHK Trophy short program",
-        "images": [
-          {
-            "anchor": "A Quebra do Recorde no Troféu NHK",
-            "query_en": "Ilia Malinin figure skating NHK Trophy"
-          },
-          {
-            "anchor": "Destaques da Competição Feminina",
-            "query_en": "Mone Chiba figure skating short program"
-          }
-        ]
-      }
-    },
-    {
-      "id": "a2251058-1fd5-49f0-a9f0-d9f67aa9991e",
-      "title": "Taiwan vai às urnas em eleições locais acirradas enquanto a China observa",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Taiwan local elections China vote",
-        "images": [
-          {
-            "anchor": "O cenário das eleições locais em Taiwan",
-            "query_en": "Taiwan voters election polls"
-          },
-          {
-            "anchor": "Eleitores aptos",
-            "query_en": "Taiwan citizens voting local elections"
-          }
-        ]
-      }
-    },
-    {
-      "id": "ff2f6769-5b80-4798-81f2-cae0ee9b034c",
-      "title": "Filho de líder do Hamas sobrevive a ataque aéreo israelense, afirma grupo militante",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Izzeldeen al-Hayya Israeli strike Hamas",
-        "images": [
-          {
-            "anchor": "O Ataque e a Sobrevivência",
-            "query_en": "Israeli airstrike damage Middle East conflict"
-          },
-          {
-            "anchor": "Feridos na Ação Militar",
-            "query_en": "Medical emergency aftermath conflict zone"
-          }
-        ]
-      }
-    },
-    {
-      "id": "11bfd5a5-05da-4ad6-8cae-c1af9ae36e6a",
-      "title": "OpenAI acusa Apple de pressionar fornecedores e reter talentos",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "OpenAI vs Apple lawsuit trade secrets suppliers",
-        "images": [
-          {
-            "anchor": "A escalada do conflito judicial entre gigantes",
-            "query_en": "San Jose federal courthouse California"
-          },
-          {
-            "anchor": "Acusações de roubo de segredos comerciais",
-            "query_en": "OpenAI logo office building"
-          },
-          {
-            "anchor": "O impacto nos planos de hardware",
-            "query_en": "Apple iPhone logo store"
-          }
-        ]
-      }
-    },
-    {
-      "id": "c24e78e2-a408-4dfd-bf09-ddd036880f7a",
-      "title": "Forças armadas dos Estados Unidos disparam contra navio que violou bloqueio ao Irã",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "US military CENTCOM ship blockade Gulf of Oman",
-        "images": [
-          {
-            "anchor": "Operação militar no Golfo de Omã",
-            "query_en": "US military aircraft Gulf of Oman"
-          },
-          {
-            "anchor": "O ataque com munições de precisão",
-            "query_en": "US CENTCOM precision munitions military"
-          },
-          {
-            "anchor": "Situação da tripulação e dados da embarcação",
-            "query_en": "cargo ship commercial ocean"
-          }
-        ]
-      }
-    },
-    {
-      "id": "e0b6c552-39fd-4739-8645-e070eef25710",
-      "title": "México e Estados Unidos intensificam cooperação contra cartéis de drogas sob pressão de Trump",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Mexico US cartels intelligence operation Fausto Isidro Meza",
-        "images": [
-          {
-            "anchor": "A Nova Abordagem na Segurança do México",
-            "query_en": "Mexico city security forces helicopters"
-          },
-          {
-            "anchor": "Ruptura com a Política Anterior",
-            "query_en": "Claudia Sheinbaum Mexico president press conference"
-          }
-        ]
-      }
-    },
-    {
-      "id": "f07420b0-daa1-4d67-bb8e-5d41cba1ca45",
-      "title": "Hackers invadem plataforma de computação Cloud One da Força Aérea dos Estados Unidos",
-      "category": "Segurança",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "US Air Force Cloud One hack cyber attack",
-        "images": [
-          {
-            "anchor": "A Invasão na Plataforma Cloud One",
-            "query_en": "US Air Force cyber security operations center"
-          },
-          {
-            "anchor": "Limitações de Informação e Resposta Oficial",
-            "query_en": "Pentagon press briefing room Washington"
-          },
-          {
-            "anchor": "Plataforma afetada: Cloud One, o principal ambiente de computação em nuvem da Força Aérea.",
-            "query_en": "cloud computing server room security"
-          }
-        ]
-      }
-    },
-    {
-      "id": "b911b37a-66b0-4651-9ebf-44c7deff2a92",
-      "title": "Frota militar russa com destino à Líbia retorna após naufrágio de navio de guerra",
-      "category": "Segurança",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Russian navy ship Libya drone attack Ukrainian maritime drones",
-        "images": [
-          {
-            "anchor": "Mudança de rota no Mediterrâneo",
-            "query_en": "Mediterranean Sea cargo ship naval vessel"
-          },
-          {
-            "anchor": "Acompanhamento e escolta",
-            "query_en": "Russian navy frigate at sea"
-          }
-        ]
-      }
-    },
-    {
-      "id": "de61ac1c-a741-42ce-8093-724b8e90ed04",
-      "title": "Ações da Hitachi estagnam enquanto investidores buscam histórias de crescimento mais recentes",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Hitachi shares business strategy market growth",
-        "images": [
-          {
-            "anchor": "O Desafio da Estagnação e o Fator de Diferenciação",
-            "query_en": "Hitachi corporate office building Tokyo"
-          },
-          {
-            "anchor": "Movimentos Recentes de Mercado",
-            "query_en": "Hitachi train rail infrastructure system"
-          },
-          {
-            "anchor": "Desaceleração das ações após fortes ganhos acumulados ao longo do ano de 2025.",
-            "query_en": "Tokyo Stock Exchange trading floor display"
-          },
-          {
-            "anchor": "Perda de novidade da narrativa focada em reestruturação corporativa e avanço na área de TI.",
-            "query_en": "business analytics charts market growth decline"
-          },
-          {
-            "anchor": "Busca contínua por analistas de um elemento diferenciador para destacar a empresa globalmente.",
-            "query_en": "financial analysts meeting business presentation"
-          },
-          {
-            "anchor": "Manutenção de portfólio diversificado em infraestrutura, transportes e soluções digitais.",
-            "query_en": "Hitachi digital infrastructure power grid technology"
-          }
-        ]
-      }
-    },
-    {
-      "id": "519425b4-106b-47b6-bec9-3944ea7e3e68",
-      "title": "Eleição estadual na Austrália serve de teste crucial para a disputa federal",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Australian state election Victoria voting politics",
-        "images": [
-          {
-            "anchor": "O cenário eleitoral em Victoria",
-            "query_en": "Ben Carroll Victorian Premier campaigning Melbourne"
-          },
-          {
-            "anchor": "O avanço de forças políticas alternativas",
-            "query_en": "Australian One Nation party election voters"
-          }
-        ]
-      }
-    },
-    {
-      "id": "e2663643-1552-4d08-af2c-e671caff1ead",
-      "title": "Casa de chá centenária em Hong Kong inova o yum cha após o anoitecer",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Hong Kong centenarian teahouse yum cha nightclub Cantopop",
-        "images": [
-          {
-            "anchor": "Uma nova roupagem para o tradicional yum cha",
-            "query_en": "Traditional Hong Kong teahouse interior dim sum"
-          },
-          {
-            "anchor": "Entretenimento e atrativos noturnos",
-            "query_en": "Hong Kong nightlife Cantopop music event"
-          },
-          {
-            "anchor": "Cantopop",
-            "query_en": "Cantopop live music performance in Hong Kong"
-          },
-          {
-            "anchor": "Transmissões de esportes",
-            "query_en": "Sports screening event in Hong Kong venue"
-          },
-          {
-            "anchor": "Petiscos e bebidas noturnas",
-            "query_en": "Late night dim sum and drinks Hong Kong"
-          }
-        ]
-      }
-    },
-    {
-      "id": "bfecb1bb-a371-435f-8071-b079c5dfbb6e",
-      "title": "O Japão olha para o espaço em busca de segurança com atualização na força de defesa",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Japan aerospace defense force space satellite",
-        "images": [
-          {
-            "anchor": "A expansão das capacidades orbitais e o contexto estratégico",
-            "query_en": "Japan satellite jamming detection system aerospace defense"
-          },
-          {
-            "anchor": "Implicações para a indústria e parcerias",
-            "query_en": "Japan Air Self Defense Force space operations"
-          }
-        ]
-      }
-    },
-    {
-      "id": "bb004693-d6ad-48cc-958a-70a6184db6b3",
-      "title": "Taiwan votes for thousands of officials with all eyes on Taipei mayor races",
+      "id": "f1cca353-e63b-497e-be43-74fa70252e42",
+      "title": "Taiwan's KMT holds Taipei mayorships, suffers shock defeat in central city",
       "status": "error",
       "error": "Categoria inválida retornada pelo Gemini: Politica"
     },
     {
-      "id": "de265485-5c63-4daa-91cb-490339307a67",
-      "title": "Como transformar apresentações do PowerPoint em vídeos com narração usando o Google Vids",
-      "category": "Computadores",
+      "id": "32972d09-c032-4726-81f9-b97dc9dbf5fc",
+      "title": "Mitsubishi Corp. fecha acordo de tungstênio no Uzbequistão para fugir de riscos da China",
+      "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Google Vids tutorial how to make videos from presentations",
+        "video_query_en": "Mitsubishi Corp Uzbekistan tungsten supply chain rare metals",
         "images": [
           {
-            "anchor": "O desafio da criação de vídeos corporativos",
-            "query_en": "business presentation meeting office"
+            "anchor": "O contexto das restrições chinesas",
+            "query_en": "tungsten metal raw material industrial manufacturing"
           },
           {
-            "anchor": "A proposta do Google Vids",
-            "query_en": "Google workspace application interface"
-          },
-          {
-            "anchor": "Aproveitamento de slides",
-            "query_en": "powerpoint slides on laptop screen"
+            "anchor": "A estratégia de diversificação na Ásia Central",
+            "query_en": "Uzbekistan landscape industry mining economy"
           }
         ]
       }
     },
     {
-      "id": "431da4c8-8826-4d01-b8fb-dff1d99d2bf1",
-      "title": "3COINS lança bolsa \"縦長サコッシュ\" (Vertical Sacoche) por 880 ienes com foco em praticidade e smartphones grandes",
-      "category": "Smartphones",
+      "id": "2d12be7e-a57a-4b96-906e-b3c38a51acfe",
+      "title": "Workman, varejista japonesa, planeja abrir 30 lojas em Taiwan até 2030 em sua primeira expansão internacional",
+      "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "3COINS vertical sacoche review smartphone bag",
+        "video_query_en": "Workman store Japan clothing",
         "images": [
           {
-            "anchor": "Design e Especificações do Acessório",
-            "query_en": "3COINS vertical sacoche bag product"
+            "anchor": "A expansão internacional da Workman",
+            "query_en": "Workman store exterior Japan"
           },
           {
-            "anchor": "Foco na Proteção e Praticidade",
-            "query_en": "water repellent fabric sacoche bag smartphone"
+            "anchor": "Foco na marca Workman Colors",
+            "query_en": "Workman Colors apparel store"
+          },
+          {
+            "anchor": "Planos futuros para o Sudeste Asiático",
+            "query_en": "Workman functional clothing Japan"
           }
         ]
       }
     },
     {
-      "id": "c08275ed-3a69-4b72-8616-90d25520056a",
-      "title": "DoCoMo revela ranking de vendas de outubro de 2026: iPhone 18 Pro assume a liderança",
-      "category": "Smartphones",
+      "id": "4e627582-7485-4d48-9e80-241f05c04db2",
+      "title": "Quem mais se beneficia do acordo petroleiro entre Singapura e Arábia Saudita?",
+      "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "DoCoMo smartphone sales ranking iPhone 18 Pro Xperia 10 VIII",
+        "video_query_en": "Singapore Saudi oil deal energy security",
         "images": [
           {
-            "anchor": "iPhone 18 Pro assume o topo do ranking",
-            "query_en": "iPhone 18 Pro smartphone"
+            "anchor": "## O contexto do acordo energético",
+            "query_en": "Jurong Rock Caverns Singapore oil storage"
           },
           {
-            "anchor": "iPhone 17 cai para a segunda posição",
-            "query_en": "Apple iPhone 17"
+            "anchor": "## Interrogações sobre a segurança em momentos de crise",
+            "query_en": "Singapore oil refinery industry skyline"
           },
           {
-            "anchor": "Estreias do Xperia 10 VIII e do moto g37",
-            "query_en": "Sony Xperia 10 smartphone"
+            "anchor": "## Perspectivas para o mercado asiático de energia",
+            "query_en": "oil tankers sea Asia energy market"
+          },
+          {
+            "anchor": "- Acordo de petróleo entre Singapura e Arábia Saudita examinado por analistas do setor.",
+            "query_en": "oil barrel commodity market trading floor"
           }
         ]
       }
     },
     {
-      "id": "3de089bf-79df-41c7-b612-032f0c929b1a",
-      "title": "iPad Air M4 de 11 polegadas e 128 GB está em promoção com 10% de desconto na Amazon",
-      "category": "Smartphones",
+      "id": "6d2652a6-87bb-4be1-bdc3-1a2b4c589dc5",
+      "title": "Aumento de crimes cibernéticos na Índia expõe perigos de deepfakes e stalking",
+      "category": "Segurança",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Apple iPad Air M4 review and features",
+        "video_query_en": "deepfakes cybercrime online abuse investigation India",
         "images": [
           {
-            "anchor": "Especificações e recursos do modelo em promoção",
-            "query_en": "Apple iPad Air M4 11 inch display"
+            "anchor": "## Dados Nacionais e Estatísticas Oficiais",
+            "query_en": "cybercrime investigation digital security police computer screen"
           },
           {
-            "anchor": "- Chip M4: O processador garante alto desempenho computacional e suporte avançado para fluxos de trabalho exigentes.",
-            "query_en": "Apple M4 chip processor motherboard"
+            "anchor": "## Casos Reais de Manipulação e Extorsão",
+            "query_en": "artificial intelligence deepfake warning technology threat"
           },
           {
-            "anchor": "- Tela Liquid Retina de 11 polegadas: Oferece alta definição de imagem, cores precisas e excelente nitidez para consumo de mídia e criação de conteúdo.",
-            "query_en": "Liquid Retina display tablet screen"
+            "anchor": "## O Impacto de Relacionamentos Rompidos",
+            "query_en": "smartphone privacy security breach online stalking"
           },
           {
-            "anchor": "- Conectividade Wi-Fi 7: Permite taxas de transferência de dados mais rápidas e estáveis em redes sem fio compatíveis.",
-            "query_en": "Wi-Fi 7 router wireless technology"
+            "anchor": "## Dados da Linha de Apoio Meri Trustline",
+            "query_en": "helpline support center cyberbullying assistance safety"
           },
           {
-            "anchor": "- Capacidade de 128 GB: Espaço inicial ideal para aplicativos, documentos e arquivos multimídia do dia a dia.",
-            "query_en": "internal storage chips flash memory"
+            "anchor": "## Tipos de Danos e Motivações dos Agressores",
+            "query_en": "cyber harassment anonymous hacker computer monitor"
+          },
+          {
+            "anchor": "## Desafios Tecnológicos e Limitações Legais",
+            "query_en": "legal law enforcement digital court cyber crime law"
           }
         ]
       }
     },
     {
-      "id": "7d2a6a7d-64c4-429c-901b-0ec8157438de",
-      "title": "Testando o cabo de alça de mão de 330 ienes do Daiso: uma alternativa engenhosa para o dia a dia",
-      "category": "Smartphones",
+      "id": "87eb5c46-3c1d-4b73-8650-5bd788554596",
+      "title": "ADAC critica altos preços de recarga em eletropostos rápidos",
+      "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Daiso USB Type-C hand strap cable review",
+        "video_query_en": "ADAC electric vehicle charging prices fast chargers study",
         "images": [
           {
-            "anchor": "O conceito do cabo de alça de mão do Daiso",
-            "query_en": "Daiso store interior Japan"
+            "anchor": "O panorama dos custos de recarga",
+            "query_en": "electric vehicle fast charging station ADAC"
           },
           {
-            "anchor": "Preço acessível de 330 ienes, tornando-o uma opção económica para experimentação.",
-            "query_en": "Japanese 100 yen shop products"
+            "anchor": "Sobrecusto nas estações rápidas",
+            "query_en": "EV fast charger power station cable plug"
           },
           {
-            "anchor": "Design de dupla função que atua como alça de transporte e como cabo de carregamento.",
-            "query_en": "USB Type C cable strap"
+            "anchor": "Variação tarifária entre diferentes operadores de recarga rápida",
+            "query_en": "electric car charging price display screen"
           },
           {
-            "anchor": "Conectividade USB Type-C compatível com diversos smartphones modernos.",
-            "query_en": "USB Type C connector smartphone"
-          },
-          {
-            "anchor": "Usabilidade no smartphone e testes de carregamento",
-            "query_en": "smartphone hand strap accessory"
-          },
-          {
-            "anchor": "A alça proporciona maior firmeza ao segurar o dispositivo em movimento.",
-            "query_en": "person holding smartphone with strap"
-          },
-          {
-            "anchor": "O carregamento via USB Type-C mostrou-se funcional nos testes realizados com o smartphone.",
-            "query_en": "charging smartphone with cable"
-          },
-          {
-            "anchor": "A estrutura do cabo equilibra flexibilidade e resistência para suportar o uso diário no pulso.",
-            "query_en": "wrist strap mobile phone"
-          },
-          {
-            "anchor": "Arranjos práticos para o quotidiano",
-            "query_en": "backpack accessory cable management"
-          },
-          {
-            "anchor": "Fixação em malas para garantir que o cabo esteja sempre acessível.",
-            "query_en": "bag zipper strap accessory"
-          },
-          {
-            "anchor": "Redução significativa do tempo gasto a procurar cabos emaranhados.",
-            "query_en": "organized cables inside bag"
-          },
-          {
-            "anchor": "Adaptação do acessório como um item multifuncional de transporte e energia.",
-            "query_en": "portable charging cable EDC"
+            "anchor": "Repercussão no mercado de mobilidade elétrica",
+            "query_en": "electric mobility vehicles charging infrastructure street"
           }
         ]
       }
     },
     {
-      "id": "25adaa90-e3a1-4528-9390-d1d5d484cf0a",
-      "title": "Smartphone POCO F9 Ultra com bateria de 8050mAh e tela de 185Hz entra em oferta na Amazon",
-      "category": "Smartphones",
+      "id": "bae5c8b9-3be6-4e87-a401-95f400fdb7c3",
+      "title": "Oportunidades de Trabalho em TI: Foco em SAP, Análise de Dados e Administração de Sistemas",
+      "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "POCO F9 Ultra review gaming battery 185Hz",
+        "video_query_en": "SAP data analysis and system administration IT jobs",
         "images": [
           {
-            "anchor": "Oportunidade no comércio eletrônico com a Black Friday",
-            "query_en": "Amazon Black Friday shopping package delivery"
+            "anchor": "Oportunidades em Sistemas Corporativos e SAP",
+            "query_en": "SAP software interface dashboard data"
           },
           {
-            "anchor": "Especificações técnicas e foco em jogos",
-            "query_en": "POCO smartphone gaming display"
+            "anchor": "Administração de Bancos de Dados e Infraestrutura",
+            "query_en": "IT server room database administration"
           },
           {
-            "anchor": "Condições de preço e desconto aplicado",
-            "query_en": "smartphone price discount sale tag"
+            "anchor": "Otimização de aplicações e processos em ambientes SAP",
+            "query_en": "SAP application optimization meeting"
+          },
+          {
+            "anchor": "Estruturação, gerenciamento e segurança de bancos de dados",
+            "query_en": "Database security analytics monitor"
+          },
+          {
+            "anchor": "Suporte técnico e supervisão contínua de sistemas de TI",
+            "query_en": "IT system administration support desk"
           }
         ]
       }
     },
     {
-      "id": "ff9212a5-c188-4309-8eee-4200b6b737d2",
-      "title": "Amazon Black Friday traz descontos em monitores gamer ASUS de 31,5 e 34 polegadas",
+      "id": "6e0dae84-4776-4e47-b103-dbf05c1aef7a",
+      "title": "Por que a sequência de créditos de Zelda: Ocarina of Time continua sendo a melhor da Nintendo",
       "category": "Games",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "ASUS ROG Strix XG32UCG gaming monitor review",
+        "video_query_en": "Zelda Ocarina of Time credits sequence",
         "images": [
           {
-            "anchor": "ROG Strix XG32UCG",
-            "query_en": "ASUS ROG Strix XG32UCG gaming monitor"
+            "anchor": "A jornada de volta a Hyrule",
+            "query_en": "Zelda Ocarina of Time Link Master Sword"
           },
           {
-            "anchor": "TUF Gaming VG34WQL5A",
-            "query_en": "ASUS TUF Gaming VG34WQL5A curved monitor"
+            "anchor": "A festa no rancho e o peso das perdas",
+            "query_en": "Lon Lon Ranch Ocarina of Time party"
+          },
+          {
+            "anchor": "Os Sábios e o encerramento da jornada",
+            "query_en": "Zelda Ocarina of Time Sages Death Mountain"
+          },
+          {
+            "anchor": "O toque final e o legado da Nintendo",
+            "query_en": "Zelda Ocarina of Time Child Link Zelda meeting"
           }
         ]
       }
     },
     {
-      "id": "551b55b2-114f-4626-9427-6a02d96e20a1",
-      "title": "Monitor portátil OLED de 16 polegadas da ASUS ganha super desconto na Amazon",
-      "category": "Computadores",
+      "id": "cb8e5bee-8ad1-4f85-81fe-5b9ca6b28920",
+      "title": "Guia de Preparação: Como Lidar com Falhas e Quedas de Sistemas no Cotidiano",
+      "category": "Segurança",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "ASUS portable monitor review OLED MQ16FC-J",
+        "video_query_en": "emergency preparedness guide for power outages and tech disruptions",
         "images": [
           {
-            "anchor": "ASUS MQ16FC-J",
-            "query_en": "ASUS MQ16FC-J portable monitor"
+            "anchor": "O que fazer em casos de falhas de internet, celular e sites",
+            "query_en": "internet outage downdetector digital screen"
           },
           {
-            "anchor": "ASUS MB169CK-J",
-            "query_en": "ASUS MB169CK-J portable monitor"
+            "anchor": "Como se preparar para blecautes de energia",
+            "query_en": "portable power station emergency battery generator"
+          },
+          {
+            "anchor": "Cuidados com interrupções em água, esgoto e gás",
+            "query_en": "home emergency water supply preparation"
+          },
+          {
+            "anchor": "Recomendações gerais e suprimentos essenciais",
+            "query_en": "emergency preparedness kit supplies food water"
           }
         ]
       }
     },
     {
-      "id": "d476cc30-f409-4c10-830a-daec3e19eb4b",
-      "title": "Monitor profissional OLED ASUS ProArt ganha desconto de 23 mil ienes na Amazon",
-      "category": "Computadores",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "ASUS ProArt PA279CDV-J OLED monitor review",
-        "images": [
-          {
-            "anchor": "ASUS ProArt PA279CDV-J em destaque",
-            "query_en": "ASUS ProArt PA279CDV-J OLED monitor"
-          },
-          {
-            "anchor": "Conectividade e ergonomia do modelo principal",
-            "query_en": "ASUS ProArt monitor stand and ports"
-          },
-          {
-            "anchor": "ASUS ProArt PA248QFV-J para mais opções",
-            "query_en": "ASUS ProArt PA248QFV-J monitor"
-          }
-        ]
-      }
-    },
-    {
-      "id": "79e2598d-9e2f-498e-b538-ec65cfd1ce0b",
-      "title": "Monitor gamer de 300Hz e 0,4ms da I-O Data entra em oferta por menos de R$ 1.000 no Japão",
-      "category": "Computadores",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "I-O Data GCFX EX-GD251KHB gaming monitor review",
-        "images": [
-          {
-            "anchor": "Destaques do modelo principal e tecnologia",
-            "query_en": "I-O Data GCFX EX-GD251KHB monitor"
-          },
-          {
-            "anchor": "Outros modelos GigaCrysta em promoção",
-            "query_en": "I-O Data GigaCrysta monitor lineup"
-          },
-          {
-            "anchor": "GigaCrysta EX-GD243UDB",
-            "query_en": "I-O Data GigaCrysta EX-GD243UDB"
-          },
-          {
-            "anchor": "GigaCrysta EX-GDQ271JLAQ",
-            "query_en": "I-O Data GigaCrysta Mini LED monitor"
-          },
-          {
-            "anchor": "GCFX EX-GDQ271UA",
-            "query_en": "I-O Data GCFX 27 inch monitor"
-          },
-          {
-            "anchor": "GCFX EX-GD252UHB",
-            "query_en": "I-O Data gaming monitor 24.5"
-          }
-        ]
-      }
-    },
-    {
-      "id": "40f0d646-a3c3-48b6-8007-dee527b7a3bc",
-      "title": "Amazon realiza pré-venda da Black Friday com descontos em notebooks ASUS e Dell",
-      "category": "Computadores",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Amazon Black Friday laptop deals ASUS Dell",
-        "images": [
-          {
-            "anchor": "ASUS Vivobook 14 e 15 em oferta",
-            "query_en": "ASUS Vivobook laptop"
-          },
-          {
-            "anchor": "ASUS Vivobook 14 X1404VA (X1404VA-C38D42BU)",
-            "query_en": "ASUS Vivobook 14 notebook"
-          },
-          {
-            "anchor": "ASUS Vivobook 15 X1504MA (X1504MA-C385BUA)",
-            "query_en": "ASUS Vivobook 15 screen"
-          },
-          {
-            "anchor": "ASUS Vivobook 15 M1502UA (M1502UA-R5162BUAM)",
-            "query_en": "ASUS Vivobook AMD Ryzen laptop"
-          },
-          {
-            "anchor": "Opções da Dell com telas de 120Hz",
-            "query_en": "Dell 15 laptop"
-          },
-          {
-            "anchor": "Dell 15 DC15250 (ND55-GWSA / ND55-GWM3SA)",
-            "query_en": "Dell Inspiron 15 laptop"
-          },
-          {
-            "anchor": "Dell 15 D15260 (ND65-GNSA)",
-            "query_en": "Dell Core Ultra laptop"
-          }
-        ]
-      }
-    },
-    {
-      "id": "de39b077-490a-40bd-a7ab-0f094185d8e4",
-      "title": "Novos bichinhos de pelúcia dos iniciais de Pokémon Winds & Waves são revelados",
-      "category": "Games",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Pokemon Winds and Waves starter Pokemon plush",
-        "images": [
-          {
-            "anchor": "Os Novos Pokémon Iniciais",
-            "query_en": "Pokemon Winds and Waves starters Browt Pombon Gecqua"
-          },
-          {
-            "anchor": "Lançamento no Japão e Preços",
-            "query_en": "Pokemon Center Japan store plush toys"
-          },
-          {
-            "anchor": "Coleção Timeless Adventure",
-            "query_en": "Pokemon Timeless Adventure merchandise bags pouches"
-          }
-        ]
-      }
-    },
-    {
-      "id": "94e10598-72bb-4b35-9173-9bd618502741",
-      "title": "Trilha sonora de Tomodachi Life: Living the Dream é adicionada ao aplicativo Nintendo Music",
-      "category": "Games",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Tomodachi Life Living the Dream Nintendo Music soundtrack",
-        "images": [
-          {
-            "anchor": "Equipe de desenvolvimento musical",
-            "query_en": "Nintendo Music app interface"
-          },
-          {
-            "anchor": "Lista completa de faixas disponíveis",
-            "query_en": "Tomodachi Life Living the Dream Nintendo Switch"
-          },
-          {
-            "anchor": "Contexto e lançamentos recentes no aplicativo",
-            "query_en": "Nintendo Music app smartphone screen"
-          }
-        ]
-      }
-    },
-    {
-      "id": "6a554224-6e8c-4f25-a03c-eb8ef28c82fe",
-      "title": "Apple cresce enquanto o mercado de smartphones enfrenta nova queda nas vendas",
+      "id": "981899ce-d010-4ad3-ac07-794832c65884",
+      "title": "Ajustes essenciais para extrair o máximo do Galaxy Z Fold 8 e suas duas telas",
       "category": "Smartphones",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Apple smartphone sales Counterpoint Research memory prices 2026",
+        "video_query_en": "Samsung Galaxy Z Fold 8 review settings and customization",
         "images": [
           {
-            "anchor": "O impacto dos preços de memória nas fabricantes",
-            "query_en": "smartphone memory RAM chip manufacturing factory"
+            "anchor": "Instale o aplicativo Good Lock",
+            "query_en": "Samsung Good Lock app interface on foldable phone"
           },
           {
-            "anchor": "O avanço da Apple e a estabilidade da Samsung",
-            "query_en": "Apple iPhone store display retail"
+            "anchor": "Fim das ginásticas com os dedos",
+            "query_en": "Samsung Galaxy Z Fold one hand operation settings"
           },
           {
-            "anchor": "Perspectivas para as festas de fim de ano",
-            "query_en": "Black Friday smartphone shopping retail store"
+            "anchor": "O Camera Assistant é indispensável",
+            "query_en": "Samsung Camera Assistant app settings menu"
+          },
+          {
+            "anchor": "Uma experiência de multitarefa mais intuitiva",
+            "query_en": "Samsung Galaxy Z Fold split screen multitasking"
           }
         ]
       }
     },
     {
-      "id": "baf75886-c723-4cbc-9ce2-f7b6afb81f59",
-      "title": "O impacto surpreendente de Persona 5 em Cyberpunk 2077, revelado por veterano da CD Projekt Red",
+      "id": "9201b4dd-6ee0-4e8a-8e0f-a676f84b76b3",
+      "title": "Ex-produtor da BioWare aponta erro crucial no desenvolvimento de Mass Effect Andromeda",
       "category": "Games",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Cyberpunk 2077 Persona 5 connection Paweł Sasko",
+        "video_query_en": "Mark Darrah interview Mass Effect Andromeda procedural generation",
         "images": [
           {
-            "anchor": "A revelação do veterano da CD Projekt Red",
-            "query_en": "Paweł Sasko CD Projekt Red interview"
+            "anchor": "A influência de Star Control e a semente da exploração",
+            "query_en": "Mass Effect Andromeda gameplay exploration planets"
           },
           {
-            "anchor": "O papel das mensagens no design de jogos modernos",
-            "query_en": "Persona 5 phone text message UI gameplay"
+            "anchor": "O impacto do corte tardio na criação de conteúdo",
+            "query_en": "Mark Darrah BioWare developer interview"
+          }
+        ]
+      }
+    },
+    {
+      "id": "369b08fa-2d82-4499-b9d1-3c7e7f8af896",
+      "title": "Encontro inusitado em GTA 6 rende resgate bizarro e recompensa em dinheiro",
+      "category": "Games",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "GTA 6 gameplay preview open world encounters",
+        "images": [
+          {
+            "anchor": "O encontro inesperado perto de Port Gellhorn",
+            "query_en": "GTA 6 Jason character open world"
           },
           {
-            "anchor": "A relevância das interfaces telefônicas em narrativas interativas",
-            "query_en": "Cyberpunk 2077 UI phone interface gameplay"
+            "anchor": "O resgate e a confusão no quarto",
+            "query_en": "GTA 6 farmhouse environment concept"
+          },
+          {
+            "anchor": "A reviravolta e o retorno ao balanço",
+            "query_en": "GTA 6 Vice City rural area"
+          },
+          {
+            "anchor": "Conclusão da missão e pagamento",
+            "query_en": "GTA 6 mobile phone interface BuckMe"
+          }
+        ]
+      }
+    },
+    {
+      "id": "09f54fe0-d12c-4822-998f-f32a5a7e9256",
+      "title": "GTA 6 demorou tanto em parte porque a Rockstar levou meses para animar personagens com as mãos ocupadas",
+      "category": "Games",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "GTA 6 character animations gameplay details",
+        "images": [
+          {
+            "anchor": "O desafio de abrir portas e recarregar armas com as mãos cheias",
+            "query_en": "GTA 6 Jason and Lucia gameplay"
+          },
+          {
+            "anchor": "Múltiplas versões para cada interação",
+            "query_en": "Rockstar Games developers animation studio"
+          },
+          {
+            "anchor": "O impacto do trabalho árduo e o sucesso estrondoso",
+            "query_en": "Grand Theft Auto 6 Leonida scenery"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2ff5db56-12f7-41d6-b7ee-ce29304f2a5a",
+      "title": "Evento Out of Time de Fortnite vai garantir skin Solid Gold ultra rara para todos os participantes",
+      "category": "Games",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Fortnite Out of Time live event Solid Gold skin",
+        "images": [
+          {
+            "anchor": "A grande recompensa do evento Out of Time",
+            "query_en": "Fortnite live event Out of Time"
+          },
+          {
+            "anchor": "Solid Gold A$AP Rocky",
+            "query_en": "Fortnite ASAP Rocky skin"
+          },
+          {
+            "anchor": "Solid Gold Lil Uzi Vert",
+            "query_en": "Fortnite Lil Uzi Vert skin"
+          },
+          {
+            "anchor": "Solid Gold Hatsune Miku",
+            "query_en": "Fortnite Hatsune Miku skin"
+          },
+          {
+            "anchor": "Solid Gold Kasane Teto",
+            "query_en": "Fortnite Kasane Teto"
+          },
+          {
+            "anchor": "Solid Gold Captain X",
+            "query_en": "Fortnite Captain X skin"
+          },
+          {
+            "anchor": "O retorno das recompensas na Golden Week",
+            "query_en": "Fortnite Golden Week treasure chest"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b8e4d453-77c9-4443-b059-1375571efd7a",
+      "title": "Moore Threads antecipa nova GPU voltada para jogos com até 64 GB de VRAM",
+      "category": "Games",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Moore Threads Lushan gaming GPU 64GB VRAM",
+        "images": [
+          {
+            "anchor": "Detalhes da nova GPU Lushan",
+            "query_en": "Moore Threads gaming GPU Lushan graphics card"
+          },
+          {
+            "anchor": "Lançamento na MUSA Developer Conference 2026",
+            "query_en": "Beijing convention center tech conference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "00087954-5cd0-49af-ba86-0f0f30984acf",
+      "title": "James Russell, o físico por trás da tecnologia de CDs e DVDs, morre aos 95 anos",
+      "category": "Ciência",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "James Russell physicist CD DVD history",
+        "images": [
+          {
+            "anchor": "O Legado de James Russell",
+            "query_en": "James Russell physicist portrait"
+          },
+          {
+            "anchor": "Impacto na Indústria Global",
+            "query_en": "Sony and Philips CD technology history"
+          },
+          {
+            "anchor": "Principais Ramos de Atuação",
+            "query_en": "historic optical disc CD DVD storage"
+          }
+        ]
+      }
+    },
+    {
+      "id": "5ba58075-bd9d-460e-b7d2-2fd5141240fc",
+      "title": "Novo roteiro da TSMC indica que fabricantes devem manter o processo de 2nm por mais tempo antes de saltar para o A14",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "TSMC roadmap 2nm A14 chip production",
+        "images": [
+          {
+            "anchor": "Detalhes do Roteiro Tecnológico",
+            "query_en": "TSMC semiconductor manufacturing cleanroom wafer"
+          },
+          {
+            "anchor": "Migração inicial para o processo N2P dentro da arquitetura de 2nm.",
+            "query_en": "Advanced computer processor chip macro"
+          },
+          {
+            "anchor": "Transição subsequente para o padrão N2U, priorizado pela maioria dos clientes.",
+            "query_en": "Silicon wafer technology semiconductor"
+          },
+          {
+            "anchor": "Salto direto para a tecnologia A14 após o ciclo estendido na litografia de 2nm.",
+            "query_en": "Microchip processor architecture technology"
+          },
+          {
+            "anchor": "O Impacto no Ecossistema de Chips",
+            "query_en": "TSMC headquarters building or logo"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b0383570-9e5d-4d66-b017-a71644f0b1b2",
+      "title": "Melhores ofertas de Black Friday em Kindles: Descontos de até US$ 150 e opções esgotando rápido",
+      "category": "Smartphones",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Amazon Kindle Paperwhite Black Friday deals review",
+        "images": [
+          {
+            "anchor": "O grande destaque entre os e-readers",
+            "query_en": "Amazon Kindle Paperwhite 2024 e-reader"
+          },
+          {
+            "anchor": "Outras ofertas em modelos de 2024 e 2026",
+            "query_en": "Amazon Kindle device lineup"
+          },
+          {
+            "anchor": "Ofertas em pacotes e acessórios",
+            "query_en": "Amazon Kindle Paperwhite Signature Edition bundle"
+          },
+          {
+            "anchor": "Descontos em assinaturas e e-books",
+            "query_en": "Kindle app reading digital books"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ff735fef-4ec9-4b62-8d0d-da30a71b06d5",
+      "title": "Melhores ofertas de streaming da Black Friday 2026: Descontos que continuam ativos e o que esperar",
+      "category": "Filmes, Séries e Animações",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Black Friday streaming deals 2026",
+        "images": [
+          {
+            "anchor": "HBO Max Basic com anúncios",
+            "query_en": "HBO Max streaming app logo interface"
+          },
+          {
+            "anchor": "Paramount+",
+            "query_en": "Paramount Plus streaming service interface"
+          },
+          {
+            "anchor": "Apple TV no Prime Video",
+            "query_en": "Apple TV app interface"
+          },
+          {
+            "anchor": "Pacote Disney+ e Hulu Premium sem anúncios",
+            "query_en": "Disney Plus and Hulu streaming apps"
+          },
+          {
+            "anchor": "Peacock Select",
+            "query_en": "Peacock streaming app NBC"
+          },
+          {
+            "anchor": "Fox One",
+            "query_en": "Fox sports streaming app"
+          },
+          {
+            "anchor": "Outras promoções e pacotes de streaming",
+            "query_en": "Amazon Fire TV Stick streaming device"
+          },
+          {
+            "anchor": "O que esperar das marcas e previsões futuras",
+            "query_en": "Streaming services remote control entertainment"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ac95dd01-548f-4410-9fe1-6f01463a2265",
+      "title": "Black Friday da PlayStation: as melhores ofertas em controles, jogos e acessórios que ainda restam",
+      "category": "Games",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "PlayStation 5 Black Friday deals 2026 games controllers accessories",
+        "images": [
+          {
+            "anchor": "O panorama dos consoles PlayStation na Black Friday",
+            "query_en": "PlayStation 5 console setup retail display"
+          },
+          {
+            "anchor": "Melhores ofertas em controles",
+            "query_en": "PlayStation DualSense Wireless Controller Chroma Teal"
+          },
+          {
+            "anchor": "Melhores ofertas em jogos",
+            "query_en": "Marvels Spider Man 2 PS5 game box"
+          },
+          {
+            "anchor": "Melhores ofertas em acessórios",
+            "query_en": "Sony Inzone H9 Gaming Headset"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bbe29e34-53a8-4f79-bc60-e26fcc971f5a",
+      "title": "As melhores ofertas de estações de energia da Black Friday para aproveitar agora",
+      "category": "Computadores",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "best black friday portable power station deals 2026",
+        "images": [
+          {
+            "anchor": "Melhores ofertas da Anker",
+            "query_en": "Anker Solix C1000 Gen 2 portable power station"
+          },
+          {
+            "anchor": "Melhores ofertas da Bluetti",
+            "query_en": "Bluetti Elite 10 Mini power station"
+          },
+          {
+            "anchor": "Melhor oferta da DJI",
+            "query_en": "DJI Power 1000 V2 power station"
+          },
+          {
+            "anchor": "Melhor oferta da Jackery",
+            "query_en": "Jackery FridgeGuard power station"
+          },
+          {
+            "anchor": "Melhores ofertas da EcoFlow",
+            "query_en": "EcoFlow Titan 5000 power station"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b45ef6ae-dc8b-4ca6-ab99-39adf5b4fb8a",
+      "title": "Aproveite os descontos da Black Friday da Barnes and Noble em livros e presentes",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Barnes and Noble Black Friday sale book deals",
+        "images": [
+          {
+            "anchor": "Ofertas gerais da Barnes and Noble",
+            "query_en": "Barnes and Noble bookstore interior display"
+          },
+          {
+            "anchor": "Desconto de até 50% em livros de capa dura e brochura.",
+            "query_en": "Barnes and Noble bookstore hardcover books display"
+          },
+          {
+            "anchor": "Ofertas exclusivas para lojas físicas e brindes",
+            "query_en": "Barnes and Noble storefront exterior"
+          },
+          {
+            "anchor": "Promoções de livros em outras varejistas",
+            "query_en": "Amazon books display and Kindle devices"
+          }
+        ]
+      }
+    },
+    {
+      "id": "e0c10491-17be-442a-80ff-553cd7f94424",
+      "title": "Port não oficial de GTA 6 para PC avança rapidamente com esforços da comunidade",
+      "category": "Games",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "GTA 6 PC port unofficial progress update",
+        "images": [
+          {
+            "anchor": "Os avanços técnicos de D Everett Hinton",
+            "query_en": "D Everett Hinton computer engineer"
+          },
+          {
+            "anchor": "Desafios legais e o futuro do projeto",
+            "query_en": "Grand Theft Auto VI logo Rockstar Games"
+          }
+        ]
+      }
+    },
+    {
+      "id": "3acf158b-7456-4985-95bb-78a17ee37dc1",
+      "title": "As melhores ofertas de rastreadores de fitness na Black Friday: economize em modelos Garmin e Apple",
+      "category": "Smartphones",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "best fitness tracker deals black friday",
+        "images": [
+          {
+            "anchor": "Garmin Vívoactive 5",
+            "query_en": "Garmin Vivoactive 5 smartwatch"
+          },
+          {
+            "anchor": "Apple Watch Series 12",
+            "query_en": "Apple Watch Series 12"
+          },
+          {
+            "anchor": "Fitbit Charge 6",
+            "query_en": "Fitbit Charge 6 fitness tracker"
+          },
+          {
+            "anchor": "Suunto Race S",
+            "query_en": "Suunto Race S watch"
+          },
+          {
+            "anchor": "CMF Nothing Watch 3 Pro",
+            "query_en": "CMF Nothing Watch 3 Pro smartwatch"
+          },
+          {
+            "anchor": "Oura Ring 5 Smart Ring",
+            "query_en": "Oura Ring 5 smart ring"
+          }
+        ]
+      }
+    },
+    {
+      "id": "4a5b1bd7-d6ac-412d-a4ff-88b207db6095",
+      "title": "A Black Friday do Walmart já está no ar com descontos em AirPods, TVs, Lego e consoles",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Walmart Black Friday deals 2026 electronics shopping",
+        "images": [
+          {
+            "anchor": "Melhores ofertas em produtos Apple",
+            "query_en": "Apple AirPods Pro 3 retail box"
+          },
+          {
+            "anchor": "Melhores ofertas em televisores",
+            "query_en": "Hisense 4K Roku TV screen"
+          },
+          {
+            "anchor": "Melhores ofertas em games e consoles",
+            "query_en": "Nintendo Switch console and controller"
+          },
+          {
+            "anchor": "Melhores ofertas em utilidades para cozinha",
+            "query_en": "Nespresso Vertuo Pop coffee maker"
+          },
+          {
+            "anchor": "Melhores ofertas em aspiradores e limpeza",
+            "query_en": "Eufy robot vacuum cleaner"
+          },
+          {
+            "anchor": "Melhores ofertas em brinquedos e Lego",
+            "query_en": "Lego Friends toy box"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ddd3cfb5-bb94-46e8-b8e0-c35b9201cd91",
+      "title": "Melhores ofertas de Black Friday na Home Depot: Descontos de até US$ 690 em ferramentas e eletrodomésticos",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Home Depot Black Friday deals tools appliances",
+        "images": [
+          {
+            "anchor": "Melhores ofertas de ferramentas DeWalt",
+            "query_en": "DeWalt cordless drill impact driver kit"
+          },
+          {
+            "anchor": "Melhores ofertas de ferramentas Milwaukee",
+            "query_en": "Milwaukee SAWZALL reciprocating saw"
+          },
+          {
+            "anchor": "Melhores ofertas de ferramentas Ryobi",
+            "query_en": "Ryobi high torque impact wrench"
+          },
+          {
+            "anchor": "Melhores ofertas de refrigeradores",
+            "query_en": "LG French door refrigerator kitchen"
+          },
+          {
+            "anchor": "Melhores ofertas de organização residencial",
+            "query_en": "Husky mobile workbench wood top"
+          },
+          {
+            "anchor": "Melhores ofertas de fogões e cooktops",
+            "query_en": "GE electric range glass cooktop"
+          },
+          {
+            "anchor": "Melhores ofertas de lavadoras de roupas",
+            "query_en": "LG front load washer laundry"
+          },
+          {
+            "anchor": "Melhores ofertas de árvores de Natal",
+            "query_en": "pre-lit flocked artificial Christmas tree"
+          },
+          {
+            "anchor": "Melhores ofertas de iluminação Govee",
+            "query_en": "Govee permanent outdoor lights house"
+          }
+        ]
+      }
+    },
+    {
+      "id": "e65a0c06-add5-4ab9-9cf8-6c5252ee3481",
+      "title": "'Bond Meets Slow Horses' Series With 12 Episodes Is Hands Down Netflix's Best Show",
+      "status": "error",
+      "error": "Categoria inválida retornada pelo Gemini: Séries e Animações"
+    },
+    {
+      "id": "3c95b28f-0b74-43d7-a1dd-430a6b49c6c1",
+      "title": "Novo Homem de Ferro da Marvel se torna oficialmente uma ameaça do nível do Hulk",
+      "category": "Games",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Marvel Infernal Hulk Iron Man Iron Thing comic story",
+        "images": [
+          {
+            "anchor": "As armaduras lendárias de Tony Stark",
+            "query_en": "Iron Man Godkiller Armor comic book art"
+          },
+          {
+            "anchor": "A desvantagem tradicional contra o Hulk",
+            "query_en": "Hulk vs Iron Man Hulkbuster comic fight"
+          },
+          {
+            "anchor": "O surgimento do Iron Thing",
+            "query_en": "Iron Thing Marvel comic character Infernal Hulk"
+          },
+          {
+            "anchor": "Superando os gargalos mecânicos",
+            "query_en": "Iron Man gamma mutated monster comic art"
+          },
+          {
+            "anchor": "A humilhação e o horror corporal",
+            "query_en": "Infernal Avengers Marvel comics horror transformation"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1ca8a738-1111-44d4-8e27-5f4452c0240e",
+      "title": "As 10 séries mais aguardadas e empolgantes que estreiam na televisão em 2027",
+      "category": "Filmes, Séries e Animações",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "most exciting tv shows releasing 2027 preview",
+        "images": [
+          {
+            "anchor": "Bosch: Start Of Watch",
+            "query_en": "Bosch Start of Watch Cameron Monaghan"
+          },
+          {
+            "anchor": "Criminal",
+            "query_en": "Criminal Ed Brubaker Amazon Prime Video"
+          },
+          {
+            "anchor": "Neuromancer",
+            "query_en": "Neuromancer Apple TV Callum Turner"
+          },
+          {
+            "anchor": "Oswald",
+            "query_en": "Oswald the Lucky Rabbit Disney Jon Favreau"
+          },
+          {
+            "anchor": "Wild Things",
+            "query_en": "Siegfried and Roy biopic Wild Things Apple TV"
+          },
+          {
+            "anchor": "Stewie",
+            "query_en": "Stewie Griffin Family Guy Fox"
+          },
+          {
+            "anchor": "Vought Rising",
+            "query_en": "Vought Rising The Boys prequel Soldier Boy"
+          },
+          {
+            "anchor": "Scooby-Doo: Origins",
+            "query_en": "Scooby Doo Origins Netflix live action"
+          },
+          {
+            "anchor": "Legends",
+            "query_en": "Sons of Anarchy cast reunion Legends FX"
+          },
+          {
+            "anchor": "The People V. Gorilla Grodd",
+            "query_en": "Gorilla Grodd DC Universe HBO Max"
           }
         ]
       }
@@ -758,180 +848,151 @@
       "error": "Categoria inválida retornada pelo Gemini: Séries e Animações"
     },
     {
-      "id": "1a1f4287-7281-47a7-ae32-a9194457cde3",
-      "title": "Pocketpair esclarece o futuro de Palworld e diferencia o simulador de namoro do verdadeiro spin-off",
-      "category": "Games",
+      "id": "e0b3d7d2-3fec-428e-8ec6-b18cfd73c6bd",
+      "title": "CNET Finds Nearly 1 in 3 US Adults Plan to Shop Early Holiday Sales. Will Deals Help Smaller Budgets?",
+      "status": "error",
+      "error": "Categoria inválida retornada pelo Gemini: Comércios"
+    },
+    {
+      "id": "55fcc4aa-e45d-4c03-85de-13e92ebc0cb7",
+      "title": "Reflection lança Beam, modelo de IA de pesos abertos para rivalizar com tecnologias chinesas",
+      "category": "Inteligência Artificial",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Palfarm Trailer Palworld Spin Off Game",
+        "video_query_en": "Reflection AI Beam open weight model and AI factories",
         "images": [
           {
-            "anchor": "A visão oficial da Pocketpair sobre os derivados",
-            "query_en": "Pocketpair Palworld developer team meeting"
+            "anchor": "O anúncio e as especificações técnicas do Beam",
+            "query_en": "artificial intelligence model open weight code reasoning"
           },
           {
-            "anchor": "Diferenciando Palfarm e More Than Just Pals",
-            "query_en": "Palworld gameplay cute pals"
+            "anchor": "Desempenho e comparações no mercado de IA",
+            "query_en": "computer benchmark results graphs technology data"
           },
           {
-            "anchor": "Palfarm:",
-            "query_en": "Palworld farming simulation game"
+            "anchor": "Financiamento, parcerias e infraestrutura de computação",
+            "query_en": "Nvidia Blackwell chips datacenter servers technology"
           },
           {
-            "anchor": "More Than Just Pals:",
-            "query_en": "Palworld dating sim game"
+            "anchor": "Foco em empresas e fábricas de IA",
+            "query_en": "enterprise data center servers artificial intelligence factory"
           },
           {
-            "anchor": "Um projeto de MMO:",
-            "query_en": "Palworld online multiplayer gameplay"
-          },
-          {
-            "anchor": "Controle de rumores e expectativas internas",
-            "query_en": "Palworld community Discord announcement"
+            "anchor": "Disponibilidade e próximos passos",
+            "query_en": "software developer working on laptop code open source"
           }
         ]
       }
     },
     {
-      "id": "ee0ec470-30df-4507-8651-f97cff2951bc",
-      "title": "Codigos de Anime Zero (Novembro de 2026): Resgate moedas, giros da sorte e recompensas",
-      "category": "Games",
+      "id": "e561c248-68b7-4e51-b1a3-68608e88670b",
+      "title": "Instinct leva agente de inteligência artificial para chats em grupo com amigos sem conta",
+      "category": "Inteligência Artificial",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Anime Zero Roblox gameplay codes guide",
+        "video_query_en": "Instinct AI agent group chats Noah Shinn",
         "images": [
           {
-            "anchor": "Por que usar os codigos de Anime Zero",
-            "query_en": "Anime Zero Roblox gameplay units"
+            "anchor": "## A chegada do agente de IA aos chats em grupo",
+            "query_en": "Artificial intelligence group chat interface"
           },
           {
-            "anchor": "Todos os codigos ativos de Anime Zero",
-            "query_en": "Anime Zero Roblox codes menu"
+            "anchor": "## Concorrência acirrada no mercado de IA",
+            "query_en": "Artificial intelligence consumer tech startup office"
           },
           {
-            "anchor": "Como resgatar os codigos em Anime Zero",
-            "query_en": "Roblox anime game lobby interface"
+            "anchor": "- Instinct: agora permite chats em grupo colaborativos com amigos sem conta na plataforma.",
+            "query_en": "Mobile phone showing artificial intelligence app"
           },
           {
-            "anchor": "Status dos codigos expirados",
-            "query_en": "Anime Zero Roblox update character"
+            "anchor": "- Muse da Meta: concorrente direto que ainda carece de recursos equivalentes para grupos.",
+            "query_en": "Meta AI logo and smartphone"
+          },
+          {
+            "anchor": "- Meta AI: versão mais antiga que opera em aplicativos tradicionais de mensagens.",
+            "query_en": "Messaging app chat screen on smartphone"
+          },
+          {
+            "anchor": "- ChatGPT Dots: agentes pessoais da OpenAI integrados nos espaços colaborativos ChatGPT Spaces.",
+            "query_en": "OpenAI ChatGPT interface on computer screen"
+          },
+          {
+            "anchor": "## Privacidade e segurança em primeiro lugar",
+            "query_en": "Cybersecurity privacy shield digital concept"
+          },
+          {
+            "anchor": "- Permissão prévia: o agente pessoal exige autorização antes de compartilhar informações ou realizar ações.",
+            "query_en": "User permission prompt on smartphone"
+          },
+          {
+            "anchor": "- Isolamento de dados: o assistente do grupo é totalmente separado das contas pessoais dos usuários.",
+            "query_en": "Data security separation abstract technology"
+          },
+          {
+            "anchor": "- Gestão de confiança: participantes escolhem e podem remover a confiança em grupos específicos quando desejarem.",
+            "query_en": "Settings menu on mobile device"
+          },
+          {
+            "anchor": "- Retenção de respostas: mensagens pendentes do agente pessoal são retidas caso novos membros entrem no chat.",
+            "query_en": "Group chat notification on mobile phone"
+          },
+          {
+            "anchor": "## Como acessar e próximos passos",
+            "query_en": "People planning event together with smartphone"
           }
         ]
       }
     },
     {
-      "id": "20b0a2e1-24c6-4524-8857-1bc2ad9c1284",
-      "title": "Aproveite o Amazon Prime Day: 6 dispositivos de casa inteligente que uso na minha própria casa",
-      "category": "Smartphones",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Amazon Prime Day smart home deals tech review",
-        "images": [
-          {
-            "anchor": "Tapo Smart Plug (kit com 2 unidades)",
-            "query_en": "Tapo smart plug with energy monitoring"
-          },
-          {
-            "anchor": "Google Nest Learning Thermostat (4ª geração)",
-            "query_en": "Google Nest Learning Thermostat 4th gen"
-          },
-          {
-            "anchor": "Nanoleaf Smart String Lights (versão interna)",
-            "query_en": "Nanoleaf smart string lights indoor"
-          },
-          {
-            "anchor": "Zafro Smart Tower Fan",
-            "query_en": "Zafro smart tower fan"
-          },
-          {
-            "anchor": "GoveeLife Smart Water Leak Detector (kit com 3 unidades)",
-            "query_en": "GoveeLife smart water leak detector"
-          },
-          {
-            "anchor": "Amazon Echo Dot",
-            "query_en": "Amazon Echo Dot smart speaker"
-          },
-          {
-            "anchor": "Considerações finais sobre as escolhas",
-            "query_en": "smart home devices setup living room"
-          }
-        ]
-      }
-    },
-    {
-      "id": "3aa0ae67-110f-4837-addb-5eef133477af",
-      "title": "Participe da Pesquisa People's Picks do CNET e Eleja os Melhores Softwares de Privacidade e Segurança de 2026",
-      "category": "Segurança",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "CNET Peoples Picks security survey and VPN review",
-        "images": [
-          {
-            "anchor": "Como Funciona a Pesquisa People's Picks",
-            "query_en": "cybersecurity survey voting digital privacy"
-          },
-          {
-            "anchor": "A Importância da Experiência Real dos Usuários",
-            "query_en": "person using antivirus and security software on computer"
-          },
-          {
-            "anchor": "Prazos e Próximos Passos",
-            "query_en": "online survey privacy protection tools review"
-          },
-          {
-            "anchor": "Proteção contra ameaças digitais e capacidade de bloquear malwares e invasões",
-            "query_en": "antivirus software threat protection alert screen"
-          },
-          {
-            "anchor": "Facilidade de uso e navegação pelas interfaces dos aplicativos",
-            "query_en": "user friendly privacy app interface on laptop"
-          },
-          {
-            "anchor": "Impacto no desempenho do dispositivo, medindo se o software deixa o computador ou celular lento",
-            "query_en": "laptop performance speed test digital device"
-          },
-          {
-            "anchor": "Custo-benefício e valor geral entregue pela assinatura ou serviço",
-            "query_en": "cybersecurity subscription value money savings"
-          },
-          {
-            "anchor": "Satisfação geral do usuário com o produto escolhido",
-            "query_en": "happy customer using secure device online"
-          }
-        ]
-      }
-    },
-    {
-      "id": "1860b586-9fe1-4fa9-bdd3-46f2cd0359d2",
-      "title": "A primeira espremecor de frutas da Vitamix chega ao mercado e impressiona no primeiro teste",
+      "id": "9a0ff0ac-6d4c-4186-ab22-218a30a1d70d",
+      "title": "TikTok lança assistente de compras com inteligência artificial e finalização de compra em um clique",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Vitamix MaxExtract Cold Press Juicer review",
+        "video_query_en": "TikTok AI shopping assistant one click checkout",
         "images": [
           {
-            "anchor": "Facilidade de operação e montagem",
-            "query_en": "Vitamix MaxExtract juicer assembly"
+            "anchor": "O novo assistente de compras conversacional",
+            "query_en": "TikTok app interface conversational AI shopping"
           },
           {
-            "anchor": "Painel frontal e controle de operação",
-            "query_en": "Vitamix MaxExtract juicer front dial light"
+            "anchor": "Pagamento direto no feed principal",
+            "query_en": "TikTok For You feed shopping checkout"
           },
           {
-            "anchor": "Acessórios inclusos e opções de filtragem",
-            "query_en": "Vitamix MaxExtract juicer strainers and juice container"
+            "anchor": "Integração e parcerias estratégicas",
+            "query_en": "Shopify Stripe e-commerce integration technology"
           },
           {
-            "anchor": "Praticidade na limpeza e dimensões físicas",
-            "query_en": "Vitamix MaxExtract juicer pulp outlet cleaning"
+            "anchor": "O crescimento do impacto econômico",
+            "query_en": "TikTok Shop packaging delivery boxes e-commerce"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d0c56ee5-3cbb-4ed0-b232-4232e7a9a4b9",
+      "title": "Aos 19 anos, fundador capta US$ 11 milhões para criar computador de US$ 3.499 focado em inteligência artificial pessoal",
+      "category": "Inteligência Artificial",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Ghost Core personal computer AI agent Zain Javaid",
+        "images": [
+          {
+            "anchor": "O conceito do computador Core",
+            "query_en": "Ghost Core personal AI computer hardware"
           },
           {
-            "anchor": "Comparação com concorrentes do mercado",
-            "query_en": "Nama J2 cold press juicer"
+            "anchor": "Especificações e funcionamento técnico",
+            "query_en": "Nvidia RTX Pro Blackwell GPU hardware"
           },
           {
-            "anchor": "Preço e disponibilidade",
-            "query_en": "Vitamix MaxExtract juicer black and white"
+            "anchor": "Privacidade, autonomia e segurança",
+            "query_en": "AI hardware data encryption firewall server"
+          },
+          {
+            "anchor": "Visão de mercado e cenário futuro",
+            "query_en": "Zain Javaid Ghost startup founder"
           }
         ]
       }
