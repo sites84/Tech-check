@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-30T01:21:55.391Z",
-  "html_files_scanned": 8445,
-  "articles_in_database": 7836,
-  "unique_news_articles": 6956,
-  "duplicate_news_articles_excluded": 880,
-  "news_pages_in_sitemap": 6956,
-  "main_sitemap_urls": 7162,
+  "generated_at": "2026-11-30T17:45:15.709Z",
+  "html_files_scanned": 8512,
+  "articles_in_database": 7902,
+  "unique_news_articles": 7009,
+  "duplicate_news_articles_excluded": 893,
+  "news_pages_in_sitemap": 7009,
+  "main_sitemap_urls": 7215,
   "evergreen_sitemap_urls": 40,
   "issues": {
     "missing_news_page": [],
@@ -16,6 +16,18 @@
     "alias_or_nonself_canonical": 0
   },
   "duplicate_article_ids_sample": [
+    "06781422-a33b-4655-91c1-a20c44aeccd9",
+    "1d79b87b-bd98-4059-add3-4bc64565eeb8",
+    "d213f1ae-2ed0-43a6-8ffc-298d6aaccdee",
+    "a6a512fa-9cc2-439d-a23f-a16f9926a1a7",
+    "4b69ff56-7d70-4cd0-8466-6fe5b2cd807e",
+    "570082b0-ee19-4f9d-aea2-83e7f519d5bd",
+    "0899aa05-3d2a-42d7-af5d-6e1ee0601338",
+    "c6fa2239-7a66-49e4-af1b-5a96f7d7eceb",
+    "3726fb6b-f975-4f6d-b5a3-3fef2a5d86d2",
+    "f3a6bc45-11d2-4b41-a18f-73a01fc5e933",
+    "8a50a8bc-6ee5-4342-8c7e-60f428ab7493",
+    "c079a48c-2360-4475-b969-347bff07f266",
     "db459e93-c075-4ffb-b8c9-027936366bc0",
     "14dd6ece-5fc3-4057-b5bc-b4a73212685f",
     "f1741c35-ef06-4195-901e-d0627a5d3cc9",
@@ -33,18 +45,6 @@
     "0f5decdc-06e3-4d97-a1b0-7671d6ba5242",
     "68172bee-cd34-4f3d-a2c1-ae9ca12d6f03",
     "d587a68f-8ff7-4ad2-a612-d0e239ddfba7",
-    "070761cb-7c55-4b5e-a19a-99be48586948",
-    "88ed67f4-2e30-4c79-b40f-804c3dcbb230",
-    "114e0890-08b6-48d7-b6cb-dadb38e55f8a",
-    "dc8fabee-d7c2-410e-b1ee-ad3bce2c1421",
-    "faf67245-8a17-4534-9be0-082d4ad90a53",
-    "61e105d2-bc20-4ca2-ad2a-69e9bd181a94",
-    "a5fd3797-1b3f-48d8-bdc4-7da3ebf71d94",
-    "4e33c783-711d-4f69-8e9e-afdabb5bf2a7",
-    "99569b3d-430d-4c4b-a7dc-4ab10cb5323b",
-    "2056af85-0dad-40e7-893d-91122b94abcc",
-    "8cf99404-b7f0-4c16-a938-ce0ea7b00739",
-    "05542858-0da9-42c8-b94d-def9802ac986",
-    "45c54b07-8ee2-457f-ad5f-090b360bb032"
+    "070761cb-7c55-4b5e-a19a-99be48586948"
   ]
 }

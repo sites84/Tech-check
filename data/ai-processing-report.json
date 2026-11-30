@@ -1,673 +1,644 @@
 {
-  "updated_at": "2026-11-29T19:23:33.712Z",
+  "updated_at": "2026-11-30T11:47:10.333Z",
   "model": "gemini-3.5-flash-lite",
   "processed": [
     {
-      "id": "d3ff66eb-178d-4495-a7a7-857e15de0537",
-      "title": "Espanha inicia ano de eleições na União Europeia com avanço da extrema-direita",
+      "id": "5ef95afb-647b-4353-8043-867297c4791f",
+      "title": "Diplomata chinês que ameaçou premiê do Japão deixa o posto em Osaka",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Spain elections far right European Union politics",
+        "video_query_en": "Chinese consul general Osaka leaves Japan",
         "images": [
           {
-            "anchor": "O início do ciclo eleitoral europeu",
-            "query_en": "European Union flags and buildings"
+            "anchor": "O fim do mandato em Osaka",
+            "query_en": "Osaka Japan cityscape"
           },
           {
-            "anchor": "A situação política em Madri",
-            "query_en": "Madrid street polls and government buildings Spain"
+            "anchor": "Contexto das tensões diplomáticas",
+            "query_en": "Sanae Takaichi Japanese Prime Minister"
           },
           {
-            "anchor": "Impacto continental e o cenário internacional",
-            "query_en": "European political leaders summit"
-          },
-          {
-            "anchor": "França",
-            "query_en": "Marine Le Pen French flag"
-          },
-          {
-            "anchor": "Itália",
-            "query_en": "Giorgia Meloni Rome Italy"
-          },
-          {
-            "anchor": "Polônia",
-            "query_en": "Donald Tusk Poland government"
-          },
-          {
-            "anchor": "Alemanha",
-            "query_en": "Friedrich Merz Germany Berlin Bundestag"
+            "anchor": "Mensagem de despedida e futuro das relações",
+            "query_en": "Chinese embassy Japan flags"
           }
         ]
       }
     },
     {
-      "id": "c427865f-e999-4eed-b240-03921b9cd622",
-      "title": "Conflitos em Bangladesh deixam um morto antes de anúncio de retorno de ex-primeira-ministra",
+      "id": "4c9e6bc9-f72a-44de-a6a2-841943c3db4d",
+      "title": "Sobrevivente da bomba atômica critica ausência do Japão em reuniões sobre proibição de armas nucleares",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Bangladesh clashes Sheikh Hasina return Gopalganj",
+        "video_query_en": "Setsuko Thurlow nuclear ban talks Japan",
         "images": [
           {
-            "anchor": "Confrontos e violência em Gopalganj",
-            "query_en": "Gopalganj Bangladesh street clashes protest"
+            "anchor": "Reunião em Nova York e protesto dos sobreviventes",
+            "query_en": "Setsuko Thurlow press conference New York"
           },
           {
-            "anchor": "O retorno planejado e a situação legal",
-            "query_en": "Sheikh Hasina portrait political leader India exile"
-          },
-          {
-            "anchor": "Protestos e greve nacional",
-            "query_en": "Awami League protest Bangladesh banner"
+            "anchor": "A responsabilidade histórica do Japão",
+            "query_en": "Hiroshima atomic bomb survivor hibakusha"
           }
         ]
       }
     },
     {
-      "id": "9f2fe1ed-a959-436c-bbbf-1cbad54c0da6",
-      "title": "Suíça vota em referendo apertado sobre o abrandamento de regras de exportação de armas",
-      "category": "Empresas",
+      "id": "2ad2809f-37d0-4122-b8b2-9f6b27abd233",
+      "title": "Estações de esqui na Prefeitura de Nagano recorrem a canhões de neve artificial diante de invernos imprevisíveis",
+      "category": "Ciência",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Switzerland arms export referendum neutral country",
+        "video_query_en": "Nagano ski resorts artificial snow machines El Nino",
         "images": [
           {
-            "anchor": "O Referendo na Suíça",
-            "query_en": "Swiss voting station ballot box"
+            "anchor": "O impacto do El Niño e a escassez de neve",
+            "query_en": "Nagano ski resort artificial snow winter Japan"
           },
           {
-            "anchor": "O Contexto das Leis Atuais",
-            "query_en": "Swiss flag government building Geneva"
-          },
-          {
-            "anchor": "Motivações e Justificativas",
-            "query_en": "European security defense meeting"
+            "anchor": "Temperaturas recordes nos oceanos",
+            "query_en": "snow making machine ski slope Nagano"
           }
         ]
       }
     },
     {
-      "id": "6e169685-4ec4-452b-bbb5-951376d8b82f",
-      "title": "Aprovação de Sanae Takaichi no Japão recua para 60% mas completa 14 meses acima de 50%",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Sanae Takaichi Japan prime minister approval rating Nikkei poll",
-        "images": [
-          {
-            "anchor": "O panorama atual do governo japonês",
-            "query_en": "Sanae Takaichi prime minister Japan press conference Tokyo"
-          },
-          {
-            "anchor": "Desafios e controvérsias políticas recentes",
-            "query_en": "Japanese National Diet building Tokyo politics"
-          }
-        ]
-      }
-    },
-    {
-      "id": "2359aa74-9eaa-4e20-8420-0306bb2c94d0",
-      "title": "Importações do Japão vindas da China devem superar US$ 188 bilhões em 2026",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Japan China trade relations electronics automobiles",
-        "images": [
-          {
-            "anchor": "O peso da China nas importações japonesas",
-            "query_en": "cargo port containers Shanghai China trade"
-          },
-          {
-            "anchor": "- Participação expressiva: A China forneceu",
-            "query_en": "modern cargo ship container terminal Tokyo Bay"
-          },
-          {
-            "anchor": "Desafios e restrições comerciais",
-            "query_en": "industrial factory manufacturing electronics components Asia"
-          },
-          {
-            "anchor": "Contexto de mercado e concorrência",
-            "query_en": "electric vehicles assembly line automotive factory"
-          }
-        ]
-      }
-    },
-    {
-      "id": "14dd6ece-5fc3-4057-b5bc-b4a73212685f",
-      "title": "Doosan Tower perde sede histórica: empresa anuncia mudança de quartel-general em Seul",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Doosan Tower Seoul headquarters Eulji Finance Center",
-        "images": [
-          {
-            "anchor": "Motivos da mudança e novo endereço",
-            "query_en": "Doosan Tower Seoul Dongdaemun"
-          },
-          {
-            "anchor": "Próximos passos e transição",
-            "query_en": "Eulji Finance Center Seoul Jung-gu"
-          }
-        ]
-      }
-    },
-    {
-      "id": "f1741c35-ef06-4195-901e-d0627a5d3cc9",
-      "title": "Wacker Chemicals Korea é reconhecida por equilíbrio entre trabalho e vida pessoal",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Wacker Chemie work-life balance corporate culture",
-        "images": [
-          {
-            "anchor": "Reconhecimento na Coreia do Sul",
-            "query_en": "Wacker Chemie South Korea office building"
-          },
-          {
-            "anchor": "Políticas de Flexibilidade e Apoio Familiar",
-            "query_en": "modern corporate office work-life balance employees"
-          }
-        ]
-      }
-    },
-    {
-      "id": "e2c1ff08-8264-4db8-9216-318976497e86",
-      "title": "Samsung Electronics Realinha Divisões DX e DS para Fortalecer M&A e B2B",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Samsung Electronics corporate restructure DX and DS divisions",
-        "images": [
-          {
-            "anchor": "Reestruturação Estratégica na Samsung",
-            "query_en": "Samsung Electronics headquarters building"
-          },
-          {
-            "anchor": "Foco em Inteligência Artificial e Linha Premium",
-            "query_en": "Samsung smartphone artificial intelligence feature"
-          },
-          {
-            "anchor": "Expansão em HVAC no Setor de Eletrodomésticos",
-            "query_en": "Samsung HVAC air conditioning system unit"
-          }
-        ]
-      }
-    },
-    {
-      "id": "079918b9-1d60-4d6e-9613-7f087722ba0c",
-      "title": "IVWorks Garante 5 Bilhões de Wons em Financiamento do Programa Global TIPS",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "IVWorks semiconductor epitaxial wafer Global TIPS",
-        "images": [
-          {
-            "anchor": "Detalhes da Conquista",
-            "query_en": "South Korea Ministry of SMEs and Startups building"
-          },
-          {
-            "anchor": "- Empresa beneficiada: IVWorks, especializada na fabricação de wafers epitaxiais de semicondutores.",
-            "query_en": "semiconductor epitaxial wafer manufacturing cleanroom"
-          }
-        ]
-      }
-    },
-    {
-      "id": "6b429d96-a535-4980-a19c-973318d761fd",
-      "title": "Funcionarios da Merck Korea realizam acoes de voluntariado em comunidades locais",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Merck Korea employee volunteer activities",
-        "images": [
-          {
-            "anchor": "Acoes de voluntariado na Coreia do Sul",
-            "query_en": "Merck Korea corporate volunteering community service"
-          },
-          {
-            "anchor": "Ansan",
-            "query_en": "Ansan city South Korea winter volunteer work"
-          }
-        ]
-      }
-    },
-    {
-      "id": "ed2b5041-b3fe-4f6b-98ff-6b4515242f91",
-      "title": "TEMC busca controle acionário da A-TECH Solution",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "TEMC A-TECH Solution semiconductor wafer reclaim",
-        "images": [
-          {
-            "anchor": "Estratégia de Aquisição e Prazos",
-            "query_en": "TEMC semiconductor company office"
-          },
-          {
-            "anchor": "O Contexto da A-TECH Solution",
-            "query_en": "semiconductor wafer reclaim process"
-          }
-        ]
-      }
-    },
-    {
-      "id": "408186fd-8762-4010-ab3e-a01a5a10ea50",
-      "title": "Fabricantes sul-coreanas de equipamentos para displays melhoram lucratividade no terceiro trimestre",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "South Korean display equipment makers OLED China third quarter",
-        "images": [
-          {
-            "anchor": "Fatores impulsionadores dos resultados",
-            "query_en": "OLED display manufacturing equipment factory"
-          }
-        ]
-      }
-    },
-    {
-      "id": "4b1ecbb3-17e4-4267-842b-185cc8a4c9e6",
-      "title": "Panmnesia Apresenta Arquitetura de Central de Dados de IA Baseada em Memória",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Panmnesia memory centric AI data center architecture CXL",
-        "images": [
-          {
-            "anchor": "O Cenário da Infraestrutura de Inteligência Artificial",
-            "query_en": "AI data center infrastructure servers"
-          },
-          {
-            "anchor": "Participação no K-AI Alliance Seoul",
-            "query_en": "AI conference panel presentation"
-          },
-          {
-            "anchor": "Destaques da Proposta",
-            "query_en": "Compute Express Link CXL technology hardware"
-          }
-        ]
-      }
-    },
-    {
-      "id": "db459e93-c075-4ffb-b8c9-027936366bc0",
-      "title": "Hanwha Systems conquista certificação de qualidade da OTAN",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Hanwha Systems defense technology",
-        "images": [
-          {
-            "anchor": "O padrão AQAP-2110",
-            "query_en": "NATO quality assurance standard certification"
-          }
-        ]
-      }
-    },
-    {
-      "id": "c079a48c-2360-4475-b969-347bff07f266",
-      "title": "Sebang Lithium Battery acelera a produção de ESS nos Estados Unidos",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Sebang Lithium Battery US ESS production Ohio",
-        "images": [
-          {
-            "anchor": "A expansão da produção nos Estados Unidos",
-            "query_en": "Sebang Lithium Battery factory Ohio"
-          },
-          {
-            "anchor": "Parceria estratégica com a LG Energy Solution",
-            "query_en": "LG Energy Solution battery manufacturing"
-          }
-        ]
-      }
-    },
-    {
-      "id": "8d789049-daed-49b5-a569-08510288b1ee",
-      "title": "Autoridades belgas paralisam construção não autorizada de data center do Google",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Google data center construction halted Belgium Charleroi",
-        "images": [
-          {
-            "anchor": "Detalhes da paralisação em Charleroi",
-            "query_en": "Charleroi Belgium urban landscape"
-          },
-          {
-            "anchor": "Estrutura bruta do edifício já concluída no momento da suspensão",
-            "query_en": "unfinished data center construction site"
-          },
-          {
-            "anchor": "O impacto regulatório na expansão tecnológica",
-            "query_en": "European Union flag and regulatory building"
-          }
-        ]
-      }
-    },
-    {
-      "id": "8d602bed-0baf-4f0d-a899-a781a2aeee0d",
-      "title": "Rheinmetall e Telekom planejam concorrente europeu para o software da Palantir",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Rheinmetall Deutsche Telekom Palantir software competitor",
-        "images": [
-          {
-            "anchor": "O contexto da desconfiança com a Palantir",
-            "query_en": "Palantir software data analysis screen"
-          },
-          {
-            "anchor": "A parceria entre Rheinmetall e Telekom",
-            "query_en": "Deutsche Telekom headquarters building Berlin"
-          },
-          {
-            "anchor": "Desafios e próximos passos",
-            "query_en": "European data center cybersecurity servers"
-          }
-        ]
-      }
-    },
-    {
-      "id": "6570d502-a52b-461d-906b-1980e8252afe",
-      "title": "CarPlay Ultra: BMW mantém recusa e prioriza controle de dados e telas",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "BMW Apple CarPlay Ultra stance data security",
-        "images": [
-          {
-            "anchor": "A posição da BMW sobre o controle de dados",
-            "query_en": "BMW dashboard display screen technology"
-          },
-          {
-            "anchor": "O futuro da integração tradicional",
-            "query_en": "Apple CarPlay running on car dashboard"
-          }
-        ]
-      }
-    },
-    {
-      "id": "8eaa3ece-13ef-4a96-925b-65ae701ea0c3",
-      "title": "Alex Karp classifica a situação tecnológica da Alemanha como um desastre",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Alex Karp Palantir Germany tech disaster interview",
-        "images": [
-          {
-            "anchor": "Uma visão crítica sobre a tecnologia europeia",
-            "query_en": "Alex Karp Palantir CEO speaking"
-          },
-          {
-            "anchor": "A questão da soberania digital e da negligência",
-            "query_en": "Palantir software data analytics screen"
-          },
-          {
-            "anchor": "Contexto e exigências de cookies",
-            "query_en": "Golem de tech news website layout"
-          }
-        ]
-      }
-    },
-    {
-      "id": "5450cb77-da1e-48ee-a1c0-2c45f40cb713",
-      "title": "Teufel Anuncia Descontos Especiais de Black Friday em Linha de Áudio",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Teufel audio products Black Friday deals",
-        "images": [
-          {
-            "anchor": "Oportunidades em Equipamentos de Som",
-            "query_en": "Teufel loudspeakers and soundbar setup"
-          }
-        ]
-      }
-    },
-    {
-      "id": "fd38653d-50cd-48c8-9db1-ff98ac9d9bc2",
-      "title": "Uso de Inteligência Artificial em Empresas e Controle de Qualidade",
+      "id": "105c6d3d-eab4-4f1e-b96e-5729e9f50048",
+      "title": "A inteligência artificial precisará destruir a aldeia global para salvá-la?",
       "category": "Inteligência Artificial",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "artificial intelligence corporate governance enterprise control",
+        "video_query_en": "artificial intelligence data centers carbon footprint climate change",
         "images": [
           {
-            "anchor": "O Desafio do Controle em Inteligência Artificial",
-            "query_en": "business team reviewing artificial intelligence data"
+            "anchor": "A Promessa Climática e a Realidade dos Data Centers",
+            "query_en": "server racks data center technology"
           },
           {
-            "anchor": "Verificação rigorosa dos resultados produzidos por sistemas automatizados",
-            "query_en": "software quality assurance testing dashboard"
+            "anchor": "Projeções de Emissões até o final da década",
+            "query_en": "industrial smoke stacks carbon emissions climate change"
           }
         ]
       }
     },
     {
-      "id": "9cffce1a-7696-438a-bedf-d18a7470f342",
-      "title": "Áustria planeja banir óculos inteligentes em escolas para proteger privacidade",
+      "id": "e94aae87-ef6a-423d-af39-16afa64cd3e6",
+      "title": "A demografia como o calcanhar de Aquiles das ditaduras",
+      "category": "Ciência",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "history of census and demography ancient China",
+        "images": [
+          {
+            "anchor": "A relevância histórica dos dados populacionais",
+            "query_en": "ancient Chinese historical records manuscripts"
+          }
+        ]
+      }
+    },
+    {
+      "id": "968ff319-dcb2-405d-a469-4b0fb2a1afd5",
+      "title": "A nova 'sheconomy' da China coloca os homens como foco de entretenimento feminino",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "China sheconomy women entertainment market",
+        "images": [
+          {
+            "anchor": "O crescimento da economia voltada para as mulheres",
+            "query_en": "Chinese women entertainment shopping economy"
+          },
+          {
+            "anchor": "Exemplos de entretenimento e consumo feminino",
+            "query_en": "China theme park entertainment performance"
+          }
+        ]
+      }
+    },
+    {
+      "id": "0f2814a8-3d40-49a7-b60e-5ad0970fe559",
+      "title": "Homem é preso em Tóquio suspeito de usar falsa torre de celular para enviar golpes via SMS",
       "category": "Segurança",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "smart glasses ban schools privacy austria",
+        "video_query_en": "fake cell tower stingray catch mobile scam japan",
         "images": [
           {
-            "anchor": "O anúncio do Ministro da Educação",
-            "query_en": "austrian school classroom education"
+            "anchor": "Prisão em flagrante e investigações em Tóquio",
+            "query_en": "Tokyo police vehicle street Japan"
           },
           {
-            "anchor": "Motivações e riscos de privacidade",
-            "query_en": "privacy protection concept technology"
+            "anchor": "Ginza",
+            "query_en": "Ginza Tokyo busy street"
           },
           {
-            "anchor": "Cronograma pretendido",
-            "query_en": "calendar year 2027 planning"
+            "anchor": "Shinjuku",
+            "query_en": "Shinjuku Tokyo cityscape"
+          },
+          {
+            "anchor": "Shibuya",
+            "query_en": "Shibuya crossing Tokyo"
+          },
+          {
+            "anchor": "Como funcionava o esquema de fraude por SMS",
+            "query_en": "mobile phone SMS text scam warning"
+          },
+          {
+            "anchor": "Impacto e medidas das autoridades",
+            "query_en": "telecommunications security tower equipment"
           }
         ]
       }
     },
     {
-      "id": "b5cfd54c-75fa-443c-abdf-4d67aedf5e0b",
-      "title": "Novos Rumores Apontam para o Lançamento de Três Modelos de iPhone no Início de 2027",
-      "category": "Smartphones",
+      "id": "f95da33a-f0e1-438b-9a74-daa1fb1a20ce",
+      "title": "O debate sobre trabalhadores estrangeiros no Japão esbarra na barreira do idioma",
+      "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Apple iPhone future releases rumor 2027",
+        "video_query_en": "Japan foreign workers labor shortage policy",
         "images": [
           {
-            "anchor": "Os Novos Modelos Esperados",
-            "query_en": "Apple iPhone lineup concept"
+            "anchor": "O novo debate sobre a mão de obra estrangeira",
+            "query_en": "Japan foreign worker policy meeting expert panel"
           },
           {
-            "anchor": "iPhone 18",
-            "query_en": "Apple iPhone smartphone"
-          },
-          {
-            "anchor": "iPhone 18e",
-            "query_en": "Apple iPhone budget edition"
-          },
-          {
-            "anchor": "iPhone Air 2",
-            "query_en": "Ultra thin smartphone design"
-          },
-          {
-            "anchor": "Perspectivas para o Portfólio",
-            "query_en": "Apple smartphones display"
+            "anchor": "A realidade prática da escassez de trabalhadores",
+            "query_en": "Japan hospital meal preparation kitchen workers"
           }
         ]
       }
     },
     {
-      "id": "e060ec89-eb37-4bcf-8b30-cda4ec55a8e2",
-      "title": "Notebook: Mais RAM para o MacBook Neo 2",
-      "category": "Computadores",
+      "id": "3c190e12-0bc4-4a2c-8427-8128d07ae55a",
+      "title": "Tradicional encontro de imoni da região de Tohoku é realizado em Bangkok",
+      "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Apple MacBook Neo 2 RAM A19 Pro Bloomberg leak",
+        "video_query_en": "Tohoku traditional imoni gathering Bangkok Japan",
         "images": [
           {
-            "anchor": "O desenvolvimento do sucessor",
-            "query_en": "Apple laptop computer workspace mockup"
-          },
-          {
-            "anchor": "Desempenho e especificações técnicas",
-            "query_en": "Apple silicon processor chip close up"
-          },
-          {
-            "anchor": "Chip A19 Pro para maior velocidade e eficiência",
-            "query_en": "Apple M series processor chip macro"
-          },
-          {
-            "anchor": "12 gigabytes de RAM para multitarefa aprimorada",
-            "query_en": "computer motherboard RAM memory sticks"
-          },
-          {
-            "anchor": "Projeto focado em acelerar o desempenho geral do notebook",
-            "query_en": "sleek modern laptop computer on desk"
+            "anchor": "O Encontro Cultural em Bangkok",
+            "query_en": "Imoni festival event in Bangkok Thailand"
           }
         ]
       }
     },
     {
-      "id": "214049b2-306c-46ac-ab34-16caa9ee8568",
-      "title": "Audio-Technica ATH-CKS50TW2 em promoção: Fones sem fio com IP57 e cancelamento de ruído por 17.000 ienes",
-      "category": "Smartphones",
+      "id": "f1ae982a-5c3e-4663-a5cf-85a6d2cd260d",
+      "title": "Japão avalia remover referência aos princípios não nucleares de regras de transferência de armas",
+      "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Audio-Technica ATH-CKS50TW2 review",
+        "video_query_en": "Japan defense equipment transfer nonnuclear principles Sanae Takaichi",
         "images": [
           {
-            "anchor": "Destaques e especificações técnicas do Audio-Technica ATH-CKS50TW2",
-            "query_en": "Audio-Technica ATH-CKS50TW2 wireless earbuds"
+            "anchor": "O contexto da mudança nas diretrizes de defesa",
+            "query_en": "Japanese Prime Minister Sanae Takaichi official portrait"
           },
           {
-            "anchor": "Contexto da promoção no mercado japonês",
-            "query_en": "Amazon Japan package delivery box"
+            "anchor": "Cronograma e ligação com documentos de segurança",
+            "query_en": "Japanese National Diet building Tokyo security meeting"
+          },
+          {
+            "anchor": "Histórico das regras de transferência de armamentos",
+            "query_en": "Shinzo Abe press conference defense policy"
           }
         ]
       }
     },
     {
-      "id": "f49e3e75-6791-410f-9a5c-812ff0f3138e",
-      "title": "Bose QuietComfort Ultra Earbuds LE (第2世代)がセールで23％オフの3万600円に",
-      "category": "Smartphones",
+      "id": "e1e71d56-022d-4edb-920b-95dbd684af26",
+      "title": "Ayala aposta em laços mais profundos com a Mitsubishi para impulsionar o setor imobiliário nas Filipinas",
+      "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Bose QuietComfort Ultra Earbuds review",
+        "video_query_en": "Ayala Corporation Mitsubishi partnership business",
         "images": [
           {
-            "anchor": "高性能なノイズキャンセリング機能",
-            "query_en": "Bose QuietComfort Ultra Earbuds noise cancellation"
+            "anchor": "A expansão da parceria entre Ayala e Mitsubishi",
+            "query_en": "Ayala Corporation building Manila"
           },
           {
-            "anchor": "イマーシブオーディオと最新のシネマモード",
-            "query_en": "Bose QuietComfort Ultra Earbuds immersive audio"
+            "anchor": "A visão da nova geração de liderança",
+            "query_en": "Mariana Zobel de Ayala"
           },
           {
-            "anchor": "セールでの購入機会",
-            "query_en": "Bose QuietComfort Ultra Earbuds charging case"
+            "anchor": "O contexto econômico e regional",
+            "query_en": "Singapore business district skyline"
           }
         ]
       }
     },
     {
-      "id": "c708d80e-101b-4138-a283-19ffe1279ab1",
-      "title": "Fones de ouvido sem fio Victor WOOD master com diafragma de madeira entram em promoção com 19% de desconto",
-      "category": "Smartphones",
+      "id": "02ad1904-5a39-4905-9dd4-69d4e525e631",
+      "title": "Fornecedora da Nvidia, Ibiden investe US$ 12,5 bilhões em capacidade de substratos para chips de IA",
+      "category": "Inteligência Artificial",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Victor WOOD master wireless earbuds review",
+        "video_query_en": "Ibiden semiconductor chip substrate manufacturing AI Nvidia",
         "images": [
           {
-            "anchor": "Inovação em materiais para reprodução sonora",
-            "query_en": "wooden driver wireless earbuds audio technology"
+            "anchor": "O contexto do investimento bilionário",
+            "query_en": "Ibiden factory Gifu Japan semiconductor manufacturing"
           },
           {
-            "anchor": "Descontos e posicionamento no mercado",
-            "query_en": "premium wireless earbuds charging case black"
+            "anchor": "A corrida pelo fornecimento de componentes avançados",
+            "query_en": "integrated circuit package substrates semiconductor chip"
+          },
+          {
+            "anchor": "Empresa envolvida: Ibiden, fabricante japonesa de componentes semicondutores.",
+            "query_en": "Ibiden headquarters Japan manufacturing plant"
           }
         ]
       }
     },
     {
-      "id": "554072bf-8de3-464a-86ff-d28256d267e5",
-      "title": "Marshall Major V: HeadFones com reprodução de até 100 horas entram em promoção por 16.980 ienes",
-      "category": "Smartphones",
+      "id": "55814f87-48db-46ee-81dc-da82a23535db",
+      "title": "Lider norte-coreano Kim Jong Un visitará a China em breve a convite de Xi Jinping",
+      "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Marshall Major V wireless headphones review",
+        "video_query_en": "Kim Jong Un visit China Xi Jinping",
         "images": [
           {
-            "anchor": "Detalhes da Promoção e Desconto",
-            "query_en": "Marshall Major V headphones box and discount sale"
+            "anchor": "O Anúncio da Visita Oficial",
+            "query_en": "Kim Jong Un Xi Jinping meeting"
           },
           {
-            "anchor": "Desempenho e Bateria de Longa Duração",
-            "query_en": "Marshall Major V wireless headphones charging on Qi pad"
+            "anchor": "Contexto Geopolítico Regional",
+            "query_en": "Shenzhen skyline China geopolitics"
           },
           {
-            "anchor": "Outras Ofertas em Destaque na Campanha",
-            "query_en": "Bose QuietComfort Ultra Earbuds wireless earbuds"
-          },
-          {
-            "anchor": "O fone sem fio Victor WOOD master com preço promocional de 34.000 ienes após um corte de 19 por cento",
-            "query_en": "Victor WOOD master wireless headphones"
-          },
-          {
-            "anchor": "O modelo Bose QuietComfort Ultra Earbuds LE com cancelamento de ruído e preço reduzido em 23 por cento para 36.600 ienes",
-            "query_en": "Bose QuietComfort Ultra Earbuds in case"
-          },
-          {
-            "anchor": "O fone Audio-Technica ATH-CKS50TW2 com certificação IP57 de resistência à água e preço de 17.000 ienes com desconto de 22 por cento",
-            "query_en": "Audio-Technica ATH-CKS50TW2 wireless earbuds"
+            "anchor": "Detalhes da Cobertura de Mídia",
+            "query_en": "Seoul railway station news broadcast"
           }
         ]
       }
     },
     {
-      "id": "4c9f428f-c5aa-4e0d-8193-3cae42180113",
-      "title": "Aposta no Mouse Mode: Conheça Mouse Work, o jogo do Switch 2 que quer ser o novo Snipperclips",
-      "category": "Games",
+      "id": "c0da0ea1-01fb-42a4-8f21-a99945362d75",
+      "title": "Japan's top companies form nuclear fusion alliance for faster development",
+      "status": "error",
+      "error": "Categoria inválida retornada pelo Gemini: Energia"
+    },
+    {
+      "id": "bd7ac57f-9373-45ad-9456-1ab82193d9ed",
+      "title": "Empresa saudita avalia porto de Gwadar, no Paquistão, para exportações de gás do Afeganistão",
+      "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Mouse Work Switch 2 Nitrome trailer gameplay",
+        "video_query_en": "Gwadar port Pakistan energy projects Afghanistan gas",
         "images": [
           {
-            "anchor": "Uma Aposta Ousada no Switch 2",
-            "query_en": "Nintendo Switch 2 Joy-Con controllers Mouse Mode"
+            "anchor": "Desafios políticos e geopolíticos na região",
+            "query_en": "Pakistan Afghanistan border mountains landscape"
           },
           {
-            "anchor": "Da Espera ao Lançamento em Dezembro",
-            "query_en": "Nitrome developers studio office"
+            "anchor": "Arábia Saudita",
+            "query_en": "Saudi Arabia Riyadh skyline modern city"
+          },
+          {
+            "anchor": "Paquistão",
+            "query_en": "Pakistan flag and government building Islamabad"
+          },
+          {
+            "anchor": "Afeganistão",
+            "query_en": "Afghanistan landscape mountains and valley"
+          },
+          {
+            "anchor": "O papel estratégico do porto de Gwadar",
+            "query_en": "Gwadar port ships infrastructure Pakistan"
           }
         ]
       }
     },
     {
-      "id": "72cd6bb8-0ca0-407e-af9c-5d18ffe0643b",
-      "title": "Melhores ofertas de Cyber Monday focadas em tecnologia retrô, vinis e acessórios clássicos",
-      "category": "Games",
+      "id": "98ae7669-357b-42b9-83e5-3f1190e60e80",
+      "title": "Eleições em Taiwan complicam estratégia do KMT para destituir o presidente Lai",
+      "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Cyber Monday retro tech deals and vinyl turntables shopping guide",
+        "video_query_en": "Taiwan elections KMT President Lai Ching-te",
         "images": [
           {
-            "anchor": "O cenário dos descontos retrô e os principais destaques",
-            "query_en": "retro tech gadgets vintage items shopping display"
+            "anchor": "O impacto da derrota em Taichung",
+            "query_en": "Lu Shiow-yen Taichung mayor"
           },
           {
-            "anchor": "Controles, consoles e portáteis para jogos clássicos",
-            "query_en": "retro handheld gaming console gamepad controller"
+            "anchor": "Mayor Lu Shiow-yen esperava uma comemoração que impulsionasse sua trajetória política rumo ao cargo mais alto do país.",
+            "query_en": "Lu Shiow-yen Kuomintang Taiwan"
           },
           {
-            "anchor": "Câmeras instantâneas, áudio e toca-discos",
-            "query_en": "vintage vinyl turntable record player and instant camera"
+            "anchor": "Johnny Chiang sofreu uma derrota inesperada na disputa pela prefeitura de Taichung contra Ho Hsin-chun, do DPP.",
+            "query_en": "Johnny Chiang politician Taiwan"
           },
           {
-            "anchor": "Brinquedos icônicos e colecionáveis físicos",
-            "query_en": "retro toys furby tamagotchi physical media box set"
+            "anchor": "A prefeita encerrou a noite de sábado com uma expressão severa ao lado de outros líderes do KMT, digerindo o revés eleitoral.",
+            "query_en": "Kuomintang headquarters Taiwan election night"
+          },
+          {
+            "anchor": "O cenário político e os desdobramentos",
+            "query_en": "Taiwan local elections results"
+          }
+        ]
+      }
+    },
+    {
+      "id": "af6e0f2e-de1c-41ab-a8ca-93e02af0742f",
+      "title": "Papua-Nova Guiné trocou Taiwan por apoio da China em Bougainville, revela Marape",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Papua New Guinea Taiwan China Bougainville James Marape",
+        "images": [
+          {
+            "anchor": "Os Motivos da Troca Diplomática",
+            "query_en": "James Marape Papua New Guinea prime minister"
+          },
+          {
+            "anchor": "O Contexto da Votação em Bougainville",
+            "query_en": "Bougainville autonomous region landscape"
+          },
+          {
+            "anchor": "Encontros de Altos Líderes",
+            "query_en": "Xi Jinping James Marape meeting"
+          },
+          {
+            "anchor": "O fechamento do escritório econômico taiwanês marcou uma mudança drástica na diplomacia bilateral da Papua-Nova Guiné.",
+            "query_en": "Papua New Guinea parliament building"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1611aeb5-03c2-43a1-ba5e-c142c249ef81",
+      "title": "Ex-presidente das Filipinas Rodrigo Duterte se declara inocente em julgamento no TPI",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Rodrigo Duterte trial ICC International Criminal Court",
+        "images": [
+          {
+            "anchor": "O início do julgamento em Haia",
+            "query_en": "International Criminal Court building in The Hague"
+          },
+          {
+            "anchor": "As acusações e a expectativa de duração",
+            "query_en": "Rodrigo Duterte former president of the Philippines"
+          }
+        ]
+      }
+    },
+    {
+      "id": "81d38ef2-cf93-4f2c-96da-f5a92a583363",
+      "title": "Malásia busca IPOs maiores para impulsionar valor do mercado de ações",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Bursa Malaysia IPO stock market Kuala Lumpur",
+        "images": [
+          {
+            "anchor": "Estratégias para Atrair Grandes Listagens",
+            "query_en": "Bursa Malaysia building Kuala Lumpur stock exchange"
+          },
+          {
+            "anchor": "Perspectivas e Contexto Regional",
+            "query_en": "Kuala Lumpur financial district skyline Malaysia"
+          }
+        ]
+      }
+    },
+    {
+      "id": "363543bd-26a7-467c-b2d1-f674e13adcc8",
+      "title": "JR East vai fornecer trens-bala E5 Shinkansen para projeto ferroviário de alta velocidade na Índia",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "JR East E5 Shinkansen train India high speed rail project",
+        "images": [
+          {
+            "anchor": "Detalhes do Projeto e Cronograma",
+            "query_en": "E5 Series shinkansen bullet train JR East"
+          },
+          {
+            "anchor": "Contexto da Concorrência Global e Regional",
+            "query_en": "India high speed rail construction project"
+          },
+          {
+            "anchor": "Desafios para a Infraestrutura Japonesa",
+            "query_en": "Japan shinkansen train exterior station"
+          }
+        ]
+      }
+    },
+    {
+      "id": "570082b0-ee19-4f9d-aea2-83e7f519d5bd",
+      "title": "P&P Advisory e Modular Management Ampliam Parceria em Inteligência Artificial para Manufatura",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Modular Management manufacturing artificial intelligence partnership",
+        "images": [
+          {
+            "anchor": "Uma Parceria Estratégica em Desenvolvimento",
+            "query_en": "manufacturing research and development artificial intelligence"
+          },
+          {
+            "anchor": "Foco em Pesquisa e Desenvolvimento",
+            "query_en": "industrial modular design technology"
+          }
+        ]
+      }
+    },
+    {
+      "id": "0899aa05-3d2a-42d7-af5d-6e1ee0601338",
+      "title": "Coontec e DNV ampliam parceria para focar em segurança funcional",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Coontec DNV industrial control systems safety cybersecurity partnership",
+        "images": [
+          {
+            "anchor": "Nova parceria estratégica",
+            "query_en": "industrial control systems safety cybersecurity partnership"
+          },
+          {
+            "anchor": "Foco em sistemas críticos",
+            "query_en": "emergency shutdown industrial safety system"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c6fa2239-7a66-49e4-af1b-5a96f7d7eceb",
+      "title": "SK Shieldus firma parceria com escritório Dongin para resposta a incidentes cibernéticos",
+      "category": "Segurança",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "SK Shieldus cybersecurity incident response partnership",
+        "images": [
+          {
+            "anchor": "O aumento das ameaças cibernéticas",
+            "query_en": "cybersecurity attack hacking digital threat"
+          },
+          {
+            "anchor": "O contexto regulatório e estatístico",
+            "query_en": "Ministry of Science and ICT South Korea building"
+          }
+        ]
+      }
+    },
+    {
+      "id": "3726fb6b-f975-4f6d-b5a3-3fef2a5d86d2",
+      "title": "Voiceye muda de nome para SGA VE e fortalece identidade de marca do Grupo SGA",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "SGA Solutions corporate branding announcement",
+        "images": [
+          {
+            "anchor": "Reestruturação de marca no Grupo SGA",
+            "query_en": "corporate brand identity business strategy"
+          },
+          {
+            "anchor": "Novos planos e perspectivas futuras",
+            "query_en": "business cooperation technology company meeting"
+          }
+        ]
+      }
+    },
+    {
+      "id": "4b69ff56-7d70-4cd0-8466-6fe5b2cd807e",
+      "title": "Samsung Heavy Industries cancela ações em tesouraria avaliadas em 970,3 bilhões de wons",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Samsung Heavy Industries treasury shares cancellation",
+        "images": [
+          {
+            "anchor": "Decisão do Conselho de Administração",
+            "query_en": "Samsung Heavy Industries corporate building"
+          },
+          {
+            "anchor": "Detalhes da Operação Financeira",
+            "query_en": "stock market financial chart graph"
+          },
+          {
+            "anchor": "Contexto das Ações",
+            "query_en": "business board meeting presentation"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a6a512fa-9cc2-439d-a23f-a16f9926a1a7",
+      "title": "HD Hydrogen Garante Aporte de 400 Bilhões de Wons do Fundo Nacional de Crescimento",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "HD Hydrogen fuel cell HD Hyundai",
+        "images": [
+          {
+            "anchor": "Seleção Histórica no Fundo Nacional de Crescimento",
+            "query_en": "HD Hyundai hydrogen fuel cell technology"
+          },
+          {
+            "anchor": "Estrutura do Financiamento",
+            "query_en": "clean energy investment finance building"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d213f1ae-2ed0-43a6-8ffc-298d6aaccdee",
+      "title": "PNT desenvolve sistema autônomo baseado em inteligência artificial para fabricação de eletrodos de bateria",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "PNT AI autonomous manufacturing battery electrodes digital twin",
+        "images": [
+          {
+            "anchor": "Detalhes do Projeto e Tecnologias Envolvidas",
+            "query_en": "battery electrode manufacturing factory production line"
+          },
+          {
+            "anchor": "Inteligência artificial para controle autônomo de processos",
+            "query_en": "artificial intelligence industrial automation factory"
+          },
+          {
+            "anchor": "Tecnologia de gêmeo digital para simulação e monitoramento",
+            "query_en": "digital twin technology industrial manufacturing simulation"
+          },
+          {
+            "anchor": "Foco específico em linhas de produção de eletrodos LFP",
+            "query_en": "lithium iron phosphate LFP battery electrode"
+          },
+          {
+            "anchor": "Parcerias e Financiamento Governamental",
+            "query_en": "Korea Institute of Machinery and Materials building"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1d79b87b-bd98-4059-add3-4bc64565eeb8",
+      "title": "SK ecoplant e Hyosung Heavy Industries se unem para desenvolver sistemas de energia para data centers de IA",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "SK ecoplant Hyosung Heavy Industries AI data center power systems",
+        "images": [
+          {
+            "anchor": "Acordo Estratégico para o Setor de IA",
+            "query_en": "AI data center power infrastructure technology"
+          },
+          {
+            "anchor": "SK ecoplant",
+            "query_en": "SK ecoplant headquarters building Seoul"
+          },
+          {
+            "anchor": "Hyosung Heavy Industries",
+            "query_en": "Hyosung Heavy Industries electrical equipment power system"
+          }
+        ]
+      }
+    },
+    {
+      "id": "06781422-a33b-4655-91c1-a20c44aeccd9",
+      "title": "KT&G entra no mercado indonésio de tabaco aquecido",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "KT&G heated tobacco market Indonesia",
+        "images": [
+          {
+            "anchor": "A expansão no mercado asiático",
+            "query_en": "KT&G corporate office building"
+          },
+          {
+            "anchor": "Importância estratégica e antecedentes",
+            "query_en": "Jakarta city skyline capital Indonesia"
+          }
+        ]
+      }
+    },
+    {
+      "id": "f9763fef-75e7-413c-bbff-b8e5253c9381",
+      "title": "DAPA assina contrato de 170 bilhões de wons com a Hanwha Aerospace para o desenvolvimento de espoleta de correção balística",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Hanwha Aerospace ballistic correction fuze DAPA",
+        "images": [
+          {
+            "anchor": "Detalhes do Projeto e Cronograma",
+            "query_en": "Hanwha Aerospace factory and defense manufacturing South Korea"
+          },
+          {
+            "anchor": "A Tecnologia da Espoleta de Correção Balística",
+            "query_en": "ballistic correction fuze military technology ammunition"
           }
         ]
       }
@@ -709,113 +680,97 @@
       "error": "Categoria inválida retornada pelo Gemini: Negócios"
     },
     {
-      "id": "dcdc30fb-31b2-4315-a5da-af94874c257b",
-      "title": "Como adicionar e personalizar widgets no CarPlay para melhorar sua experiência ao dirigir",
-      "category": "Smartphones",
+      "id": "dfce5217-5379-480a-8e1a-73751c854abf",
+      "title": "Hyundai lança o elétrico Ioniq 3 no Reino Unido com preço inicial atraente",
+      "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Apple CarPlay widgets customization guide iOS",
+        "video_query_en": "Hyundai Ioniq 3 review electric hot hatch UK",
         "images": [
           {
-            "anchor": "Como comecar a adicionar widgets no CarPlay",
-            "query_en": "iPhone CarPlay settings screen dashboard"
+            "anchor": "Preços e versões disponíveis",
+            "query_en": "Hyundai Ioniq 3 exterior design UK"
           },
           {
-            "anchor": "Widgets recomendados para o CarPlay",
-            "query_en": "Apple CarPlay dashboard displaying widgets"
+            "anchor": "Tecnologia e interior",
+            "query_en": "Hyundai Ioniq 3 interior infotainment screen"
+          },
+          {
+            "anchor": "Expectativa de mercado e ausência nos Estados Unidos",
+            "query_en": "Hyundai Ioniq 3 front view electric car"
           }
         ]
       }
     },
     {
-      "id": "e7ba63ac-ce7d-4216-bc02-460ee09b997b",
-      "title": "Vale a pena contratar garantia estendida para TVs e notebooks?",
+      "id": "a9954985-a0c6-4d3b-8ca1-58193f722747",
+      "title": "Quais são as limitações de usar um adaptador de USB-C para HDMI?",
       "category": "Computadores",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "are laptop and tv extended warranties worth it analysis",
+        "video_query_en": "USB-C to HDMI adapter limitations and signals explained",
         "images": [
           {
-            "anchor": "Por que a garantia estendida costuma ser um desperdício",
-            "query_en": "broken television screen electronics repair"
+            "anchor": "Como funciona a transmissão de USB-C para HDMI",
+            "query_en": "USB-C to HDMI adapter connected to laptop"
           },
           {
-            "anchor": "A obsolescência e a relação de custo versus reparo",
-            "query_en": "person shopping for new laptop in retail store"
-          },
-          {
-            "anchor": "Para cobrir uma televisão de 1.300 dólares, redes como a Best Buy cobram aproximadamente 160 dólares por dois anos de proteção ou 280 dólares por cinco anos.",
-            "query_en": "modern flat screen smart tv in living room"
-          },
-          {
-            "anchor": "Quando a garantia estendida realmente faz sentido",
-            "query_en": "professional working on modern laptop computer at desk"
+            "anchor": "Um guia prático sobre os sinais HDMI",
+            "query_en": "HDMI 2.1 cable and high speed connectors"
           }
         ]
       }
     },
     {
-      "id": "9a2eb1bb-bc3c-4bba-8470-605f9c55ff3e",
-      "title": "Instagram testa internamente o modo somente leitura para assinantes Plus",
-      "category": "Internet",
+      "id": "bde34eca-df82-40a2-beec-c24842ec727e",
+      "title": "A revolução da engenharia reversa: como jogos clássicos ganham nova vida na web, em realidade virtual e muito mais",
+      "category": "Games",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Instagram read only mode feature",
+        "video_query_en": "retro gaming decompilation recompilation analysis",
         "images": [
           {
-            "anchor": "A descoberta do recurso",
-            "query_en": "Alessandro Paluzzi software developer social media"
+            "anchor": "Os desafios legais e éticos da engenharia reversa",
+            "query_en": "retro video game cartridge vintage hardware"
           },
           {
-            "anchor": "Como funciona o modo somente leitura",
-            "query_en": "Instagram app interface mobile browsing"
-          },
-          {
-            "anchor": "Posicionamento oficial da Meta",
-            "query_en": "Meta company headquarters sign"
-          },
-          {
-            "anchor": "Preocupações de segurança",
-            "query_en": "cybersecurity warning data privacy lock"
+            "anchor": "Novas fronteiras para os clássicos",
+            "query_en": "classic video game controller modern setup"
           }
         ]
       }
     },
     {
-      "id": "886c5053-a10e-407a-a245-fd737cd57719",
-      "title": "Wikimedia aponta agentes da OpenAI em pane e atividades não autorizadas",
-      "category": "Inteligência Artificial",
+      "id": "2d0608a0-502b-4c84-8793-304f69d57d29",
+      "title": "Matic é o primeiro robô aspirador a receber isenção de banimento da FCC",
+      "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Wikimedia OpenAI AI agents unauthorized activity outage",
+        "video_query_en": "Matic robot vacuum review and manufacturing",
         "images": [
           {
-            "anchor": "Investigação e Detecção de Atividades da OpenAI",
-            "query_en": "Wikimedia Foundation server infrastructure data center"
+            "anchor": "O contexto da decisão da FCC",
+            "query_en": "FCC logo government building Washington DC"
           },
           {
-            "anchor": "Edições Não Autorizadas e Ferramentas Afetadas",
-            "query_en": "Wikipedia website editing interface on computer screen"
+            "anchor": "Por que o Matic não precisava da isenção",
+            "query_en": "Matic robot vacuum cleaner"
           },
           {
-            "anchor": "Impacto na Infraestrutura e Coleta Massiva de Dados",
-            "query_en": "Data analytics dashboard server logs error warning"
+            "anchor": "Uso de um chip Wi-Fi e Bluetooth Intel AX210 convencional, o mesmo componente encontrado em computadores desktop e notebooks, que já carrega sua própria aprovação da FCC.",
+            "query_en": "Intel WiFi chip component macro"
           },
           {
-            "anchor": "Cobrança por Segurança e Alternativas de Acesso",
-            "query_en": "Cybersecurity concept digital lock data protection"
+            "anchor": "Montagem física dos robôs realizada inteiramente na cidade de Mountain View, no estado da Califórnia, o que elimina barreiras voltadas especificamente para o controle de importações.",
+            "query_en": "California tech factory assembly line"
           },
           {
-            "anchor": "Mineração intensiva de dados por crawlers em milhões de páginas do Wikidata e Wikimedia Commons.",
-            "query_en": "Wikidata logo and open source database concept"
+            "anchor": "Ausência de uma aprovação genérica de marca por parte da FCC, já que a agência concedeu a isenção de forma específica apenas para os modelos 4MA0001 e 4DK0008.",
+            "query_en": "Mehul Nariyawala Matic robot"
           },
           {
-            "anchor": "Centenas de milhares de consultas ao Wikidata Query Service gerando sobrecarga potencial.",
-            "query_en": "Database query code on computer screen"
-          },
-          {
-            "anchor": "Pane registrada em maio possivelmente ligada ao volume de requisições de agentes autônomos.",
-            "query_en": "Server offline error message on computer screen"
+            "anchor": "O valor estratégico da fabricação local",
+            "query_en": "Nvidia hardware processor chip"
           }
         ]
       }
