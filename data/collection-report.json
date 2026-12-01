@@ -1,859 +1,1068 @@
 {
-  "updated_at": "2026-11-30T11:44:13.819Z",
+  "updated_at": "2026-12-01T02:19:36.094Z",
   "inserted": [
     {
-      "id": "03251dbc-e7fd-4f46-bfd3-3c6c0c5675c5",
-      "title": "The best Cyber Monday deals we’ve found so far",
+      "id": "aa669733-e4c0-47b8-8b7a-9d55dc772a63",
+      "title": "Allstate’s tech outage enters second week as some systems come back online",
+      "source": "TechCrunch"
+    },
+    {
+      "id": "554e0ce8-e6d9-43d6-bfbf-1e304fdd4011",
+      "title": "Nine European gadgets worth gifting this holiday season",
+      "source": "TechCrunch"
+    },
+    {
+      "id": "58229d74-439c-44dc-ad21-1de281fab572",
+      "title": "OpenAI echoes Anthropic&#8217;s call to pace AI, minus the details",
+      "source": "TechCrunch"
+    },
+    {
+      "id": "44ca09ab-86f4-46b8-9d18-eb8ff16fe78c",
+      "title": "Nvidia is reportedly considering &#8216;sweeping changes&#8217; to its board following the Jensen Huang crisis",
+      "source": "TechCrunch"
+    },
+    {
+      "id": "a1135d49-a4b3-4f44-83f5-44f91a026bfa",
+      "title": "OpenAI&#8217;s latest model cracked a historical mystery. That&#8217;s a warning for the future.",
+      "source": "TechCrunch"
+    },
+    {
+      "id": "4f1e7d2d-492b-41e1-9480-c6000fa06283",
+      "title": "Automattic&#8217;s troubles continue with more layoffs, sources say",
+      "source": "TechCrunch"
+    },
+    {
+      "id": "1baff994-8ebb-4dda-ad2a-6b30b5a7c06b",
+      "title": "UK says cyberattack on pensions department was &#8216;AI-enabled&#8217;",
+      "source": "TechCrunch"
+    },
+    {
+      "id": "bfd61cea-2853-44a4-b290-2c3ac0c8ad92",
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "source": "TechCrunch"
+    },
+    {
+      "id": "a66cd085-da33-4ae1-b3a3-e5e24b480584",
+      "title": "Google backtracks on controversial AI training policy",
+      "source": "TechCrunch"
+    },
+    {
+      "id": "b07258b3-5098-4ec3-9849-e566d082fa0a",
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "source": "TechCrunch"
+    },
+    {
+      "id": "013e7edd-5835-4565-bbd8-ddaca0d864a4",
+      "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+      "source": "Ars Technica"
+    },
+    {
+      "id": "a07f000e-12bf-4a7f-8b00-76584c59fb88",
+      "title": "February&#039;s Steam Next Fest is canceled as Valve is swamped by AI slop",
+      "source": "Ars Technica"
+    },
+    {
+      "id": "687252fb-ef89-4cf3-add3-898883ce41ab",
+      "title": "China’s new export rules may block US access to robotics hardware",
+      "source": "Ars Technica"
+    },
+    {
+      "id": "95d66e6b-5de9-4b44-ba20-68242f1834db",
+      "title": "Apple launches its first (RED) products in three years",
+      "source": "Ars Technica"
+    },
+    {
+      "id": "db0b26fc-70b8-4810-be40-d1f8282c89b4",
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "source": "Ars Technica"
+    },
+    {
+      "id": "7ae7113f-7027-4711-886f-becc37c3fb84",
+      "title": "Trump FCC chair shrugs off ABC&#039;s court win, vows to keep punishing TV networks",
+      "source": "Ars Technica"
+    },
+    {
+      "id": "98d06ecc-9747-43e2-9052-8a10b7dc5067",
+      "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+      "source": "Ars Technica"
+    },
+    {
+      "id": "3d6b3092-5eb2-4397-b8da-49b3ec60277a",
+      "title": "The Star Wars: Starfighter teaser is finally here",
+      "source": "Ars Technica"
+    },
+    {
+      "id": "d59bcb90-d74a-4919-9fa9-bb71a6c59352",
+      "title": "Google announces expansion of SMS verification to unlock suspended accounts",
+      "source": "Ars Technica"
+    },
+    {
+      "id": "6f57b714-866c-40c8-8e50-a37d02fa47f1",
+      "title": "You could add hours to your MacBook's battery life with a browser switch",
+      "source": "Engadget"
+    },
+    {
+      "id": "4d84fc47-e0a7-49da-a896-3b42f29eb967",
+      "title": "8 Useful Chrome 157 Features For Googlebook You Should Know About",
+      "source": "Engadget"
+    },
+    {
+      "id": "879fbe24-c5b9-4a49-9c03-0e881b7e3f9d",
+      "title": "3 ways to get your phone ready for a holiday road trip",
+      "source": "Engadget"
+    },
+    {
+      "id": "8faca455-c221-43ff-93d3-f5de43a01741",
+      "title": "Apple's Spotlight can do a lot more than just search for apps",
+      "source": "Engadget"
+    },
+    {
+      "id": "fe063df8-68c1-4049-bce3-12f7bd98b774",
+      "title": "When are solar panels worth the investment in your home?",
+      "source": "Engadget"
+    },
+    {
+      "id": "bf6af7f8-b936-4407-a10b-1abad016d00a",
+      "title": "These TVs are selling for less than half price this Cyber Monday, with up to $1,200 off",
+      "source": "Engadget"
+    },
+    {
+      "id": "72207530-fbcf-4346-b72f-86cfae9457e6",
+      "title": "Cursor has been officially Grok-ified",
+      "source": "Engadget"
+    },
+    {
+      "id": "8ea48ab5-6647-49b8-b3dd-e328832aeaad",
+      "title": "A spyware app was reportedly on the App Store for six months",
+      "source": "Engadget"
+    },
+    {
+      "id": "9fb7b9f9-8791-4536-aaaa-659ac74eaf9b",
+      "title": "Apple Calendar users are getting two new features with iOS 27.3",
+      "source": "Engadget"
+    },
+    {
+      "id": "701935cc-f237-4c31-b531-c5ae95a900b3",
+      "title": "Google is adding a new way to opt out of its AI training programs",
+      "source": "Engadget"
+    },
+    {
+      "id": "ec5b0f90-1808-417b-a776-ab9bfbe29056",
+      "title": "Many of our favorite holiday gifts are heavily discounted for Cyber Monday",
       "source": "The Verge"
     },
     {
-      "id": "b3c6e62f-09ab-4d76-a8ba-57262d383e04",
-      "title": "Apple’s trusty USB-C EarPods are half off during Cyber Monday",
+      "id": "b10666d3-2418-416e-9370-3d946fe20abf",
+      "title": "8BitDo’s Ultimate 2 is a Verge-favorite controller that’s rarely under $50 dollars",
       "source": "The Verge"
     },
     {
-      "id": "64e671ca-973b-4642-b49b-a280fdf25e62",
-      "title": "US county court is now paper-only following cybersecurity incident",
+      "id": "a2e9695f-0831-47d6-9ab1-af4f67ec825c",
+      "title": "I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too",
       "source": "The Verge"
     },
     {
-      "id": "6ca5709d-0c3d-4e7a-a502-3429f83c055c",
-      "title": "Metro closes GameCentral after 16 years of coverage",
+      "id": "e1543a37-6a00-47a1-8dc0-fc1d6f85e5ac",
+      "title": "Anthropic says its AI hasn’t broken current encryption standards",
+      "source": "The Verge"
+    },
+    {
+      "id": "4a3fb8eb-cbe4-4f43-b7c3-38dd6f1c1cab",
+      "title": "Ugreen’s 240W USB-C cable with a built-in screen is a Cyber Monday bargain at $16",
+      "source": "The Verge"
+    },
+    {
+      "id": "dc5c6134-fcb2-4115-b26a-341e1ba0a6d1",
+      "title": "The College Board says SAT test taker data was breached with help from AI",
+      "source": "The Verge"
+    },
+    {
+      "id": "89e79a39-6f4f-4623-87be-1c9b3ca47088",
+      "title": "GTA 6 This Is a Free Call From… walkthrough: How to pick up Shayna",
       "source": "VGC"
     },
     {
-      "id": "819e4821-190d-42b7-adf9-ecf74d9ac19f",
-      "title": "How to Open the Evergreen Cabin and Get the Tallaloko Knife in GTA 6",
+      "id": "b6e23497-05eb-4d5a-b56e-ba4e659e443c",
+      "title": "GTA 6 Heavy Lifting walkthrough",
       "source": "VGC"
     },
     {
-      "id": "cb801ff0-3342-424b-b376-40e28c3668da",
-      "title": "As PC players continue to wait for GTA 6, Red Dead Redemption 2 hits its all-time highest Steam concurrent player count",
+      "id": "670d37a1-643e-4c0b-a55d-2eab72e509df",
+      "title": "GTA 6 All Safe Codes: Every Safe Combination and Location",
       "source": "VGC"
     },
     {
-      "id": "a9ae35a1-4196-4da6-8c7a-2f6c9619ee51",
-      "title": "Feature: Last Chance to Buy These 80+ PS5, PS4 Games in PS Store&#039;s Black Friday Sale",
+      "id": "ac409c3e-b61b-4bc9-85bc-004bac3cd394",
+      "title": "GTA 6 Mushroom Trip: Find the secret mission and get a permanent Stamina boost",
+      "source": "VGC"
+    },
+    {
+      "id": "f93fd479-b305-421e-9e10-2d7a224fbeab",
+      "title": "GTA 6 The Album tops the Billboard 200, becoming the first video game soundtrack to even reach the top 20",
+      "source": "VGC"
+    },
+    {
+      "id": "9a02f649-b046-4409-8e0e-657f2bc909a9",
+      "title": "GTA 6: All Randy’s Wish List car locations",
+      "source": "VGC"
+    },
+    {
+      "id": "f58382eb-4692-404d-b9a4-e68120d6be47",
+      "title": "Fanatical&#8217;s latest Build Your Own Killer Bundle lets you pick and choose from 30 games for as low as $0.95 per title",
+      "source": "VGC"
+    },
+    {
+      "id": "6ae14a74-b2c2-4d46-b4d8-6a7f5cd63942",
+      "title": "Todd Howard says The Elder Scrolls 6: Sentinel&#8217;s progress is &#8216;where we planned to be&#8217;, with most of the studio now on it",
+      "source": "VGC"
+    },
+    {
+      "id": "1d68ccf9-6837-4987-966b-31b452c6f567",
+      "title": "GTA 6 Manhunt mission: How to find Hyde Island and kill the Hunter",
+      "source": "VGC"
+    },
+    {
+      "id": "e7d3cf7f-2e56-4742-a5a0-aa9fba801a6c",
+      "title": "GTA 6 has a new update which fixes around 120 bugs and other issues",
+      "source": "VGC"
+    },
+    {
+      "id": "6889dd90-b492-48b3-8704-bd3c63711efc",
+      "title": "Coming Attractions: 27 Animated Movies to Track in &#8217;27",
+      "source": "Animation Magazine"
+    },
+    {
+      "id": "89eb3e4c-7989-4a40-bdec-fb72844af574",
+      "title": "Crunchyroll Anime Nights Sneak Peek December Lineup Revealed",
+      "source": "Animation Magazine"
+    },
+    {
+      "id": "835fdb19-cbe7-4bf6-8fe7-9cf1866cb76a",
+      "title": "&#8216;Nils – The New Adventure&#8217; Takes Flight with Türkiye Release &#038; International Deals",
+      "source": "Animation Magazine"
+    },
+    {
+      "id": "2a8884c5-e9dd-4201-bb91-f4eca76c8af4",
+      "title": "&#8216;The Eminence in Shadow: Lost Echoes&#8217; Movie Heads to HIDIVE",
+      "source": "Animation Magazine"
+    },
+    {
+      "id": "b3ee111a-7661-4321-8e6b-67c17f15ff82",
+      "title": "New &#8216;Shrek 5&#8217; Social Teaser Bamboozles Fans with Redesign",
+      "source": "Animation Magazine"
+    },
+    {
+      "id": "8ee78f58-dcd7-49b1-acc3-4984c032dfcf",
+      "title": "&#8216;Mobile Suit Gundam Seed Freedom Zero&#8217; Debuts Main Trailer, Key Visual ahead of February Launch",
+      "source": "Animation Magazine"
+    },
+    {
+      "id": "f9b50614-819e-4862-8c5a-763bed1c2a1f",
+      "title": "Restored &#8216;Asterix&#8217; Animated Classics Coming to European Screens",
+      "source": "Animation Magazine"
+    },
+    {
+      "id": "c35ce5a6-1722-4ff5-9072-d6db8b1b262a",
+      "title": "&#8216;Mog&#8217;s Bad Thing&#8217; Official Trailer Lets Channel 4&#8217;s Christmas Cat Out of the Box",
+      "source": "Animation Magazine"
+    },
+    {
+      "id": "6ca06e34-43c0-4c89-ba9c-9ee1b40ea6c9",
+      "title": "Watch: Director Daniel Chong, Producer Nicole Paradis Grindle, and Voice Actress Piper Curda Look Back at the ‘Hoppers’ Experience",
+      "source": "Animation Magazine"
+    },
+    {
+      "id": "589e005e-de6b-4fe4-be06-d4067ee45f6f",
+      "title": "GTA 6 Drains PS5 Controller&#039;s Battery Faster Than Other Games",
       "source": "Push Square"
     },
     {
-      "id": "103e47d6-fa19-4981-ba2c-b3aa3feb204d",
-      "title": "GTA 6 PS5 Patch 1.003 Out Now, Get All the Details Here",
+      "id": "7e3b5b25-7bd1-4f57-ba81-11f1cba475fd",
+      "title": "Carly Rae Jepsen Buys a PS5 After GTA 6 Needle Drop Puts the Popstar Back in the Charts",
       "source": "Push Square"
     },
     {
-      "id": "9933b4bc-61da-429c-9da3-5859023f73ac",
-      "title": "Apple’s ‘it just works’ philosophy is dead",
+      "id": "57c8c661-bf44-4f2a-bddd-8460a523305d",
+      "title": "Fascinating PS5 Data Reveals Console&#039;s Most Played Games",
+      "source": "Push Square"
+    },
+    {
+      "id": "604ef33b-52f4-4501-9c96-475340c35313",
+      "title": "Attack on Titan 3 Demo Arrives on PS5, Complete With Character Creation",
+      "source": "Push Square"
+    },
+    {
+      "id": "dece7b44-2e27-494a-80d2-1425d094ad01",
+      "title": "Here Are the 28 Games That&#039;ll Lose to a Gacha Game in The Game Awards&#039; Player&#039;s Voice",
+      "source": "Push Square"
+    },
+    {
+      "id": "97066d59-18a3-48b1-bb7d-28a2941c7f7d",
+      "title": "Feature: &#039;PS5 and PC Make Up 70% of Our Players&#039;: Hotta on Anime Open World NTE&#039;s Success",
+      "source": "Push Square"
+    },
+    {
+      "id": "190def9f-b253-4a2b-b02b-ed7ab07be6c8",
+      "title": "New Phantom Blade Zero Content on the Way, Just the Start of a Series",
+      "source": "Push Square"
+    },
+    {
+      "id": "91a0ed4c-c525-446d-9eb0-46428d75c92d",
+      "title": "&#039;We&#039;re Very Happy with How It&#039;s Looking&#039;: Bethesda Full Steam Ahead on Elder Scrolls 6",
+      "source": "Push Square"
+    },
+    {
+      "id": "6d1f3d18-1a64-4d58-9bc1-c8532caaeb8f",
+      "title": "Feature: 30+ PS5 Games to Buy in PS Store&#039;s End of Year Discounts Sale",
+      "source": "Push Square"
+    },
+    {
+      "id": "35d5d2f3-ef89-45a2-9a9b-524513c903c3",
+      "title": "GTA 6 DLC and Content Updates Could Happen, as Rockstar Is Set Up for &#039;Sideways Expansion&#039;",
+      "source": "Push Square"
+    },
+    {
+      "id": "381b5e8e-2546-4ba8-9e33-72d0d8447bf3",
+      "title": "Apple partners with news organizations to boost Siri AI",
       "source": "Macworld"
     },
     {
-      "id": "9a4b75e9-cc32-467e-bdfa-3b3207adccee",
-      "title": "This Cyber Week deal gets you 5 years of piano lessons for $54.97",
+      "id": "43f56d7d-d102-4d34-9d60-ebfd5dcecc05",
+      "title": "Today’s your last chance to grab the Apple Watch SE 3 for $179",
       "source": "Macworld"
     },
     {
-      "id": "1078656b-ae41-42f1-a240-9ae596d89726",
-      "title": "Cyber Monday extended: This Mac utility deal is just $19.97 for life",
+      "id": "30776830-fad7-4b90-9276-fc23b5b89b83",
+      "title": "The black M6 MacBook Pro with a bonus 96W charger is a whopping $420 off today",
       "source": "Macworld"
     },
     {
-      "id": "5c8a0c58-b424-4ea2-a459-9681e4a7eabc",
-      "title": "Official Lord of the Rings Game Teases Long-Lost Character's Return",
+      "id": "cbc46896-a020-4813-a82c-02b91aa0a056",
+      "title": "Want the new (RED) gear? Be sure to take advantage of Apple’s Cyber Monday deal",
+      "source": "Macworld"
+    },
+    {
+      "id": "fc781371-34ce-4785-b444-711e0ad503a8",
+      "title": "The iPad mini is down to $479 in this Cyber Monday blowout sale",
+      "source": "Macworld"
+    },
+    {
+      "id": "cdfd0c99-2aa2-403f-b73e-30aa11d44472",
+      "title": "M6 iMac Cyber Monday sale knocks up to $100 off at Amazon",
+      "source": "Macworld"
+    },
+    {
+      "id": "a14854af-be8e-4ebd-9228-a8c53be40e9f",
+      "title": "Apple unveils stunning (RED) HomePod mini, AirPods Max, and more",
+      "source": "Macworld"
+    },
+    {
+      "id": "90fd9e32-12fa-40a9-8e27-ae43a97d323a",
+      "title": "Google’s Best Books List Breaks An Unspoken Rule (& It’s About Time)",
       "source": "ScreenRant"
     },
     {
-      "id": "12153087-93d7-4467-b666-465e82db730f",
-      "title": "Star Wars' Best TV Show Officially Returns In 2027",
+      "id": "e6c0c808-aec9-4b20-8264-d81584354dc0",
+      "title": "December 3 Will Be An Early Gift For Kat Dennings Fans",
       "source": "ScreenRant"
     },
     {
-      "id": "71cbf8e6-67f6-4acf-804f-72a3dd2eb616",
-      "title": "Pokémon Confirms New Designs For Winds & Waves Starters",
+      "id": "791d4741-47f6-495f-85c6-84e2f70f08ce",
+      "title": "8 Quentin Tarantino Characters Who Deserve Their Own Movies Ranked, Including Winston Wolf",
       "source": "ScreenRant"
     },
     {
-      "id": "21f12351-89c6-4f4f-8e99-261df80d8406",
-      "title": "Jonathan Frakes Gave Patrick Stewart & Michael Dorn “Freedom” To Create Picard & Worf’s Greatest Star Trek Movie Scene",
+      "id": "a286ccd2-bbc7-47fb-b675-2789a833d81c",
+      "title": "Netflix, HBO Max, And Apple TV Get New DIRECTV Bundle Deal",
       "source": "ScreenRant"
     },
     {
-      "id": "de9e52a2-ccad-466c-80cd-567eceddddd7",
-      "title": "Another Legend Of Zelda Release Officially Arrives January 2027",
+      "id": "cae59c7d-a9db-497e-a0b7-557b101b6165",
+      "title": "Forget Fallout, Prime Video Has A New King Of Post-Apocalyptic Shows",
       "source": "ScreenRant"
     },
     {
-      "id": "d541072e-fcf3-43b9-8d60-314bcbed8fee",
-      "title": "5 Best New Apple TV Series To Binge-Watch This Week (Nov 30–Dec 4, 2026)",
+      "id": "ebd066ca-f254-4504-969c-2543aa7065e3",
+      "title": "The Rings Of Power Season 4 Is Fully Switching Genres",
       "source": "ScreenRant"
     },
     {
-      "id": "54f42d8d-fa35-4ae8-b80c-b190e2eab570",
-      "title": "HBO’s Harry Potter Unveils Magical Official Look At Hogwarts",
+      "id": "82b4524b-cc52-4ae2-8fbc-7bb40ef462ab",
+      "title": "RDJ’s Doctor Doom Is Officially Fixing Avengers: Infinity War’s Only Thanos Mistake",
       "source": "ScreenRant"
     },
     {
-      "id": "f178606c-37aa-4262-bc81-1e675267363a",
-      "title": "5 Best New Paramount+ Series To Binge-Watch This Week (Nov 30–Dec 4, 2026)",
+      "id": "18dc76fd-9b76-4693-9dbf-ec1541165077",
+      "title": "7 Hard Sci-Fi Shows That Get Better With Every Watch",
       "source": "ScreenRant"
     },
     {
-      "id": "219fdde5-4a8f-4274-8e81-62ed2b3cfc6a",
-      "title": "Xbox Game Pass Is Getting Two Big Free Games On December 1",
+      "id": "9e67cbc4-7863-4759-9649-e4fdbe5ad997",
+      "title": "GTA 6: How To Watch Vicki's Secret Strip Club Performance",
       "source": "ScreenRant"
     },
     {
-      "id": "2d7becfa-f97b-44db-b5a3-f7f76bf9962e",
-      "title": "Prime Video’s 8-Part William Gibson Sci-Fi Series Aces Time Travel That Makes Sense",
+      "id": "c18dea8d-13ec-400f-9069-97db71e8dbf2",
+      "title": "Ryan Reynolds Suits Up As Wolverine Ahead Of Avengers: Doomsday Release",
       "source": "ScreenRant"
     },
     {
-      "id": "8190e4f7-93d6-438b-97d9-aa267d3c528c",
-      "title": "We found 175+ Cyber Monday deals actually worth shopping today — save up to 79%",
+      "id": "b983dbda-554a-433c-8ac4-d74d94bf2ec0",
+      "title": "Loop earplugs are a concert essential. Almost every pair is on sale for Cyber Monday.",
       "source": "Mashable"
     },
     {
-      "id": "76541af6-bf2d-4396-9444-bd0b1f183ab4",
-      "title": "Dunkin is giving away 1 million free coffees on Nov. 30 — how to claim today",
+      "id": "e0b99b5e-e34a-4f80-8104-28559fb14038",
+      "title": "Cyber Monday 2026 live: Last-minute deals, free giveaways, real-time updates",
       "source": "Mashable"
     },
     {
-      "id": "d603baff-c1c4-4b77-bde5-b856788425ba",
-      "title": "Cyber Monday streaming deals 2026: The best deals ending soon and what to expect",
+      "id": "975625a3-b950-4586-aee1-4059d2c7c671",
+      "title": "The best Cyber Monday trading card deals: We found Pokémon TCG and MTG boxes under market price",
       "source": "Mashable"
     },
     {
-      "id": "72e64191-b9ef-492a-b605-2a9a2b02c305",
-      "title": "Stephen King just said a Coldplay song reminds him of Trump. Heres why.",
+      "id": "1b5b6615-a289-4bb0-a7a1-5aff66996217",
+      "title": "Dont miss last-chance Cyber Monday cordless power tool deals from DeWalt, Milwaukee, and Ryobi",
       "source": "Mashable"
     },
     {
-      "id": "11b45ea8-a3e6-4b90-9800-95ee339d1afc",
-      "title": "Cyber Monday 2026: The 10 biggest discounts weve found so far (all over 50% off)",
+      "id": "d6f18323-be36-47fd-b7d2-bf363215425a",
+      "title": "We found the 101 best Christmas gifts of 2026 — and half of them are on sale for Cyber Monday",
       "source": "Mashable"
     },
     {
-      "id": "146b9113-8658-4e3f-91fe-3c4199721a2e",
-      "title": "The Hisense 65-inch E7 Hi-QLED Mini-LED 4K TV is under $500 on Cyber Monday (ends tonight)",
+      "id": "6f3a14cb-6d8e-4a7d-922f-704009bed1ac",
+      "title": "Last-minute Cyber Monday outdoor deals: Save on Yeti, Stanley, Coleman, and REI favorites",
       "source": "Mashable"
     },
     {
-      "id": "07875f03-bd36-4bed-843a-84df53336d11",
-      "title": "The Black Friday Paramount+ deal is still live: Get 2 months of ad-free streaming for just $2.99/month",
+      "id": "d06ac56a-d150-4da0-8dd3-c0fdccf471ee",
+      "title": "55 last-minute Cyber Monday tech deals, chosen by a tech editor on a budget",
       "source": "Mashable"
     },
     {
-      "id": "c59f3574-28a4-4362-8b77-e27c8784205f",
-      "title": "Apple TVs Black Friday deal is ending soon: Get 6 months of streaming for over 50% off",
+      "id": "4663470e-b647-4f0a-9907-6cf8e89da162",
+      "title": "The 3 best Cyber Monday open earbuds deals, chosen by an audio expert",
       "source": "Mashable"
     },
     {
-      "id": "6f4a4991-d44d-46ae-bc51-0d798eb14ba8",
-      "title": "Disney+ and Hulus Black Friday deal ends soon — get both for under $5 per month",
+      "id": "1539f1e7-06a7-4bc4-8bc5-ace0619d36f7",
+      "title": "Upgrade to a projector on Cyber Monday for $40 and watch The Odyssey as Christopher Nolan intended",
       "source": "Mashable"
     },
     {
-      "id": "efae8ac9-7cf7-4586-b97d-0d8dd5eee601",
-      "title": "Intel was told the government's 10% stake wasn't up for negotiation, filings suggest",
+      "id": "a2adbc4a-fc6f-49f0-83e7-7578c1f706f8",
+      "title": "Microsoft claims to have solved 80% of the lag issues in Windows File Explorer",
       "source": "TechSpot"
     },
     {
-      "id": "a91befd2-4e50-442c-9102-e67bd9f606c4",
-      "title": "Gigabyte's RGB software made games stutter in sync with lighting effects, team allegedly axed",
+      "id": "9c33f6dc-a58b-4342-bebd-23312c1948e8",
+      "title": "PC gamers unable to play GTA 6 are flocking to Red Dead Redemption 2",
       "source": "TechSpot"
     },
     {
-      "id": "f6d40eb8-cd01-41d7-9225-82e7b5bd7ed9",
-      "title": "Mystery Assassin's Creed remake was reportedly \"canned,\" despite the success of Black Flag Resynced",
+      "id": "7fdf439c-b3ad-4705-8ac6-13f448fb81d3",
+      "title": "Star Wars: Starfighter debuts first teaser ahead of 2027 release",
+      "source": "TechSpot"
+    },
+    {
+      "id": "dae308b5-ad61-4093-89d3-c86fb5f99dab",
+      "title": "Samsung to showcase its first humanoid robot at CES in January, built around hand dexterity",
+      "source": "TechSpot"
+    },
+    {
+      "id": "8c0bf4e3-e21e-4f81-8980-bd495e56c486",
+      "title": "North Korea's hacker army doesn't need to hide, and that's what makes it so dangerous",
+      "source": "TechSpot"
+    },
+    {
+      "id": "14bf3836-c578-42fb-9c3a-e4d2bd63d78b",
+      "title": "Amazon is taking on Microsoft Office with AWS Quick Docs, Sheets, and Slides",
+      "source": "TechSpot"
+    },
+    {
+      "id": "641948c1-a409-43fb-aae8-6eb73a65cc3d",
+      "title": "RuneScape taken offline after a breach that may have exposed emails and hashed passwords",
+      "source": "TechSpot"
+    },
+    {
+      "id": "fbd62aeb-6681-428b-b7c8-2b9c11a63307",
+      "title": "Trivia: What happens if a CD spins too fast?",
+      "source": "TechSpot"
+    },
+    {
+      "id": "ab4c1f07-d7f5-4a7c-afe2-bc1956b43022",
+      "title": "Amazon will sell its Trainium AI chips directly to customers starting in late 2027",
+      "source": "TechSpot"
+    },
+    {
+      "id": "ac8ea1b7-abf4-4b1e-9700-27185d455484",
+      "title": "Skyblivion, the fan-made Oblivion remake in Skyrim's engine, sets Q1 2027 release date",
       "source": "GamesRadar+"
     },
     {
-      "id": "e0fd1c45-e83b-42c4-99dc-3f27fceb1b9b",
-      "title": "Legend of Zelda Nintendo Switch 2 restocks live: tracking all the latest drops this Cyber week",
+      "id": "0efedd8d-fa6a-4ae2-91ca-af795d6f5b0a",
+      "title": "Rockstar boss Sam Houser found it \"frustrating\" that \"movies got away with so much more than games\"",
       "source": "GamesRadar+"
     },
     {
-      "id": "88e2d12a-42b7-46d7-95c3-9bd74a05d0b2",
-      "title": "Denis Villeneuve says it would have been \"dishonest\" to call Dune 3 Messiah because it's so different from the book",
+      "id": "576dae2c-86f4-46eb-bd5c-7ef645ceecd4",
+      "title": "Ocarina of Time remake is a reminder that \"not much does it better\" than Zelda, Hades 2 lead says",
       "source": "GamesRadar+"
     },
     {
-      "id": "2c0ac838-f697-4648-9750-3ff4a8174b7b",
-      "title": "Persona 6 is \"progressing smoothly,\" producer confirms, with no delays in sight for the new JRPG",
+      "id": "9d24608d-7f7e-45ee-9d51-76486430147f",
+      "title": "The Man with the Bag director wanted to make Christmas movie with early '00s comedy sentimentality",
       "source": "GamesRadar+"
     },
     {
-      "id": "501b4bc4-9458-4253-96a4-be67480cce7e",
-      "title": "The best Lego Pokemon sets are the cheapest they've ever been, but these deals won't last long",
+      "id": "b62940cb-6254-4535-8ede-8d2e1d9e6a63",
+      "title": "Arnold Schwarzenegger says The Man with the Bag is a “follow-up” to cult classic Jingle All the Way",
       "source": "GamesRadar+"
     },
     {
-      "id": "2686c21b-8a83-47c4-9112-467f2fd342ba",
-      "title": "Christopher Nolan praises Tom Cruise's box office bomb Digger, calling it stunningly relevant in the age of AI",
+      "id": "89e78df8-ebc4-4975-96f8-da7856efc4df",
+      "title": "Valve can't handle all the games coming to Steam, cancels February Next Fest to focus on fixing it",
       "source": "GamesRadar+"
     },
     {
-      "id": "0d056bdd-88ec-48d3-8f01-03a3d56697f1",
-      "title": "Letitia Wright says the threat of Doom is so real because Shuri has to protect T'Challa II in Avengers: Doomsday",
+      "id": "fdd9815d-a924-484d-b946-eb0765548c7e",
+      "title": "GTA 6 slurped up 40% of \"all play time\" on PS5 and Xbox Series X for the week it came out - analyst",
       "source": "GamesRadar+"
     },
     {
-      "id": "24eb57a3-44e8-466d-99fa-9a19656fe765",
-      "title": "Disney wanted one line cut from VisionQuest, but the showrunner decided to film it anyway",
+      "id": "dd70f1fd-15eb-4b36-8465-cbcefefb03ae",
+      "title": "Atlus would shut down if Persona 3 wasn't a hit, devs feared back in the day",
       "source": "GamesRadar+"
     },
     {
-      "id": "530472ff-415a-41ab-88cf-20c1cbc76154",
-      "title": "Avengers: Doomsday star Channing Tatum says he thinks Marvel is \"going way younger\" for Gambit in X-Men",
+      "id": "8de7102e-3761-4869-928f-5727acdcf351",
+      "title": "The Rings of Power showrunners say they're \"not afraid\" to bring their characters closer to how they are in The Lord of the Rings",
       "source": "GamesRadar+"
     },
     {
-      "id": "9d78b6d8-dea7-4afb-bc44-08d82430f8cd",
-      "title": "Dune 3 director Denis Villeneuve says he's still \"a bit sad\" that Avengers: Doomsday \"tried to vampire\" his release date",
+      "id": "a1248198-ccbd-4ae8-a161-6cb5e38bb6d2",
+      "title": "Phantom Blade Zero sales \"far exceeded\" expectations, new content is \"already in development\"",
       "source": "GamesRadar+"
     },
     {
-      "id": "80e7ed35-b7b2-41ba-a7d2-2bc477df8dad",
-      "title": "Random: Someone Made An Actual Figure Of &#039;Lank&#039; From Zelda: Ocarina Of Time",
+      "id": "3bf50685-4653-4392-8cf1-e5c1e0877870",
+      "title": "The 2026 Kindle Is on Sale for the First Time Ever, but This Deal Ends With Cyber Monday",
+      "source": "CNET"
+    },
+    {
+      "id": "e8c6bddb-9847-4be3-8dbb-09b5874de37f",
+      "title": "Siri AI Gets Beefed Up as Apple Partners With Major News Sources",
+      "source": "CNET"
+    },
+    {
+      "id": "9d52e772-7af7-432f-ae44-00a6b4e992d7",
+      "title": "Toy Prices Are Rising Faster Than Inflation. What Gives?",
+      "source": "CNET"
+    },
+    {
+      "id": "93ae5209-6494-4800-952a-de4949a306fd",
+      "title": "Got an iPhone Duo With a Cracked Screen? Apple Is Reportedly Changing Its Repair Policy",
+      "source": "CNET"
+    },
+    {
+      "id": "7e6c397b-bfca-4c7e-a0b4-44369c2598b6",
+      "title": "Best Cyber Monday E-Bike and Electric Scooter Deals: Save Up to $1,100",
+      "source": "CNET"
+    },
+    {
+      "id": "24ce2170-b703-4130-a646-b3a08cbfc96c",
+      "title": "AI Labs Probably Haven’t Cracked Bank Encryption Yet, Despite Rumors",
+      "source": "CNET"
+    },
+    {
+      "id": "0d72f900-bc8d-4ef6-8dec-4fa0b01e9dad",
+      "title": "Apple Music Replay for 2026 Redesigned, but Not Optimized for iPhone Duo",
+      "source": "CNET"
+    },
+    {
+      "id": "2aeb3b72-9d80-49fd-aee7-1a38c43eae97",
+      "title": "These 3 Gifts Are Perfect for Your Crafty Kid This Cyber Monday – From Chomp Saws to 3D Printers All Under $200",
+      "source": "CNET"
+    },
+    {
+      "id": "14c6f278-a1ba-4f5b-b997-0a8b2055f822",
+      "title": "Ocarina Of Time, Pokopia & Fire Emblem Nominated For The Game Awards: Players&#039; Choice",
       "source": "Nintendo Life"
     },
     {
-      "id": "37a36f92-e20c-4bb8-b346-f938c2402666",
-      "title": "Here&#039;s A Handful Of The Spiciest Cyber Monday Switch 2 Deals",
+      "id": "e04681bc-e0c6-4450-8eaf-e9c17a53b33b",
+      "title": "The Zelda Movie Had A Hard Time Finding Link, Even After A \"Massive Search\" Worldwide",
       "source": "Nintendo Life"
     },
     {
-      "id": "6e5427c1-d84f-4bc1-adb3-78c7d2f7adbc",
-      "title": "10～100倍軽いとうたう「OpenCode Rune」、脱Electron",
+      "id": "dfde4f48-3141-4387-a633-a7f8b3766463",
+      "title": "Video: 12 Exciting New Games Coming To Switch 1 & 2 In December 2026",
+      "source": "Nintendo Life"
+    },
+    {
+      "id": "04d3033a-784f-4da9-85ef-ba16dfdf973f",
+      "title": "Rhythm Roguelike Ratatan&#039;s Previously-Cancelled Switch 1 Release Is Back On The Cards",
+      "source": "Nintendo Life"
+    },
+    {
+      "id": "62e7481f-ebbf-4e94-8508-cc7f2371ae70",
+      "title": "Pokémon&#039;s Mysterious Social Media Countdown Wraps Up With A Very Sweet Music Video",
+      "source": "Nintendo Life"
+    },
+    {
+      "id": "7c6ab8f7-4561-4fde-8af4-644eba13cb6a",
+      "title": "Random: Did You Spot This Heartbreaking Enemy Detail In Ocarina Of Time Remake?",
+      "source": "Nintendo Life"
+    },
+    {
+      "id": "d443db21-d0de-48db-8808-cb9c1e7a3b39",
+      "title": "Guide: The Game Awards 2026: Time, Date & How To Watch",
+      "source": "Nintendo Life"
+    },
+    {
+      "id": "ef74e0fc-a63b-4d43-a3fe-4509001ec2c4",
+      "title": "Build a Rocket Boy allegedly sues YouTuber for nearly $200 million over MindsEye's failure",
+      "source": "GamesIndustry.biz"
+    },
+    {
+      "id": "376f6617-48ed-4a9e-8672-e9f644afa450",
+      "title": "GTA 6 accounted for over 40% of all US PS5 and global Xbox Series playtime in its launch week",
+      "source": "GamesIndustry.biz"
+    },
+    {
+      "id": "40debe4b-f817-434a-a383-3ec3728a90d6",
+      "title": "Grand Theft Auto 6 soundtrack becomes first game album to top the Billboard 200",
+      "source": "GamesIndustry.biz"
+    },
+    {
+      "id": "891e2329-580a-4fd4-9d1a-e8af55db31f7",
+      "title": "Spec Ops The Line dev Yager files for bankruptcy",
+      "source": "GamesIndustry.biz"
+    },
+    {
+      "id": "c45f2951-9bd6-4b1a-be64-c36560dbd703",
+      "title": "UK games media brand GameCentral shuts down after 23 years",
+      "source": "GamesIndustry.biz"
+    },
+    {
+      "id": "db8edec8-cbf2-4525-a486-9a9509c2b74e",
+      "title": "Rayman Legends Retold will \"set up new foundations for future Rayman projects\"",
+      "source": "GamesIndustry.biz"
+    },
+    {
+      "id": "a330ac31-8929-44f7-9959-24ce4d166a19",
+      "title": "CD Projekt Red's Witcher IP experiences 44% revenue growth in Q3",
+      "source": "GamesIndustry.biz"
+    },
+    {
+      "id": "7a86190a-5086-49eb-9ac3-19d494330deb",
+      "title": "【本日みつけたお買い得品】Microsoft Officeサブスクが約4,500円オトク！ブラックフライデーセール",
       "source": "PC Watch"
     },
     {
-      "id": "0f9e7627-1ab6-49c9-9344-04061dc5a4fd",
-      "title": "熱アシストHDDの弱点「再反転」にネオジムで挑む、NIMSとWDの材料研究",
+      "id": "85adea65-e698-4b4d-b0be-722ca4ab974a",
+      "title": "【本日みつけたお買い得品】テレビのREGZAが手がける240Hzゲーミングモニター、セールで2万7,800円",
       "source": "PC Watch"
     },
     {
-      "id": "43527534-810c-4ad2-b0c1-3583b44b012f",
-      "title": "【本日みつけたお買い得品】200Hz対応ゲーミングモニターが1万1,480円、アイリスオーヤマの23.8型",
+      "id": "83cd9773-70ac-4182-b040-ba8e9034767a",
+      "title": "【Hothotレビュー】新しいM6 MacBook Pro、画像生成10枚でM5 Airより12分速かった",
       "source": "PC Watch"
     },
     {
-      "id": "1cdc06ab-ac0a-4074-b03b-87b0b3e65e4f",
-      "title": "【本日みつけたお買い得品】15.6型モバイルモニター「EX-YC165H」が15%オフの1万7,830円",
+      "id": "a603b68a-4cba-482f-a04b-63295cdee61f",
+      "title": "【買い物山脈】分割キーボード沼に1年、頭のてっぺんまで沈んだ話",
       "source": "PC Watch"
     },
     {
-      "id": "5d6fa23c-d434-4494-be18-7957e0ed4a1b",
-      "title": "【本日みつけたお買い得品】RTX 5060搭載のMSI「Cyborg 15」が17%オフの18万4,800円",
+      "id": "f57e4970-db94-40de-9774-58e0efb22aa5",
+      "title": "【やじうまミニレビュー】ゲーミングリュックだと思わないで。外見も使い勝手もオールマイティな「Razer Rogue 16 Backpack V4」",
       "source": "PC Watch"
     },
     {
-      "id": "75cfe119-4303-4d5c-ae63-a00fab22dc41",
-      "title": "【本日みつけたお買い得品】約1万円引き！27型WQHD/200Hzのゲーミングモニターがブラックフライデーでオトク",
-      "source": "PC Watch"
-    },
-    {
-      "id": "778afafb-e5b2-4fbf-b9bd-6c9fc37fba32",
-      "title": "【本日みつけたお買い得品】3万円台で4K/144Hz！MSIの27型ゲーミングモニターが1万9千円引き",
-      "source": "PC Watch"
-    },
-    {
-      "id": "6f92becf-05af-4b16-b0dc-86d7b50d424c",
-      "title": "[ITmedia Mobile] IIJのISP向けメールシステムに不正アクセス、最大13事業者のユーザー情報が流出か IIJmioには影響なし",
+      "id": "ad00ad89-0628-4bd4-b1ba-11c3726c4c39",
+      "title": "[ITmedia News] SES「エンジニアのミカタ」自己破産へ Xで「経歴詐称」告発後、約2カ月で破綻",
       "source": "ITmedia"
     },
     {
-      "id": "b5143627-ff0e-4e15-9048-355e141d08a8",
-      "title": "[ITmedia Mobile] ソフトバンク、フラグシップスマホ「motorola signature」を2年間7万1760円に【スマホお得情報】",
+      "id": "30130dad-ce2c-4907-bb2d-1af3baeb0bf8",
+      "title": "[ITmedia Mobile] ワイヤレスイヤフォン「AirPods Pro 3」がAmazonで21％オフ、3万3800円に",
       "source": "ITmedia"
     },
     {
-      "id": "6cc564a7-b4d7-47ef-9aba-29db6695342c",
-      "title": "[ITmedia PC USER] マウスコンピューターのノートPCが9万9800円！ ゲーミングデスクトップPCディスプレイもお得！",
+      "id": "ab82c184-ea9a-4aa8-8da9-3a01feb70727",
+      "title": "[ITmedia News] 国費1480億円の“日本版スターリンク”始動 主導・楽天が挑む2年4カ月の大勝負",
       "source": "ITmedia"
     },
     {
-      "id": "bef6d1ad-1887-4690-9f8f-73831a9b1b54",
-      "title": "[ITmedia Mobile] イオンモバイル、「誰でも10分無料」のスマホ相談窓口を設置 本州／四国の全145店舗で",
+      "id": "46c8ce75-066e-4bdc-8ee5-388fe8389cbd",
+      "title": "[ITmedia News] Apple、「Siri AI」のニュース回答強化で報道機関と商業契約 BBCやAP通信など",
       "source": "ITmedia"
     },
     {
-      "id": "06cab16b-fce1-4ed5-8483-b4ae1b51b6cf",
-      "title": "[ITmedia PC USER] ソースネクスト、スマホから手軽に印刷できる熱転写式ラベルプリンタ 税込み3980円",
+      "id": "61e5430e-308e-4023-ac48-f180c7bc3067",
+      "title": "[ITmedia News] IIJ、ISP向けメールシステムに不正アクセス メアドとパスワード最大30万件超漏えいか",
       "source": "ITmedia"
     },
     {
-      "id": "6149da5e-b481-41eb-bbae-6d74228f8f9e",
-      "title": "[ITmedia Mobile] auが「つながる大感謝祭」開催 月額料金を1年間割引、iPhone Duoに機種変更で2万7500円割引など",
+      "id": "703c2837-b1d9-4037-8116-3c9187bac941",
+      "title": "[ITmedia エグゼクティブ] 世界は音であふれていると知る、MoN Takanawa「Feel the Sound」展レポート",
       "source": "ITmedia"
     },
     {
-      "id": "6699b4bb-bc2d-4d87-8a15-2fd37100a4ba",
-      "title": "SK Hynix eyes year-end start for Ohio DRAM fab",
+      "id": "880a9d05-308f-41c2-bdc6-802e5825ccd4",
+      "title": "[ITmedia News] Google、検索履歴のAI学習利用を拒否可能に 履歴保存は維持",
+      "source": "ITmedia"
+    },
+    {
+      "id": "e2020c96-5997-48b1-9edf-3fbac02727b0",
+      "title": "Nvidia expands export compliance, puts new compliance chief under Huang",
       "source": "DigiTimes"
     },
     {
-      "id": "5e19c3ab-0996-46df-a76b-9b0056918460",
-      "title": "Samsung reportedly plans Galaxy AI subscription as paid mobile AI nears",
+      "id": "043074c2-bdbe-45d5-9ba0-96747ad8a24c",
+      "title": "Lam Research and ASTAR sign R&#38;amp;D pact on silicon photonics in Singapore",
       "source": "DigiTimes"
     },
     {
-      "id": "f98f1cca-c03f-470f-9361-ff518a51d4fc",
-      "title": "Compal partners with SemiAnalysis to expand B300 air-cooled deployment opportunities",
+      "id": "c3b402b8-eafb-41a9-92ce-ffcea26c7819",
+      "title": "Nvidia, four partners to deploy more than 200,000 GPUs in Israel by 2030",
       "source": "DigiTimes"
     },
     {
-      "id": "fcdef983-ccdf-4eca-9b36-ebbf0f0a8578",
-      "title": "Does Taiwan's local election map say anything about its chip heartland?",
+      "id": "76a1030a-ca62-4e37-be76-4c8a8d7c0c46",
+      "title": "Samsung retakes India smartphone lead as net profit falls nearly 90%",
       "source": "DigiTimes"
     },
     {
-      "id": "70f25043-95a7-40ad-a099-c678d4a2373e",
-      "title": "Ubtech targets industrial automation with Walker S3's 2,070-TOPS humanoid robot platform",
+      "id": "d351e8b8-2730-474d-88d2-269fa8967696",
+      "title": "Former Powerchip president, Nexchip chairman Alex Wang dies",
       "source": "DigiTimes"
     },
     {
-      "id": "9de52d62-2e81-4a2c-87fe-9cd04ea582e6",
-      "title": "DeepSeek at 10% of the cost: Kai-Fu Lee says efficiency won't beat OpenAI's talent edge",
+      "id": "35f3d7ff-4148-4221-99f3-fba036d2da07",
+      "title": "Commentary: TSMC's US build-out widens with Texas filing, Terafab talks; testing cost recovery, Taiwan's edge",
       "source": "DigiTimes"
     },
     {
-      "id": "502db7f3-fef6-4f62-b08f-750b2dbbbf85",
-      "title": "DIGITIMES Insight: Nvidia deepens automotive AI push as cross-industry tech sharing and commercialization take center stage",
+      "id": "f14e4d1f-e593-42dc-8fe0-5f8a5450d5db",
+      "title": "Nvidia's Blackwell discovery in China puts Taiwan's AI server supply chain under scrutiny",
       "source": "DigiTimes"
     },
     {
-      "id": "eb9a6795-c2f5-48ad-8fa6-3348ed48501f",
-      "title": "Samsung reportedly starts building second Texas chip fab",
+      "id": "10ff5241-991b-4c54-97d1-49eca910fc90",
+      "title": "In-depth: DeepSeek's talent gap is only half the story. Huawei chips set its real limit",
       "source": "DigiTimes"
     },
     {
-      "id": "bdc25f83-79fc-42c9-9358-6eec9a388983",
-      "title": "E-paper expands beyond e-readers",
+      "id": "d680d646-997a-4ef0-b41d-9eb4b9aafc19",
+      "title": "South Korea's memory boom runs through Taiwan",
       "source": "DigiTimes"
     },
     {
-      "id": "0b8b4192-9944-4084-ab97-21d46156277d",
-      "title": "US shuts China's Singapore-Malaysia GPU route; provinces offer up to 40% subsidies for homegrown AI compute",
+      "id": "0b44d2ac-11a5-4311-939c-1e4b34f1c3e2",
+      "title": "Chinese rivals threaten South Korea's memory chip lead",
       "source": "DigiTimes"
     },
     {
-      "id": "9fffb210-ba0f-409d-9897-66b70c5a79f7",
-      "title": "Lit-Kamera: Kleine Schl�sselringkamera kommt mit Vorsatzlinsen",
+      "id": "3a9ff56c-4172-4a01-b125-6748bfa9640a",
+      "title": "Connect-Netztest 2027: Viel Lob f�r alle - und ein zu sch�ner Einstieg f�r 1&1",
       "source": "Golem.de"
     },
     {
-      "id": "4c92eb15-f0fe-46f8-8ab0-920d20f665b3",
-      "title": "Linux-Kernel 7.4: Wegen KI werden 9.000 Codezeilen aus Linux-Kernel entfernt",
+      "id": "adfd2d83-177a-4c07-98e7-e9e64e5c3d31",
+      "title": "Anzeige: Linux-Systeme und Container im Cloud-Betrieb automatisieren",
       "source": "Golem.de"
     },
     {
-      "id": "b28f1fd0-3941-409c-ac44-e4b9d600f0f4",
-      "title": "Cyberangriff auf Dienstleister: DM informiert Kundschaft �ber Datenpanne",
+      "id": "bea0c29a-6363-473b-ac03-c2516688a40f",
+      "title": "Anzeige: Wera Drehomentschl�ssel f�llt auf Amazons 365-Tage-Tiefstpreis",
       "source": "Golem.de"
     },
     {
-      "id": "235e2c70-64c8-4828-b3ab-91c8a900cbd9",
-      "title": "Datenr�ume f�r digitale Souver�nit�t: Wie Kommunen unabh�ngiger von US-Clouds werden",
+      "id": "e96c1bf5-c1c6-4aae-948a-422b628338d2",
+      "title": "Einigung auf Energiepaket: Solarausbau wird doch nicht ausgebremst",
       "source": "Golem.de"
     },
     {
-      "id": "e957c668-ec1d-47d8-8b6f-26fa7a4a38da",
-      "title": "Handyticket.de: Ausfall beeintr�chtigt zahlreiche Fahrkarten-Apps",
+      "id": "f71bbf56-ad0d-404a-ad98-d42405f082c7",
+      "title": "Ericsson Mobility Report: Generative KI sorgt f�r deutlichen Anstieg beim Mobilfunk-Uplink",
       "source": "Golem.de"
     },
     {
-      "id": "3fd0b45a-fa7b-4a15-b573-85c60e51a971",
-      "title": "Anzeige: Xiaomi Redmi Note 17 Pro 5G im Black Friday Endspurt zum Tiefpreis",
+      "id": "87f59205-64dd-45d9-886d-b7981ebaebc8",
+      "title": "(g+) Security: Kann KI Verschl�sselung knacken?",
       "source": "Golem.de"
     },
     {
-      "id": "8d0589af-44e8-4ad7-b987-795f8f608ad9",
-      "title": "Erneuerbare Energien: Alter Staudamm bekommt 90.000 Solarmodule",
+      "id": "5878e8fa-bcff-4a8b-9120-4bfe652bc223",
+      "title": "Opensignal-Report: Vodafone dominiert im Festnetz, FWA ist keine echte L�sung",
       "source": "Golem.de"
     },
     {
-      "id": "e7a30b31-ee65-466e-ac25-f7ea9ef68597",
-      "title": "Anzeige: Bluetooth-Lautsprecher Bose SoundLink Flex am Cyber Monday erstmals unter 90 Euro bei ...",
+      "id": "47b255c8-e147-4f1a-a195-b2edabab065e",
+      "title": "GAC: Chinesischer Batteriehersteller z�ndet Handgranate unter E-Auto",
       "source": "Golem.de"
     },
     {
-      "id": "45f6a7fb-6013-4f48-a39b-edff5b27f6ed",
-      "title": "Satelliteninternet: SpaceX streitet iranische Nutzung von Starlink ab",
+      "id": "317196da-a809-4b50-93b9-e2ce1266ff7b",
+      "title": "MCP-Server wird Pflicht: Google f�hrt neue Regeln f�r KI-Agenten ein",
       "source": "Golem.de"
     },
     {
-      "id": "29f216a1-f73f-44a2-a10f-11fae8833c1d",
-      "title": "Arbeitsrechtler zu Entlassungswellen: Wer Mitarbeiter entl�sst, darf sich nicht verstecken",
+      "id": "aa681fd7-c363-497b-8831-c475dbab16dc",
+      "title": "AWS Quick: Amazon stellt eigene B�rosoftware mit KI-Agenten vor",
       "source": "Golem.de"
     },
     {
-      "id": "439dba2d-0158-4c14-88e1-abf708f06101",
-      "title": "India’s 5G subscriptions to hit 1.2 billion and data usage to reach 77 GB by 2032",
+      "id": "718a818c-65f9-471b-a637-f819ad38eb60",
+      "title": "Can India turn Frontier AI into a national cybersecurity advantage?",
       "source": "The Hindu Technology"
     },
     {
-      "id": "c476338b-5ae3-4e0b-9b5c-cdc82aaae38b",
-      "title": "Northeast India gets its first astro tourism observatory in Arunchal Pradesh",
-      "source": "The Hindu Technology"
-    },
-    {
-      "id": "28987181-7ed2-48e2-b4b4-06baa711d3bb",
-      "title": "Oura Ring 5 brings smaller, smarter health insights that complement care, says Jason Russell",
-      "source": "The Hindu Technology"
-    },
-    {
-      "id": "50451ee2-92ca-4bf6-a93f-07db42535399",
-      "title": "Taiwan's Gigabyte traces AI servers reportedly found in China to Malaysian customer",
-      "source": "The Hindu Technology"
-    },
-    {
-      "id": "cca1d1fd-c0d6-45d7-b889-e116bff2ccbf",
-      "title": "Thought-provoking trend: #deinfluencing",
-      "source": "The Hindu Technology"
-    },
-    {
-      "id": "f9763fef-75e7-413c-bbff-b8e5253c9381",
-      "title": "DAPA Signs KRW 170 Billion Contract With Hanwha Aerospace for Ballistic Correction Fuze",
+      "id": "e0d82bb4-0a98-4d64-b3d5-1ad42c2df27e",
+      "title": "Malware Breach at Korea Exchange Exposes Personal Data of 138 People",
       "source": "The Lec"
     },
     {
-      "id": "06781422-a33b-4655-91c1-a20c44aeccd9",
-      "title": "KT&G Enters Indonesia's Heated Tobacco Market",
+      "id": "ed665d79-4b61-4bef-9fac-95f61668b51e",
+      "title": "ENKI WhiteHat Sets IPO Price at 16,500 Won, Subscription Demand Reaches 933-Fold",
       "source": "The Lec"
     },
     {
-      "id": "1d79b87b-bd98-4059-add3-4bc64565eeb8",
-      "title": "SK ecoplant, Hyosung Heavy Industries to Develop AI Data Center Power Systems",
+      "id": "d22111f2-20d3-4a6f-9047-3abf1a05b5ce",
+      "title": "Joycity Revives FreeStyle Franchise With FreeStyle Football 2 Global Launch",
       "source": "The Lec"
     },
     {
-      "id": "d213f1ae-2ed0-43a6-8ffc-298d6aaccdee",
-      "title": "PNT Develops AI-Based Autonomous Manufacturing System for Battery Electrodes",
+      "id": "3c540275-5c56-4874-8a82-3a5bf06b015f",
+      "title": "AhnLab Nears 2 Trillion Won Market Capitalization, Surpasses E-Mart and Hyundai Department Store",
       "source": "The Lec"
     },
     {
-      "id": "a6a512fa-9cc2-439d-a23f-a16f9926a1a7",
-      "title": "HD Hydrogen Secures 400 Billion Won Investment From National Growth Fund",
+      "id": "c4b52b31-7a95-4ffb-8f2a-9eac2159257e",
+      "title": "Open-Source Advances Push GPU Optimization Firms Toward Managed Services",
       "source": "The Lec"
     },
     {
-      "id": "4b69ff56-7d70-4cd0-8466-6fe5b2cd807e",
-      "title": "Samsung Heavy Industries to Cancel 970.3 Billion Won in Treasury Shares",
+      "id": "c66f3421-5500-4427-9ad9-caa2beed9fa6",
+      "title": "Younglimwon Softlab Deploys ERP System for Pyeongtaek Energy & Power",
       "source": "The Lec"
     },
     {
-      "id": "3726fb6b-f975-4f6d-b5a3-3fef2a5d86d2",
-      "title": "Voiceye Changes Name to SGA VE",
+      "id": "391eef9e-a4f9-4dda-bd0a-3235f797bbf4",
+      "title": "Lotte Innovate Tests Humanoid Parking Guidance at Lotte World Tower",
       "source": "The Lec"
     },
     {
-      "id": "c6fa2239-7a66-49e4-af1b-5a96f7d7eceb",
-      "title": "SK Shieldus, Dongin Partner on Cyber Incident Response",
+      "id": "41f264bf-f0a6-471f-9fe6-7a8f4d36ceb7",
+      "title": "KT Releases Full Version of AI Model Mi:dm K 3.0 Pro",
       "source": "The Lec"
     },
     {
-      "id": "0899aa05-3d2a-42d7-af5d-6e1ee0601338",
-      "title": "Coontec, DNV Expand Partnership to Functional Safety",
+      "id": "0c5de7eb-7bb1-4572-b873-04df47b6f442",
+      "title": "Kolon Benit Selected for State-Backed SME AI Transformation Program",
       "source": "The Lec"
     },
     {
-      "id": "570082b0-ee19-4f9d-aea2-83e7f519d5bd",
-      "title": "P&P Advisory, Modular Management Expand Manufacturing AI Partnership",
-      "source": "The Lec"
-    },
-    {
-      "id": "363543bd-26a7-467c-b2d1-f674e13adcc8",
-      "title": "JR East to provide E5 shinkansen trains for India's high-speed rail project",
+      "id": "229269e2-da87-4bbf-b239-abe0daac1306",
+      "title": "Japanese entertainment firm Asobisystem takes 'Harajuku culture' worldwide",
       "source": "Nikkei Asia"
     },
     {
-      "id": "81d38ef2-cf93-4f2c-96da-f5a92a583363",
-      "title": "Malaysia courts bigger IPOs in push for 45% rise in stock market value",
+      "id": "5badd773-4cf1-49ce-beaa-83bb1edd7903",
+      "title": "Nvidia chief faces Congress over Alice Huang and China chip flows",
       "source": "Nikkei Asia"
     },
     {
-      "id": "1611aeb5-03c2-43a1-ba5e-c142c249ef81",
-      "title": "Rodrigo Duterte pleads not guilty at ICC as trial begins",
+      "id": "4a414f5c-cabf-479c-8476-c2377ea2d22f",
+      "title": "TEPCO, Sekisui Chemical partner on Japan perovskite solar rollout",
       "source": "Nikkei Asia"
     },
     {
-      "id": "af6e0f2e-de1c-41ab-a8ca-93e02af0742f",
-      "title": "Papua New Guinea traded Taiwan for China's support on Bougainville: Marape",
+      "id": "fb150e80-1d95-4c73-bd1b-1c6656b680d3",
+      "title": "Komatsu tech that lets 1 person operate multiple machines heads for US",
       "source": "Nikkei Asia"
     },
     {
-      "id": "98ae7669-357b-42b9-83e5-3f1190e60e80",
-      "title": "Taiwan elections complicate KMT strategy for toppling President Lai",
+      "id": "9b2f9397-e758-43a3-86e8-e26cd9956de9",
+      "title": "China's Gotion reaches deal with Michigan over failed EV battery plant",
       "source": "Nikkei Asia"
     },
     {
-      "id": "bd7ac57f-9373-45ad-9456-1ab82193d9ed",
-      "title": "Saudi firm eyes Pakistan's Gwadar port for Afghan gas exports",
+      "id": "84a47277-d4bc-42da-8eb4-361b81cc6415",
+      "title": "Japan bets on 8 yearly H3 rocket launches, but SpaceX is still far ahead",
       "source": "Nikkei Asia"
     },
     {
-      "id": "c0da0ea1-01fb-42a4-8f21-a99945362d75",
-      "title": "Japan's top companies form nuclear fusion alliance for faster development",
+      "id": "53322f58-2fbf-4b18-9e6f-f0875f0d0333",
+      "title": "'World leader' Southeast Asia targets even deeper cross-border QR payments",
       "source": "Nikkei Asia"
     },
     {
-      "id": "55814f87-48db-46ee-81dc-da82a23535db",
-      "title": "North Korea's Kim Jong Un to visit China 'soon' at invitation of Xi",
+      "id": "3856c439-f1e7-4b36-b877-8697de6db50e",
+      "title": "ICC to carry out mandate 'whatever the challenges': US-sanctioned president",
       "source": "Nikkei Asia"
     },
     {
-      "id": "02ad1904-5a39-4905-9dd4-69d4e525e631",
-      "title": "Nvidia supplier Ibiden bets $12.5bn on AI chip substrate capacity",
+      "id": "4f021435-4aa2-401b-a18b-c68d5b117bb9",
+      "title": "ASEAN's Myanmar opening collides with ICJ genocide ruling",
       "source": "Nikkei Asia"
     },
     {
-      "id": "e1e71d56-022d-4edb-920b-95dbd684af26",
-      "title": "Philippines' Ayala hopes deeper Mitsubishi ties boost property business",
+      "id": "91fc0317-61b6-45bc-aaf9-677e9d43af8f",
+      "title": "KKR co-CEO: Restructuring can help Japan close profitability gap with US",
       "source": "Nikkei Asia"
     },
     {
-      "id": "f1ae982a-5c3e-4663-a5cf-85a6d2cd260d",
-      "title": "Japan weighs dropping nonnuclear reference from arms transfer rules",
+      "id": "63a70402-6cf8-4f98-959f-a8bea75fedb8",
+      "title": "Prudential Life submits business improvement plan in wake of scandal",
       "source": "The Japan Times"
     },
     {
-      "id": "3c190e12-0bc4-4a2c-8427-8128d07ae55a",
-      "title": "Tohoku’s traditional imoni gathering held in Bangkok",
+      "id": "f811df3a-df61-4d1b-8814-95cf4fe6e051",
+      "title": "Osaka’s iconic Glico sign to get a new look next spring",
       "source": "The Japan Times"
     },
     {
-      "id": "f95da33a-f0e1-438b-9a74-daa1fb1a20ce",
-      "title": "Japan’s foreign-worker debate has a language problem",
+      "id": "b675691b-13cc-4e8a-aa0e-cce54d8c17ef",
+      "title": "Princess Aiko turns 25 years old",
       "source": "The Japan Times"
     },
     {
-      "id": "0f2814a8-3d40-49a7-b60e-5ad0970fe559",
-      "title": "Scam texts sent to hundreds of phones in Tokyo fake cell tower case",
+      "id": "1f72be15-324b-4c72-b5cd-78ca9b29972f",
+      "title": "Spain’s Vox calls for deportations ahead of coalition talks with election winner PP",
       "source": "The Japan Times"
     },
     {
-      "id": "968ff319-dcb2-405d-a469-4b0fb2a1afd5",
-      "title": "In the new ‘sheconomy’ of China, men are the eye candy for women",
+      "id": "54f07ea6-414d-4967-8b79-1bc901bde095",
+      "title": "Japan’s firms boost spending as Takaichi pushes investment",
       "source": "The Japan Times"
     },
     {
-      "id": "e94aae87-ef6a-423d-af39-16afa64cd3e6",
-      "title": "Demography is the Achilles’ heel of dictatorships",
+      "id": "43c464cb-5414-43e9-b0d1-af95b0b9168b",
+      "title": "Hedge fund Ariake grows to ¥300 billion with bets on Japan’s regional banks",
       "source": "The Japan Times"
     },
     {
-      "id": "105c6d3d-eab4-4f1e-b96e-5729e9f50048",
-      "title": "AI will have to destroy the global village to save it",
+      "id": "c610a146-169b-474f-9752-787ae157bf90",
+      "title": "U.K.’s Burnham warns AI could outpace human control, calls for global action",
       "source": "The Japan Times"
     },
     {
-      "id": "2ad2809f-37d0-4122-b8b2-9f6b27abd233",
-      "title": "Amid unpredictable snowfall, Nagano Prefecture ski resorts turn to snow machines",
+      "id": "0c136df7-bae8-4f81-b0b4-aa300e2ee0c9",
+      "title": "Russian cargo ship possibly sank off Egypt’s coast, sources say",
       "source": "The Japan Times"
     },
     {
-      "id": "4c9e6bc9-f72a-44de-a6a2-841943c3db4d",
-      "title": "A-bomb survivor protests Japan’s absence from nuclear arms ban talks",
+      "id": "53ee2953-0acf-40d1-a280-eda843498923",
+      "title": "Samsung Heavy aims for world’s first large floating data center",
       "source": "The Japan Times"
     },
     {
-      "id": "5ef95afb-647b-4353-8043-867297c4791f",
-      "title": "Chinese envoy who threatened Takaichi’s beheading over Taiwan remarks leaves post",
+      "id": "af92084f-57a2-4db7-91ee-44b295fbc5b3",
+      "title": "Le Pen’s presidential bid hits fresh snag in top court fight",
       "source": "The Japan Times"
     }
   ],
   "images_updated": [],
   "duplicates_skipped": [
     {
-      "source": "TechCrunch",
-      "title": "India&#8217;s Astrobase raises $75M to build SpaceX-style reusable rockets",
-      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets",
-      "reason": "duplicata",
-      "existing_id": "527c564a-356c-40e2-bfb6-2e6ee1ee7a76"
-    },
-    {
-      "source": "TechCrunch",
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body",
-      "reason": "duplicata",
-      "existing_id": "1c3bea0a-d83f-4abc-881f-99afa7438982"
-    },
-    {
-      "source": "TechCrunch",
-      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates",
-      "reason": "duplicata",
-      "existing_id": "5d83dc3f-e52d-44ea-aedd-7bd65a7092f9"
-    },
-    {
-      "source": "TechCrunch",
-      "title": "Is the newsletter business slowing down?",
-      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down",
-      "reason": "duplicata",
-      "existing_id": "98f603b1-6e9e-44c8-89d4-05d3adba7bc8"
-    },
-    {
-      "source": "TechCrunch",
-      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
-      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s",
-      "reason": "duplicata",
-      "existing_id": "7fc6e23b-90fd-4051-959f-47e089cc6ff4"
-    },
-    {
-      "source": "TechCrunch",
-      "title": "Trump-backed crypto token takes another dive",
-      "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive",
-      "reason": "duplicata",
-      "existing_id": "869d32aa-b4cc-4fe6-8819-56db35d55fcd"
-    },
-    {
-      "source": "TechCrunch",
-      "title": "QuietOn 4 noise cancellation buds work well in India&#8217;s loud surroundings, but I have one big gripe",
-      "url": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe",
-      "reason": "duplicata",
-      "existing_id": "a3c02dc8-510e-4bf2-bafd-df388abbbfdc"
-    },
-    {
-      "source": "TechCrunch",
-      "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
-      "url": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long",
-      "reason": "duplicata",
-      "existing_id": "ea5d15e9-8463-4d1a-a791-d411bea63991"
-    },
-    {
-      "source": "TechCrunch",
-      "title": "TechCrunch Mobility: Uber and Nuro enter Waymo&#8217;s turf",
-      "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf",
-      "reason": "duplicata",
-      "existing_id": "bedc1989-319f-4866-85cb-bb457b15db59"
-    },
-    {
-      "source": "TechCrunch",
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
-      "reason": "duplicata",
-      "existing_id": "4298ff68-c72a-4e04-b93d-da71cfff52ed"
-    },
-    {
       "source": "Ars Technica",
-      "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
-      "url": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy",
-      "reason": "duplicata",
-      "existing_id": "eb502ba1-0bca-4264-8fe3-a7918bc8dc6d"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
-      "url": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price",
-      "reason": "duplicata",
-      "existing_id": "2872cb54-16fa-4c45-986d-a21ecff2fc81"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "The best Black Friday deals Ars could find",
+      "title": "The best Black Friday deals Ars could find, updated for Cyber Monday",
       "url": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find",
       "reason": "duplicata",
       "existing_id": "48438bed-9ed7-461f-903f-a2825121e884"
     },
     {
-      "source": "Ars Technica",
-      "title": "Intel faced a choice: Give Trump 10% or face the consequences",
-      "url": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences",
+      "source": "The Verge",
+      "title": "The SE 3 is the Apple Watch most people should buy on Cyber Monday",
+      "url": "https://theverge.com/gadgets/1040313/apple-watch-se-3-black-friday-2026-deal-sale",
       "reason": "duplicata",
-      "existing_id": "1e5632a3-613c-4015-8d19-1fcd9c9ff176"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026",
-      "url": "https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026",
-      "reason": "duplicata",
-      "existing_id": "29eb4612-8bf5-4776-907b-434f9c628b07"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "Volvo&#039;s big batteries: We drive its updated 2028 plug-in hybrids",
-      "url": "https://arstechnica.com/cars/2026/11/volvos-big-batteries-we-drive-its-updated-2028-plug-in-hybrids",
-      "reason": "duplicata",
-      "existing_id": "ecb4825c-ba72-40fe-85e1-52beaa465f29"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "Ford unveils the GT41 as it hopes to win Le Mans again",
-      "url": "https://arstechnica.com/cars/2026/11/ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again",
-      "reason": "duplicata",
-      "existing_id": "b18c0a4d-bb99-4230-8fcf-71520d64fccf"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "Draining peatlands is responsible for a few percent of our global warming",
-      "url": "https://arstechnica.com/science/2026/11/draining-peatlands-is-responsible-for-a-few-percent-of-our-global-warming",
-      "reason": "duplicata",
-      "existing_id": "b76a56af-51d1-497d-8616-bf12400f0c1d"
-    },
-    {
-      "source": "Ars Technica",
-      "title": "From minimalist to maximalist: Ars staffers show off their home offices",
-      "url": "https://arstechnica.com/features/2026/11/from-minimalist-to-maximalist-ars-staffers-show-off-their-home-offices",
-      "reason": "duplicata",
-      "existing_id": "7249b9db-54e5-4a8e-b3c8-1fc4d1e87118"
+      "existing_id": "c2b1720c-76dd-404b-9106-3f02cb168121"
     },
     {
       "source": "The Verge",
-      "title": "The best Cyber Monday deals you can already shop",
-      "url": "https://theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
-      "reason": "duplicata",
-      "existing_id": "0459200b-f613-41e6-8b58-c06a97524f5e"
-    },
-    {
-      "source": "The Verge",
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "url": "https://theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "reason": "duplicata",
-      "existing_id": "2d131f4c-71ec-4448-9138-e7b708b1849c"
-    },
-    {
-      "source": "The Verge",
-      "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
-      "url": "https://theverge.com/entertainment/1045986/lip-critic-theft-world-review",
-      "reason": "duplicata",
-      "existing_id": "109abde5-494a-4f2e-823f-45a60d8b95bb"
-    },
-    {
-      "source": "The Verge",
-      "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
-      "url": "https://theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
-      "reason": "duplicata",
-      "existing_id": "23f49ee7-9e1b-4526-bf83-43c54b35eb2f"
-    },
-    {
-      "source": "The Verge",
-      "title": "RuneScape breached, dev says change your password ASAP",
-      "url": "https://theverge.com/tech/1045947/runescape-breach",
-      "reason": "duplicata",
-      "existing_id": "ffd373d7-5f14-4016-8211-2914ec0c2276"
-    },
-    {
-      "source": "The Verge",
-      "title": "Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday",
-      "url": "https://theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
-      "reason": "duplicata",
-      "existing_id": "f1f88be7-74a5-4c15-8352-85ec5b4db979"
-    },
-    {
-      "source": "The Verge",
-      "title": "These are some of our favorite Cyber Monday deals under $100",
+      "title": "The 72 best last-minute Cyber Monday deals still available for $100 or less",
       "url": "https://theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
       "reason": "duplicata",
       "existing_id": "820ee68d-a2e3-4bb0-9f4f-d59f47fad5f2"
     },
     {
-      "source": "Entertainment Weekly",
-      "title": "Russell Brand reads his Bible ‘out loud to birds’ in prison, his wife reveals",
-      "url": "https://ew.com/russell-brand-reading-bible-to-birds-in-prison-wife-reveals-12288160",
-      "reason": "fonte bloqueada"
-    },
-    {
-      "source": "Entertainment Weekly",
-      "title": "Kyle Busch’s widow opens up about navigating first holiday after his death: ‘Grief really is a rollercoaster’",
-      "url": "https://ew.com/kyle-busch-widow-navigating-first-holidays-after-death-12288087",
-      "reason": "fonte bloqueada"
-    },
-    {
-      "source": "Entertainment Weekly",
-      "title": "Danny Trejo says he refused to perform dialogue in upcoming pro-ICE movie",
-      "url": "https://ew.com/danny-trejo-refused-dialogue-pro-ice-movie-12287833",
-      "reason": "fonte bloqueada"
-    },
-    {
-      "source": "Entertainment Weekly",
-      "title": "Tom Hardy spotted on “MobLand” set for first time since firing rumors",
-      "url": "https://ew.com/tom-hardy-spotted-mobland-set-first-time-since-firing-rumors-12285155",
-      "reason": "fonte bloqueada"
-    },
-    {
-      "source": "Entertainment Weekly",
-      "title": "Robert Wagner remembers wife Natalie Wood on 45th anniversary of her death",
-      "url": "https://ew.com/robert-wagner-remembers-natalie-wood-45th-anniversary-death-12287647",
-      "reason": "fonte bloqueada"
-    },
-    {
-      "source": "Entertainment Weekly",
-      "title": "“The Hunger Games ”keeps on reaping and “Focker In-Law ”starts strong in otherwise dreary Thanksgiving weekend box office",
-      "url": "https://ew.com/the-hunger-games-reaping-slow-thanksgiving-weekend-box-office-12287762",
-      "reason": "fonte bloqueada"
-    },
-    {
-      "source": "Entertainment Weekly",
-      "title": "“Full House” star lends support to John Stamos after Beach Boys cofounder’s death",
-      "url": "https://ew.com/full-house-star-supports-john-stamos-after-beach-boys-mike-love-death-12287550",
-      "reason": "fonte bloqueada"
-    },
-    {
-      "source": "Entertainment Weekly",
-      "title": "Pedro Pascal tears up while unpacking mother’s suicide and his own mental health struggles",
-      "url": "https://ew.com/pedro-pascal-opens-up-about-mothers-suicide-12287644",
-      "reason": "fonte bloqueada"
-    },
-    {
-      "source": "Entertainment Weekly",
-      "title": "“One Life to Live” supercouple reunites 13 years after series sign-off: ‘Still pals in 2026’",
-      "url": "https://ew.com/one-life-to-live-supercouple-reunites-tuc-watkins-robin-strasser-12287070",
-      "reason": "fonte bloqueada"
-    },
-    {
-      "source": "Entertainment Weekly",
-      "title": "“The Challenge ”star Tyler Duckworth’s cause of death revealed",
-      "url": "https://ew.com/the-challenge-star-tyler-duckworth-cause-of-death-revealed-12059959",
-      "reason": "fonte bloqueada"
-    },
-    {
-      "source": "VGC",
-      "title": "GTA 6 Another Life walkthrough",
-      "url": "https://videogameschronicle.com/guide/gta-6-another-life-walkthrough",
+      "source": "The Verge",
+      "title": "The best deals and discounts to grab before Cyber Monday ends",
+      "url": "https://theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
       "reason": "duplicata",
-      "existing_id": "7094c7a4-5c2e-4fe1-8967-6d9400a21ea2"
+      "existing_id": "03251dbc-e7fd-4f46-bfd3-3c6c0c5675c5"
     },
     {
-      "source": "VGC",
-      "title": "GTA 6 Ocean Beach walkthrough",
-      "url": "https://videogameschronicle.com/guide/gta-6-ocean-beach-walkthrough",
+      "source": "The Verge",
+      "title": "These gaming laptop Cyber Monday deals offer much better prices for the latest Nvidia GPUs",
+      "url": "https://theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
       "reason": "duplicata",
-      "existing_id": "b4954f9b-0a9a-47f9-982c-7d6a8778dad4"
+      "existing_id": "1c2235ef-1b71-4ff6-8d4a-43623f1c7206"
     },
     {
-      "source": "VGC",
-      "title": "GTA 6 The Cartel Heist walkthrough: How to get the Perfect Heist ending and save Nicole",
-      "url": "https://videogameschronicle.com/guide/gta-6-the-cartel-heist-walkthrough-save-nicole-perfect-ending",
-      "reason": "duplicata",
-      "existing_id": "50997c82-c325-425e-b79f-33200fa5d30e"
+      "source": "Entertainment Weekly",
+      "title": "Carrie Ann Inaba hints at ‘new path’ after ‘challenging’ season of “Dancing With the Stars”",
+      "url": "https://ew.com/carrie-ann-inaba-hints-at-new-path-after-challenging-dwts-season-35-12290682",
+      "reason": "fonte bloqueada"
     },
     {
-      "source": "VGC",
-      "title": "All Paranormal and Creepy missions in GTA 6",
-      "url": "https://videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6",
-      "reason": "duplicata",
-      "existing_id": "b01f7e8d-84d8-4700-b4db-3741c1564b41"
+      "source": "Entertainment Weekly",
+      "title": "How Richard Nixon’s groundbreaking “Laugh-In” cameo paved the way for politicians on “Saturday Night Live”",
+      "url": "https://ew.com/richard-nixon-laugh-in-cameo-paved-way-for-politicians-saturday-night-live-12288433",
+      "reason": "fonte bloqueada"
     },
     {
-      "source": "VGC",
-      "title": "GTA 6: All Peewees Billboard locations, rewards",
-      "url": "https://videogameschronicle.com/guide/gta-6-peewees-billboard-locations-rewards",
-      "reason": "duplicata",
-      "existing_id": "a68ea1f0-f7a2-4828-846a-94a3307f92c5"
+      "source": "Entertainment Weekly",
+      "title": "David Fincher says Leonardo DiCaprio skipped “Cliff Booth” because he didn’t want to wear a fat suit",
+      "url": "https://ew.com/david-fincher-explains-why-leonardo-dicaprio-skipped-cliff-booth-12290555",
+      "reason": "fonte bloqueada"
     },
     {
-      "source": "VGC",
-      "title": "GTA 6 Brainwashing questline walkthrough: How to get a permanent Focus boost",
-      "url": "https://videogameschronicle.com/guide/gta-6-brainwashing-questline-walkthrough-how-to-get-a-permanent-focus-boost",
-      "reason": "duplicata",
-      "existing_id": "432504b3-1833-4987-8c7c-f71bf6c09abe"
+      "source": "Entertainment Weekly",
+      "title": "15 must-see movies coming to Netflix in December 2026",
+      "url": "https://ew.com/netflix-movies-december-2026-12289334",
+      "reason": "fonte bloqueada"
     },
     {
-      "source": "VGC",
-      "title": "GTA 6: All Unique Snapmatic Animal locations for Bret",
-      "url": "https://videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret",
-      "reason": "duplicata",
-      "existing_id": "1af9e539-bc77-42ae-967d-6a0ecefdf2c3"
+      "source": "Entertainment Weekly",
+      "title": "Dax Shepard explains why he and wife Kristen Bell often don’t sleep in the same bed",
+      "url": "https://ew.com/dax-shepard-kristen-bell-often-dont-sleep-same-bed-12290391",
+      "reason": "fonte bloqueada"
+    },
+    {
+      "source": "Entertainment Weekly",
+      "title": "Chad Michael Murray’s 9-year-old daughter steals the spotlight in “Today” interview",
+      "url": "https://ew.com/chad-michael-murray-9-year-old-daughter-steals-today-spotlight-12290266",
+      "reason": "fonte bloqueada"
+    },
+    {
+      "source": "Entertainment Weekly",
+      "title": "Katseye pull out of iHeartRadio’s Jingle Ball due to illness of member who recently suffered concussion",
+      "url": "https://ew.com/katseye-pull-out-of-iheartradio-jingle-ball-due-to-member-illness-12290334",
+      "reason": "fonte bloqueada"
+    },
+    {
+      "source": "Entertainment Weekly",
+      "title": "Who’s returning for the “Glee” revival? What the original cast has said so far",
+      "url": "https://ew.com/glee-reboot-cast-whos-returning-12275537",
+      "reason": "fonte bloqueada"
+    },
+    {
+      "source": "Entertainment Weekly",
+      "title": "Quentin Tarantino walks back retirement declaration, now interested in ‘making old man movies’",
+      "url": "https://ew.com/quentin-tarantino-walks-back-retirement-declaration-now-interested-making-old-man-movies-12289866",
+      "reason": "fonte bloqueada"
+    },
+    {
+      "source": "Entertainment Weekly",
+      "title": "How “Miami Vice” brought MTV vibes to network TV with an epic Phil Collins needle drop",
+      "url": "https://ew.com/miami-vice-mtv-vibes-phil-collins-in-the-air-tonight-12288463",
+      "reason": "fonte bloqueada"
     },
     {
       "source": "Animation Magazine",
@@ -863,133 +1072,63 @@
       "existing_id": "ef2304dc-78b3-472f-8ab3-ab110f64b03c"
     },
     {
-      "source": "Animation Magazine",
-      "title": "Shozer&#8217;s New Slate of Indie Original Kicks Off with Animated Comedy &#8216;Dirts&#8217;",
-      "url": "https://animationmagazine.net/2026/11/shozers-new-slate-of-indie-original-kicks-off-with-animated-comedy-dirts",
-      "reason": "duplicata",
-      "existing_id": "6356bc6b-16ef-4f8a-9050-4bfc908a94ec"
-    },
-    {
-      "source": "Animation Magazine",
-      "title": "Disney’s ‘Hexed’ Casts a Weak Spell, Landing at the No. 3 Spot with a $32 Million Five-Day U.S. Opening Weekend",
-      "url": "https://animationmagazine.net/2026/11/disneys-hexed-casts-a-weak-spell-landing-at-the-no-3-spot-with-a-32-million-five-day-u-s-opening-weekend",
-      "reason": "duplicata",
-      "existing_id": "a9eb2526-f4de-432c-87fa-23533516fa44"
-    },
-    {
-      "source": "Push Square",
-      "title": "Poll: 10 Years Later, Does Final Fantasy 15 Still Split Opinion?",
-      "url": "https://pushsquare.com/features/poll-10-years-later-does-final-fantasy-15-still-split-opinion",
-      "reason": "duplicata",
-      "existing_id": "306b5673-340b-4da5-8134-d7d5632c9de2"
-    },
-    {
-      "source": "Push Square",
-      "title": "Iron Man PS5 Dev&#039;s Website Updated Before The Game Awards",
-      "url": "https://pushsquare.com/news/2026/11/iron-man-ps5-devs-website-updated-before-the-game-awards",
-      "reason": "duplicata",
-      "existing_id": "76014403-a5a9-4ffd-a3c4-2c654ba3f46f"
-    },
-    {
-      "source": "Push Square",
-      "title": "GTA 6 Fans Fear Drone Racing May Stand Between Them and the Game&#039;s Platinum Trophy",
-      "url": "https://pushsquare.com/news/2026/11/gta-6-fans-fear-drone-racing-may-stand-between-them-and-the-games-platinum-trophy",
-      "reason": "duplicata",
-      "existing_id": "476fa341-194c-4e2d-9d27-1990a45f5004"
-    },
-    {
-      "source": "Push Square",
-      "title": "Poll: Are You Happy with Your PS Plus Essential Games for December 2026?",
-      "url": "https://pushsquare.com/features/poll-are-you-happy-with-your-ps-plus-essential-games-for-december-2026",
-      "reason": "duplicata",
-      "existing_id": "dc6617e9-4d32-4268-b4b0-57cd15d9070b"
-    },
-    {
-      "source": "Push Square",
-      "title": "Guide: These 25+ PS5 & PS Plus Games Are Coming Out Next Week (30th-6th December)",
-      "url": "https://pushsquare.com/guides/these-25plus-ps5-and-ps-plus-games-are-coming-out-next-week-30th-6th-december",
-      "reason": "duplicata",
-      "existing_id": "45256cbb-cd16-42db-8401-87eb5032083c"
-    },
-    {
-      "source": "Push Square",
-      "title": "Earn Cashback on PS5 Games in Sony&#039;s Black Friday Sale",
-      "url": "https://pushsquare.com/news/2026/11/earn-cashback-on-ps5-games-in-sonys-black-friday-sale",
-      "reason": "duplicata",
-      "existing_id": "2da5c08a-a6e2-41f6-84ff-8aae264cab33"
-    },
-    {
-      "source": "Push Square",
-      "title": "Talking Point: What Are You Playing This Weekend? - Issue 660",
-      "url": "https://pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-660",
-      "reason": "duplicata",
-      "existing_id": "1e3ac585-27b0-4b94-b5e6-c7dbe644837e"
-    },
-    {
-      "source": "Push Square",
-      "title": "Site News: Save 5% on PS5 Games with Push Square&#039;s Black Friday Deals",
-      "url": "https://pushsquare.com/news/2026/11/site-news-save-5percent-on-ps5-games-with-push-squares-black-friday-deals",
-      "reason": "duplicata",
-      "existing_id": "873bc2ac-c61b-4003-b593-5aaa1d866a05"
-    },
-    {
       "source": "Variety",
-      "title": "&#8216;You Can See Everything&#8217; Becomes Highest-Grossing Doc of All Time in India",
-      "url": "https://variety.com/2026/film/news/you-can-see-everything-india-biggest-doc-of-all-time-1236960750",
+      "title": "&#8216;The Great British Bake Off,&#8217; &#8216;Ghosts,&#8217; &#8216;The 1% Club&#8217; Head to Southeast Asia as BBC Studios Extends Banijay Asia Pact (EXCLUSIVE)",
+      "url": "https://variety.com/2026/tv/news/bake-off-ghosts-1-club-southeast-asian-remakes-bbc-studios-banijay-asia-1236960782",
       "reason": "fonte bloqueada"
     },
     {
       "source": "Variety",
-      "title": "Europa Cinemas Honors Valerio Carocci, Head of Rome’s Cinema America Collective, With Entrepreneur of the Year Award",
-      "url": "https://variety.com/2026/film/news/europa-cinemas-valerio-carocci-rome-cinema-america-1236960731",
+      "title": "‘The Violinist’: What Spain Brought to the Table on an Animated Film Steeped in Singapore&#8217;s History",
+      "url": "https://variety.com/2026/film/news/the-violinist-raul-garcia-ervin-han-paloma-mora-1236961548",
       "reason": "fonte bloqueada"
     },
     {
       "source": "Variety",
-      "title": "Cate Blanchett, Olivia Colman and Kate Winslet Among Actors Urging U.K. Government to Tackle ‘Malicious’ AI Deepfakes",
-      "url": "https://variety.com/2026/film/news/cate-blanchett-olivia-colman-kate-winslet-uk-ai-deepfakes-1236960721",
+      "title": "&#8216;Ghost in the Cell&#8217; and &#8216;Jangan Buang Ibu&#8217; Producers Tell JAFF Market Why Marketing Is Key to Indonesian Box-Office Success",
+      "url": "https://variety.com/2026/film/news/ghost-in-the-cell-jangan-buang-ibu-producers-marketing-key-1236961555",
       "reason": "fonte bloqueada"
     },
     {
       "source": "Variety",
-      "title": "Inside Indonesia&#8217;s Next Wave: The 2027 Films to Watch, From Joko Anwar&#8217;s &#8216;Satan&#8217;s Slaves 3&#8217; to Kamila Andini&#8217;s &#8216;Moonflower&#8217;",
-      "url": "https://variety.com/2026/film/news/inside-indonesia-next-wave-2027-films-joko-anwar-edwin-1236960656",
+      "title": "Indonesian Stars Nicholas Saputra, Baim Wong, Acha Septriasa and Umay Shahab Tell JAFF Market Why Fame Doesn&#8217;t Make Producing Easy",
+      "url": "https://variety.com/2026/film/news/indonesian-stars-jaff-market-fame-doesnt-make-producing-easy-1236961540",
       "reason": "fonte bloqueada"
     },
     {
       "source": "Variety",
-      "title": "&#8216;Outlander&#8217; Star Sam Heughan Joins &#8216;Lord of the Rings: The Hunt for Gollum&#8217;",
-      "url": "https://variety.com/2026/film/news/sam-heughan-lord-of-the-rings-the-hunt-for-gollum-cast-1236960719",
+      "title": "&#8216;The Furious&#8217; Director Tanigaki Kenji Traces His Path From Jackie Chan Fan to Donnie Yen&#8217;s Stunt Team at JAFF Market",
+      "url": "https://variety.com/2026/film/news/the-furious-director-tanigaki-kenji-jackie-chan-donnie-yen-1236961535",
       "reason": "fonte bloqueada"
     },
     {
       "source": "Variety",
-      "title": "Indonesian and Malaysian Animation Leaders Tackle IP Continuity, Copyright and AI at JAFF Market",
-      "url": "https://variety.com/2026/film/news/indonesian-malaysian-animation-chiefs-tackle-ip-ai-jaff-market-1236960715",
+      "title": "Spain’s Election Results: Film Industry Fears Threat from Far Right Vox",
+      "url": "https://variety.com/2026/film/news/spain-election-results-pedro-sanchez-vox-almodovar-1236961462",
       "reason": "fonte bloqueada"
     },
     {
       "source": "Variety",
-      "title": "AI Microdramas Still Need Human Hands, MNC and CapCut Execs Say at JAFF Market",
-      "url": "https://variety.com/2026/film/news/ai-microdramas-need-human-hands-mnc-capcut-execs-1236960711",
+      "title": "CJ&#8217;s Studio Shortnapse Korean Dramas, AI-Made Chinese Adaptations Join Microdrama Platform FlareFlow (EXCLUSIVE)",
+      "url": "https://variety.com/2026/tv/news/cj-studio-shortnapse-k-dramas-ai-chinese-adaptations-flareflow-1236961422",
       "reason": "fonte bloqueada"
     },
     {
       "source": "Variety",
-      "title": "Indonesian Women Filmmakers Share Their Industry Origin Stories at Jogja-Netpac Asian Film Festival",
-      "url": "https://variety.com/2026/film/news/indonesian-women-filmmakers-origin-stories-jogja-netpac-1236960708",
+      "title": "Vin Diesel Pays Tribute to Paul Walker 13 Years After His Death: ‘I Was Lucky… I Got to Call You My Brother’",
+      "url": "https://variety.com/2026/film/news/vin-diesel-honors-paul-walker-on-anniversary-of-his-death-1236961460",
       "reason": "fonte bloqueada"
     },
     {
       "source": "Variety",
-      "title": "&#8216;White Lotus&#8217; Stars Aimee Lou Wood and Leslie Bibb Reunite for ‘Four Dogs and a Bone’ London Revival, Jonny Lee Miller Also Joins Cast (EXCLUSIVE)",
-      "url": "https://variety.com/2026/theater/news/aimee-lou-wood-leslie-bibb-jonny-lee-miller-four-dogs-a-bone-1236959047",
+      "title": "U.K. to Ban Ticket Touting for Concerts, Sporting Events and More as Prime Minister Promises to &#8216;Accelerate&#8217; New Law",
+      "url": "https://variety.com/2026/music/news/uk-ban-ticket-touting-concerts-sporting-events-1236960852",
       "reason": "fonte bloqueada"
     },
     {
       "source": "Variety",
-      "title": "Indonesian Family Drama &#8216;Somewhere Between&#8217; Explores Faith, Death and Social Injustice at JAFF Market",
-      "url": "https://variety.com/2026/film/news/indonesian-drama-somewhere-between-faith-death-injustice-1236960700",
+      "title": "AI Dominates Asia TV Forum 2026 Program as Angel, YouTube and CJ ENM Executives Head to Singapore",
+      "url": "https://variety.com/2026/tv/news/ai-asia-tv-forum-2026-program-angel-youtube-cj-enm-1236959196",
       "reason": "fonte bloqueada"
     },
     {
@@ -1000,197 +1139,85 @@
       "existing_id": "bb66f2b6-003d-4062-b17e-133994de70d0"
     },
     {
-      "source": "Macworld",
-      "title": "Anker Nano Charger 45W with Display review: Small, smart, and even sweet",
-      "url": "https://macworld.com/article/3300945/review-of-the-anker-nano-charger-45w-with-display-small-smart-highly-sought-after.html",
-      "reason": "duplicata",
-      "existing_id": "e5841445-cd7f-4de5-a18f-d0ef46de1d38"
-    },
-    {
-      "source": "Macworld",
-      "title": "AirPods are super cheap now. These awesome Apple gifts are even cheaper",
-      "url": "https://macworld.com/article/3292811/apple-gifts-airpods-magsafe-wallet-airtag-pencil-sony-controller-nanoleaf-charger-power-bank.html",
-      "reason": "duplicata",
-      "existing_id": "70d580e3-8fb6-4ebd-ac5d-941df360095f"
-    },
-    {
       "source": "Collider",
-      "title": "10 Films From 1986 That Are Now Considered Classics",
-      "url": "https://collider.com/best-1986-films-classics",
+      "title": "3 Elite Prime Video Series to Binge This Week (Nov 30-Dec 4)",
+      "url": "https://collider.com/prime-video-shows-binge-week-november-30-2026",
       "reason": "fonte bloqueada"
     },
     {
       "source": "Collider",
-      "title": "’Outlander’s Sam Heughan Officially Joins the Next Lord of the Rings Movie",
-      "url": "https://collider.com/lord-of-the-rings-the-hunt-for-gollum-cast-sam-heughan",
+      "title": "Ridley Scott’s New Sci-Fi Series Officially Surges to No. 1 on Prime Video",
+      "url": "https://collider.com/ridley-scott-blade-runner-2099-prime-video-streaming-success-first-weekend",
       "reason": "fonte bloqueada"
     },
     {
       "source": "Collider",
-      "title": "The 10 Most Hopeless Sci-Fi Movies, Ranked",
-      "url": "https://collider.com/most-hopeless-sci-fi-movies-ranked",
+      "title": "We Officially Ranked the 10 Best Horror Movies of All Time",
+      "url": "https://collider.com/best-horror-movies-all-time",
       "reason": "fonte bloqueada"
     },
     {
       "source": "Collider",
-      "title": "Ridley Scott’s 10/10 Sci-Fi Series Officially Won’t Return in 2026",
-      "url": "https://collider.com/ridley-scott-alien-earth-season-2-hulu-release-window-2027",
+      "title": "David Tennant’s Beloved ‘Doctor Who’ Era Officially Makes a Theatrical Comeback",
+      "url": "https://collider.com/doctor-who-david-tennant-the-satan-pit-extended-cut-theatrical-release",
       "reason": "fonte bloqueada"
     },
     {
       "source": "Collider",
-      "title": "13 Movies That Are Visually Stunning From Start to Finish",
-      "url": "https://collider.com/movies-visually-stunning-start-to-finish",
+      "title": "Netflix’s 6-Part True-Crime Miniseries Is the Perfect Weekend Binge",
+      "url": "https://collider.com/netflix-true-crime-series-apple-cider-vinegar-weekend-binge",
       "reason": "fonte bloqueada"
     },
     {
       "source": "Collider",
-      "title": "6 Psychological Thrillers From the ’80s That Are 10/10 Masterpieces",
-      "url": "https://collider.com/psychological-thrillers-80s-perfect-masterpieces",
+      "title": "Disney’s ‘Home Alone’ Reboot Is Officially Streaming Now",
+      "url": "https://collider.com/mickeys-home-alone-disney-plus-streaming-december-2026",
       "reason": "fonte bloqueada"
     },
     {
       "source": "Collider",
-      "title": "Harry Potter Historian Defends HBO’s Major Changes to the Original Books Amid Fan Backlash",
-      "url": "https://collider.com/hbo-harry-potter-dumbledore-mcgonagall-new-scene-books",
+      "title": "5 Western Shows That Are 10/10 Masterpieces",
+      "url": "https://collider.com/western-shows-masterpieces",
       "reason": "fonte bloqueada"
     },
     {
       "source": "Collider",
-      "title": "One of the Best Sci-Fi Sagas Since ‘Dune’ Officially Returns After Its Finale",
-      "url": "https://collider.com/sun-eater-christopher-ruocchio-songs-of-the-sun-eater-release",
+      "title": "8 Classic Books Everyone Should Read in Their Lifetime",
+      "url": "https://collider.com/classic-books-everyone-should-read",
       "reason": "fonte bloqueada"
     },
     {
       "source": "Collider",
-      "title": "’Avengers: Doomsday’s Final Trailer Finally Reveals Who the Real Star Is",
-      "url": "https://collider.com/avengers-doomsday-final-trailer-steve-rogers-focus",
+      "title": "Netflix's 10-Part Sci-Fi Classic Just Logged 176M Viewing Hours",
+      "url": "https://collider.com/stargate-sg-1-sci-fi-classic-netflix-viewing-hours",
       "reason": "fonte bloqueada"
     },
     {
       "source": "Collider",
-      "title": "Denzel Washington’s Near-Perfect Crime Thriller Officially Sets Streaming Release",
-      "url": "https://collider.com/denzel-washington-training-day-streaming-starz-december-2026",
+      "title": "'Fire Country' Season 5 Finale Officially Set for Delayed 2027 Return",
+      "url": "https://collider.com/fire-country-season-5-finale-2027-release-date",
       "reason": "fonte bloqueada"
     },
     {
       "source": "Mashable",
-      "title": "The best Cyber Monday Pokémon deals: Last chance to save on 30th Celebration, Delta Reign, and more",
-      "url": "https://mashable.com/life/cyber-monday-best-pokemon-live-deals-2026",
+      "title": "Last call: We found 155+ Cyber Monday deals actually worth shopping — save up to 75%",
+      "url": "https://mashable.com/tech/cyber-monday-best-live-deals-2026",
       "reason": "duplicata",
-      "existing_id": "c5901bb0-b49a-464e-8ad4-5ddcfdea3189"
+      "existing_id": "8190e4f7-93d6-438b-97d9-aa267d3c528c"
     },
     {
-      "source": "TechSpot",
-      "title": "Outdated iPhones can be hacked by visiting compromised websites, Telegram warns",
-      "url": "https://techspot.com/news/114744-outdated-iphones-can-hacked-visiting-compromised-websites-telegram.html",
+      "source": "Nintendo Life",
+      "title": "Random: Someone Made An Actual Figure Of &#039;Lank&#039; From Zelda: Ocarina Of Time",
+      "url": "https://nintendolife.com/news/2026/11/random-someone-made-an-actual-figure-of-lank-from-zelda-ocarina-of-time",
       "reason": "duplicata",
-      "existing_id": "e80177f0-d785-44fc-ba51-bfcc8fdd6318"
+      "existing_id": "80e7ed35-b7b2-41ba-a7d2-2bc477df8dad"
     },
     {
-      "source": "TechSpot",
-      "title": "Hackers reportedly got into the system the Air Force uses to keep track of its bombs",
-      "url": "https://techspot.com/news/114740-hackers-reportedly-got-system-air-force-uses-keep.html",
+      "source": "Nintendo Life",
+      "title": "Here&#039;s A Handful Of The Spiciest Cyber Monday Switch 2 Deals",
+      "url": "https://nintendolife.com/news/2026/11/heres-a-handful-of-the-spiciest-cyber-monday-switch-2-deals",
       "reason": "duplicata",
-      "existing_id": "a990e34f-49c0-4d51-a45c-ef64a9759cb1"
-    },
-    {
-      "source": "TechSpot",
-      "title": "The creator of CrystalDiskMark is building a new CPU benchmark that runs on everything from a 486 to a modern Arm chip",
-      "url": "https://techspot.com/news/114738-crystaldiskmark-developer-new-benchmark-app-compare-cpus-spanning.html",
-      "reason": "duplicata",
-      "existing_id": "d7127b9e-c540-4518-a632-a321b4a211c6"
-    },
-    {
-      "source": "TechSpot",
-      "title": "BioWare veterans' space RPG Exodus will run on an RTX 2060",
-      "url": "https://techspot.com/news/114742-bioware-veterans-space-rpg-exodus-run-rtx-2060.html",
-      "reason": "duplicata",
-      "existing_id": "cbcd1b55-c8e5-485f-94b4-dc813ebf2bb3"
-    },
-    {
-      "source": "TechSpot",
-      "title": "YouTube flagged a six-year-old video as spam for linking to Firefox's homepage",
-      "url": "https://techspot.com/news/114736-youtube-flagged-six-year-old-video-spam-linking.html",
-      "reason": "duplicata",
-      "existing_id": "353acf0c-65f3-403e-978c-86a67d1a051c"
-    },
-    {
-      "source": "TechSpot",
-      "title": "GTA VI has no online mode yet, but a fan-made PC port already does multiplayer",
-      "url": "https://techspot.com/news/114728-gta-vi-has-no-online-mode-but-fan.html",
-      "reason": "duplicata",
-      "existing_id": "3da70867-a2a7-471e-a944-90ae815cbd48"
-    },
-    {
-      "source": "TechSpot",
-      "title": "The Best GPUs of 2026: Don't Buy a GPU",
-      "url": "https://techspot.com/bestof/gpu-26-27",
-      "reason": "duplicata",
-      "existing_id": "ab61faa1-fb79-4f91-94ff-d8f0570ab248"
-    },
-    {
-      "source": "TechSpot",
-      "title": "TSMC's roadmap has most chipmakers staying on 2nm longer, then jumping straight to A14",
-      "url": "https://techspot.com/news/114739-tsmc-roadmap-has-most-chipmakers-staying-2nm-longer.html",
-      "reason": "duplicata",
-      "existing_id": "5ba58075-bd9d-460e-b7d2-2fd5141240fc"
-    },
-    {
-      "source": "CNET",
-      "title": "Samsung Galaxy S27: Plus, Pro and Ultra? Here’s Everything We Know So Far",
-      "url": "https://cnet.com/tech/mobile/samsung-galaxy-s27-plus-pro-and-ultra-heres-everything-we-know-so-far",
-      "reason": "duplicata",
-      "existing_id": "83d807eb-7097-4c20-b561-45c9ca4ab383"
-    },
-    {
-      "source": "CNET",
-      "title": "This Pocket Battery Recharges Your Phone 4 Times, and It’s Only $38 for Cyber Monday",
-      "url": "https://cnet.com/tech/mobile/anker-pocket-sized-power-bank-cyber-monday-deal",
-      "reason": "duplicata",
-      "existing_id": "9d313fb5-9ade-4d84-ba6a-ea437f299d88"
-    },
-    {
-      "source": "CNET",
-      "title": "These Galaxy Z Fold 8 Tweaks Will Help You Take Full Advantage of Its 2 Screens",
-      "url": "https://cnet.com/tech/mobile/these-galaxy-z-fold-8-tweaks-will-help-you-take-full-advantage-of-its-two-screens",
-      "reason": "duplicata",
-      "existing_id": "981899ce-d010-4ad3-ac07-794832c65884"
-    },
-    {
-      "source": "CNET",
-      "title": "Tired of Sudden Outages? Your Go-To Prep Guide for Everyday Disruptions",
-      "url": "https://cnet.com/tech/services-and-software/outage-prep-guide-for-emergencies",
-      "reason": "duplicata",
-      "existing_id": "cb8e5bee-8ad1-4f85-81fe-5b9ca6b28920"
-    },
-    {
-      "source": "CNET",
-      "title": "Apple Stays Winning as Smartphone Sales Continue to Slump",
-      "url": "https://cnet.com/tech/mobile/apple-wins-smartphone-sales-slump",
-      "reason": "duplicata",
-      "existing_id": "6a554224-6e8c-4f25-a03c-eb8ef28c82fe"
-    },
-    {
-      "source": "CNET",
-      "title": "This Portable Spot Cleaner From Bissell Is an Affordable Alternative to the Shark StainForce on Black Friday",
-      "url": "https://cnet.com/home/kitchen-and-household/shark-stainforce-bissell-little-green-black-friday-deals",
-      "reason": "duplicata",
-      "existing_id": "301c2880-714f-46ec-a521-14bda05ddefe"
-    },
-    {
-      "source": "CNET",
-      "title": "Apple Brings Its iPhone Broadcasting to Formula 1 at the Las Vegas Grand Prix",
-      "url": "https://cnet.com/tech/apple-iphone-broadcasting-f1-las-vegas",
-      "reason": "duplicata",
-      "existing_id": "5ce8d8e5-96ac-4e07-bd45-d4313eb2ee54"
-    },
-    {
-      "source": "CNET",
-      "title": "Best Black Friday E-Bike and Electric Scooter Deals: Save Up to $1,100",
-      "url": "https://cnet.com/tech/best-black-friday-e-bike-and-electric-scooter-deals-save-up-to-1100",
-      "reason": "duplicata",
-      "existing_id": "226e47f1-4236-4275-b61b-1450c3a54be6"
+      "existing_id": "37a36f92-e20c-4bb8-b346-f938c2402666"
     },
     {
       "source": "Nintendo Life",
@@ -1198,48 +1225,6 @@
       "url": "https://nintendolife.com/news/2026/11/fatal-fury-city-of-the-wolves-announces-tekken-collab",
       "reason": "duplicata",
       "existing_id": "a91501d4-fa88-4860-a80e-0bb6cae6c379"
-    },
-    {
-      "source": "Nintendo Life",
-      "title": "Feature: \"Great Games Get Buried All The Time\" - Will Mouse Work Dev&#039;s Switch 2 Gamble Pay Off?",
-      "url": "https://nintendolife.com/features/great-games-get-buried-all-the-time-will-mouse-work-devs-switch-2-gamble-pay-off",
-      "reason": "duplicata",
-      "existing_id": "4c9f428f-c5aa-4e0d-8193-3cae42180113"
-    },
-    {
-      "source": "Nintendo Life",
-      "title": "Poll: Which Kirby: Canvas Curse Box Art Is The Best?",
-      "url": "https://nintendolife.com/features/poll-which-kirby-canvas-curse-box-art-is-the-best",
-      "reason": "duplicata",
-      "existing_id": "ea2294d3-edaf-4202-9440-ad96fb55dacd"
-    },
-    {
-      "source": "Nintendo Life",
-      "title": "The Eminence In Shadow: Phantom Echoes Brings Anime Roguelite Action To Switch 2 In 2027",
-      "url": "https://nintendolife.com/news/2026/11/the-eminence-in-shadow-phantom-echoes-brings-anime-roguelite-action-to-switch-2-in-2027",
-      "reason": "duplicata",
-      "existing_id": "bb227ee3-9290-4a58-b1da-457d44035275"
-    },
-    {
-      "source": "Nintendo Life",
-      "title": "Rayman 2 And 3 Revivals Could Happen, But Nothing Is Planned Right Now",
-      "url": "https://nintendolife.com/news/2026/11/rayman-2-and-3-revivals-could-happen-but-nothing-is-planned-right-now",
-      "reason": "duplicata",
-      "existing_id": "6176dd73-1008-42e5-a349-7bbd56592504"
-    },
-    {
-      "source": "Nintendo Life",
-      "title": "Opinion: Zelda: Ocarina Of Time Is Still Nintendo&#039;s Best Credits Sequence",
-      "url": "https://nintendolife.com/features/opinion-zelda-ocarina-of-time-is-still-nintendos-best-credits-sequence",
-      "reason": "duplicata",
-      "existing_id": "6e0dae84-4776-4e47-b103-dbf05c1aef7a"
-    },
-    {
-      "source": "Nintendo Life",
-      "title": "Talking Point: What Are You Playing This Weekend? (28th November)",
-      "url": "https://nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-28th-november",
-      "reason": "duplicata",
-      "existing_id": "9c011576-67b0-40cc-bc27-3e27d34a36a4"
     },
     {
       "source": "GamesIndustry.biz",
@@ -1263,102 +1248,88 @@
       "existing_id": "fafb8422-11a6-438b-92f5-db5008c4e63f"
     },
     {
-      "source": "GamesIndustry.biz",
-      "title": "Indie puzzle adventure Rhell beats GTA 6 to win Best Game Made in The North at the Game Republic Awards",
-      "url": "https://gamesindustry.biz/indie-puzzle-adventure-rhell-beats-gta-6-to-win-best-game-made-in-the-north-at-the-game-republic-awards",
+      "source": "PC Watch",
+      "title": "Anthropic、次世代モデルの事前学習を6週間延期。安全性優先で",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2160685.html",
       "reason": "duplicata",
-      "existing_id": "9636c31e-fdf1-412b-ab8c-132f5e94197c"
-    },
-    {
-      "source": "GamesIndustry.biz",
-      "title": "Mastered receives funding to support training for games studios in West of England",
-      "url": "https://gamesindustry.biz/mastered-receives-funding-to-support-training-for-games-studios-in-west-of-england",
-      "reason": "duplicata",
-      "existing_id": "a8d54ecf-39cf-4c49-b419-4f5fe8fbbc49"
-    },
-    {
-      "source": "GamesIndustry.biz",
-      "title": "Modern Warfare 4 launch boosts Call of Duty HQ to top of Newzoo's PC revenue charts",
-      "url": "https://gamesindustry.biz/modern-warfare-4-launch-boosts-call-of-duty-hq-to-top-of-newzoos-pc-charts",
-      "reason": "duplicata",
-      "existing_id": "b31cbe7c-3336-4c1a-816e-2377d683598a"
-    },
-    {
-      "source": "GamesIndustry.biz",
-      "title": "\"This was unlike anything else we've ever seen before\" - but GTA 6's success is limited by the console install base, and its future rests on PC",
-      "url": "https://gamesindustry.biz/this-was-unlike-anything-else-weve-ever-seen-before-but-gta-6s-success-is-limited-by-the-console-install-base-and-its-future-rests-on-pc",
-      "reason": "duplicata",
-      "existing_id": "a0e11711-fd39-493e-8606-e82f7e79874c"
-    },
-    {
-      "source": "GamesIndustry.biz",
-      "title": "Staff at Grand Theft Auto maker Rockstar vote against union recognition deal",
-      "url": "https://gamesindustry.biz/staff-at-grand-theft-auto-maker-rockstar-vote-against-union-recognition-deal",
-      "reason": "duplicata",
-      "existing_id": "a87be621-f399-478c-a227-bff437cfdc90"
-    },
-    {
-      "source": "GamesIndustry.biz",
-      "title": "Nearly 500 new members joined Women in Games Ambassador Programme over the past year",
-      "url": "https://gamesindustry.biz/nearly-500-new-members-joined-women-in-games-ambassador-programme-over-the-past-year",
-      "reason": "duplicata",
-      "existing_id": "7daae49c-d7a6-452a-a849-992ab010b165"
-    },
-    {
-      "source": "GamesIndustry.biz",
-      "title": "NielsenIQ: GTA 6 boosts UK games retail revenue by 99% to £142m during launch period",
-      "url": "https://gamesindustry.biz/nielseniq-gta-6-boosts-uk-games-retail-revenue-by-99-to-142m-during-launch-period",
-      "reason": "duplicata",
-      "existing_id": "dff0975c-fedc-4d56-a411-9322bd202bf8"
+      "existing_id": "c5a4cf59-1cf0-405a-9700-d60bce2961ae"
     },
     {
       "source": "PC Watch",
-      "title": "【簡単なのにすごい! Photoshop 1分講座】新機能「生成リスタイル」で生成具合を調整しよう！",
-      "url": "https://pc.watch.impress.co.jp/docs/column/1minute_photoshop/2160449.html",
+      "title": "【本日みつけたお買い得品】Photoshopが半額！Adobeソフトがブラックフライデーでオトク",
+      "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2160670.html",
       "reason": "duplicata",
       "existing_id": "ae759d0b-5332-4f44-a17a-2463347169be"
     },
     {
       "source": "PC Watch",
-      "title": "壁際配線に便利！プラグが左右180度回転する電源タップ、サンワサプライから",
-      "url": "https://pc.watch.impress.co.jp/docs/news/2160393.html",
+      "title": "10～100倍軽いとうたう「OpenCode Rune」、脱Electron",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2160554.html",
       "reason": "duplicata",
-      "existing_id": "197424ed-edc8-48b7-945b-1af85710cd8c"
+      "existing_id": "6e5427c1-d84f-4bc1-adb3-78c7d2f7adbc"
     },
     {
       "source": "PC Watch",
-      "title": "【本日みつけたお買い得品】ベンキューのQD-OLEDゲーミングモニターが約2万5千円引き！ブラックフライデーセール",
-      "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2160384.html",
+      "title": "熱アシストHDDの弱点「再反転」にネオジムで挑む、NIMSとWDの材料研究",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2160555.html",
       "reason": "duplicata",
-      "existing_id": "fc27c398-1ffc-401e-a291-e07de6b4b96d"
+      "existing_id": "0f9e7627-1ab6-49c9-9344-04061dc5a4fd"
+    },
+    {
+      "source": "PC Watch",
+      "title": "【本日みつけたお買い得品】200Hz対応ゲーミングモニターが1万1,480円、アイリスオーヤマの23.8型",
+      "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2160545.html",
+      "reason": "duplicata",
+      "existing_id": "43527534-810c-4ad2-b0c1-3583b44b012f"
     },
     {
       "source": "ITmedia",
-      "title": "[ITmedia Mobile] 「iモード」の取材でケータイ業界にどっぷり 世界をリードした日本のモバイルビジネスをiPhoneが継承",
-      "url": "https://itmedia.co.jp/mobile/articles/2611/30/news078.html",
+      "title": "[ITmedia ビジネスオンライン] 9割が「記憶に残る顧客体験」経験ナシの衝撃 企業の「CX改善」がなかなかうまくいかない実態",
+      "url": "https://itmedia.co.jp/business/articles/2612/01/news024.html",
       "reason": "duplicata",
-      "existing_id": "6e455ced-455e-47e2-b319-1f9a79762959"
+      "existing_id": "6149da5e-b481-41eb-bbae-6d74228f8f9e"
     },
     {
       "source": "ITmedia",
-      "title": "[ITmedia Mobile] 「裏が黒いきっぷ」はあと数年で見納め？ JRグループがきっぷを「磁気」から「二次元コード」に置き換えへ",
-      "url": "https://itmedia.co.jp/mobile/articles/2611/30/news072.html",
+      "title": "[ITmedia News] Google、アカウントの誤凍結対策を強化 AI利用による停止騒動を受け、SMS認証を拡大",
+      "url": "https://itmedia.co.jp/news/article/2612/01/2000003579",
       "reason": "duplicata",
-      "existing_id": "8cdbba2d-a643-4a53-a546-fada8be03d44"
+      "existing_id": "880a9d05-308f-41c2-bdc6-802e5825ccd4"
     },
     {
       "source": "ITmedia",
-      "title": "[ITmedia エグゼクティブ] 福岡・ワンビルで顔認証決済「人間は何も持たなくていい時代に」村重杏奈さんがアピール",
-      "url": "https://mag.executive.itmedia.co.jp/executive/article/2611/30/2000003537",
-      "reason": "duplicata",
-      "existing_id": "cd3da7c6-5033-45af-b314-2b3d13eff5d2"
-    },
-    {
-      "source": "ITmedia",
-      "title": "[ITmedia News] 老舗ゲーム「チョコットランド」不正アクセスで終了前倒し メンテ明けないまま20年の歴史に幕",
-      "url": "https://itmedia.co.jp/news/article/2611/30/2000003561",
+      "title": "[ITmedia News] 「食べチョク」不正アクセス 退会者含む個人情報漏えい 生産者の口座情報なども",
+      "url": "https://itmedia.co.jp/news/article/2612/01/2000003578",
       "reason": "duplicata",
       "existing_id": "e49a66c3-25bb-483d-8a58-4010eaf772a6"
+    },
+    {
+      "source": "The Hindu Technology",
+      "title": "India’s 5G subscriptions to hit 1.2 billion and data usage to reach 77 GB by 2032",
+      "url": "https://thehindu.com/sci-tech/technology/indias-5g-subscriptions-to-hit-12-billion-and-data-usage-to-reach-77-gb-by-2032/article71760636.ece",
+      "reason": "duplicata",
+      "existing_id": "439dba2d-0158-4c14-88e1-abf708f06101"
+    },
+    {
+      "source": "The Hindu Technology",
+      "title": "Northeast India gets its first astro tourism observatory in Arunchal Pradesh",
+      "url": "https://thehindu.com/news/national/arunachal-pradesh/anini-observatory-northeast-first-astro-tourism-arunachal-pradesh/article71759539.ece",
+      "reason": "duplicata",
+      "existing_id": "c476338b-5ae3-4e0b-9b5c-cdc82aaae38b"
+    },
+    {
+      "source": "The Hindu Technology",
+      "title": "Oura Ring 5 brings smaller, smarter health insights that complement care, says Jason Russell",
+      "url": "https://thehindu.com/sci-tech/technology/oura-ring-5-smaller-smarter-health-insights-that-complement-care/article71759955.ece",
+      "reason": "duplicata",
+      "existing_id": "28987181-7ed2-48e2-b4b4-06baa711d3bb"
+    },
+    {
+      "source": "The Hindu Technology",
+      "title": "Taiwan's Gigabyte traces AI servers reportedly found in China to Malaysian customer",
+      "url": "https://thehindu.com/sci-tech/technology/taiwans-gigabyte-traces-ai-servers-reportedly-found-in-china-to-malaysian-customer/article71760049.ece",
+      "reason": "duplicata",
+      "existing_id": "50451ee2-92ca-4bf6-a93f-07db42535399"
     },
     {
       "source": "The Hindu Technology",
@@ -1390,10 +1361,17 @@
     },
     {
       "source": "The Hindu Technology",
-      "title": "WhatsApp to let users buy travel eSIMs in app; Jio, Verizon among partners",
-      "url": "https://thehindu.com/sci-tech/technology/whatsapp-to-let-users-buy-travel-esims-in-app-jio-verizon-among-partners/article71749662.ece",
+      "title": "Thought-provoking trend: #deinfluencing",
+      "url": "https://thehindu.com/children/thought-provoking-trend-deinfluencing/article71718734.ece",
       "reason": "duplicata",
-      "existing_id": "4b5bb56f-758e-4069-a810-60456d43ca56"
+      "existing_id": "cca1d1fd-c0d6-45d7-b889-e116bff2ccbf"
+    },
+    {
+      "source": "The Lec",
+      "title": "DAPA Signs KRW 170 Billion Contract With Hanwha Aerospace for Ballistic Correction Fuze",
+      "url": "https://thelec.net/news/articleView.html?idxno=16002",
+      "reason": "duplicata",
+      "existing_id": "f9763fef-75e7-413c-bbff-b8e5253c9381"
     }
   ]
 }
