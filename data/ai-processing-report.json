@@ -1,654 +1,750 @@
 {
-  "updated_at": "2026-12-01T02:22:38.588Z",
+  "updated_at": "2026-12-06T01:48:05.706Z",
   "model": "gemini-3.5-flash-lite",
   "processed": [
     {
-      "id": "af92084f-57a2-4db7-91ee-44b295fbc5b3",
-      "title": "A candidatura presidencial de Marine Le Pen enfrenta novos obstáculos na mais alta corte da França",
+      "id": "79548f87-83bc-46db-b37a-e04208b16392",
+      "title": "Exército dos EUA executa atirador de Fort Hood por fuzilamento após 65 anos sem pena capital militar",
+      "category": "Segurança",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "US Army executes Fort Hood shooter Nidal Hasan firing squad",
+        "images": [
+          {
+            "anchor": "A Execução Histórica em Fort Hood",
+            "query_en": "Fort Hood military base Texas"
+          },
+          {
+            "anchor": "O Massacre de 2009 e o Contexto do Crime",
+            "query_en": "Fort Hood memorial shooting"
+          },
+          {
+            "anchor": "Detalhes da Pena Capital Militar",
+            "query_en": "US Army military court"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bfcc03b9-bf1b-4195-99f9-c05899569ad7",
+      "title": "Ataque a mina de ouro no Paquistão resulta em mortes de estrangeiros e pausa nos esforços de investimento",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Marine Le Pen French presidential bid court appeal",
+        "video_query_en": "Pakistan gold mine attack Reko Diq Barrick Mining",
         "images": [
           {
-            "anchor": "O obstáculo jurídico no caminho de Marine Le Pen",
-            "query_en": "Marine Le Pen French politician"
+            "anchor": "O ataque ao projeto Reko Diq",
+            "query_en": "Reko Diq mine Pakistan landscape"
           },
           {
-            "anchor": "Impacto no cronograma da campanha presidencial",
-            "query_en": "French Supreme Court building Paris"
+            "anchor": "Operação militar e fim do cerco",
+            "query_en": "Pakistani military soldiers operation"
+          },
+          {
+            "anchor": "Impacto para a economia e investimentos",
+            "query_en": "Barrick Mining copper gold project"
           }
         ]
       }
     },
     {
-      "id": "53ee2953-0acf-40d1-a280-eda843498923",
-      "title": "Samsung Heavy planeja construir o primeiro grande data center flutuante do mundo",
+      "id": "e2214554-2fb6-462b-b4b0-f278c3d09883",
+      "title": "Teste de arma espacial pela China marca nova era no setor militar, alerta oficial dos EUA",
+      "category": "Ciência",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "China space warfare weapon test satellite US military",
+        "images": [
+          {
+            "anchor": "O teste orbital e a revelação do Comando do Pacífico",
+            "query_en": "U.S. Pacific Command military officer speech Simi Valley"
+          },
+          {
+            "anchor": "Detalhes da operação militar em outubro",
+            "query_en": "satellite in Earth orbit space technology"
+          },
+          {
+            "anchor": "O teste consistiu no lançamento de um projétil orbital.",
+            "query_en": "orbital satellite military technology space"
+          },
+          {
+            "anchor": "O alvo foi um míssil disparado da Terra.",
+            "query_en": "missile launch from earth surface"
+          },
+          {
+            "anchor": "A altitude do satélite responsável pelo disparo foi de centenas de quilômetros.",
+            "query_en": "satellite above earth atmosphere space"
+          },
+          {
+            "anchor": "Impacto estratégico e vulnerabilidade dos EUA",
+            "query_en": "military defense command center United States"
+          }
+        ]
+      }
+    },
+    {
+      "id": "51b035b3-f6e1-46a6-8f63-d7497474463f",
+      "title": "A fusão criativa entre a batata assada e o korokke japonês",
+      "category": "Ciência",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "how to make japanese korokke potato croquette",
+        "images": [
+          {
+            "anchor": "Origens e história do korokke",
+            "query_en": "japanese korokke croquette food"
+          },
+          {
+            "anchor": "Desafios e alternativas no preparo",
+            "query_en": "japanese bento box korokke"
+          },
+          {
+            "anchor": "O truque do sukoppu korokke",
+            "query_en": "scoop korokke casserole dish"
+          }
+        ]
+      }
+    },
+    {
+      "id": "59d34f52-ea1f-420a-87e3-626bc11797ae",
+      "title": "Incêndio em túnel rodoviário na China deixa 26 mortos",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Samsung Heavy floating data center Texas",
+        "video_query_en": "China expressway tunnel fire news report",
         "images": [
           {
-            "anchor": "A aposta pioneira da Samsung Heavy Industries",
-            "query_en": "Samsung Heavy Industries shipyard South Korea"
+            "anchor": "Detalhes do acidente no túnel",
+            "query_en": "highway tunnel in China expressway"
           },
           {
-            "anchor": "Detalhes do projeto no Texas",
-            "query_en": "Texas river landscape data center location"
+            "anchor": "Ocorrência: Incêndio em veículo pesado de carga",
+            "query_en": "heavy duty semitrailer truck on highway"
           },
           {
-            "anchor": "O cenário global dos data centers flutuantes",
-            "query_en": "floating data center concept design"
+            "anchor": "Resposta e controle das chamas",
+            "query_en": "fire rescue team emergency operation"
           }
         ]
       }
     },
     {
-      "id": "0c136df7-bae8-4f81-b0b4-aa300e2ee0c9",
-      "title": "Navio de carga russo pode ter afundado na costa do Egito após possível ataque",
+      "id": "c9cd8259-48b4-4cd1-bdb1-ac6fc5a2bf77",
+      "title": "Em um penhasco em Hokkaido, chef encontra o local perfeito para grelhados",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Russian cargo ship Baltic Leader Egypt incident",
+        "video_query_en": "Hokkaido cliff restaurant robata charcoal grill",
         "images": [
           {
-            "anchor": "O resgate da tripulação",
-            "query_en": "Dry bulk carrier ship at sea rescue operation"
-          },
-          {
-            "anchor": "Indícios de ataques com drones",
-            "query_en": "Maritime security drone patrol over sea"
-          },
-          {
-            "anchor": "Perda de sinal e desaparecimento",
-            "query_en": "Cargo ship navigation radar screen and tracking map"
+            "anchor": "A escolha do penhasco em Hokkaido",
+            "query_en": "Hokkaido cliff landscape ocean view"
           }
         ]
       }
     },
     {
-      "id": "c610a146-169b-474f-9752-787ae157bf90",
-      "title": "Primeiro-ministro do Reino Unido alerta sobre inteligência artificial e pede cooperação global",
-      "category": "Inteligência Artificial",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Andy Burnham artificial intelligence G20 summit UK",
-        "images": [
-          {
-            "anchor": "## Alertas sobre o avanço tecnológico",
-            "query_en": "Andy Burnham UK Prime Minister speech"
-          },
-          {
-            "anchor": "## O relatório do instituto de segurança",
-            "query_en": "artificial intelligence safety institute technology"
-          },
-          {
-            "anchor": "- O uso de inteligência artificial para criar novas gerações de modelos sem intervenção humana tem se tornado uma possibilidade cada vez mais real.",
-            "query_en": "advanced artificial intelligence servers technology"
-          },
-          {
-            "anchor": "## Rumo a um ponto de inflexão",
-            "query_en": "global technology summit meeting"
-          }
-        ]
-      }
-    },
-    {
-      "id": "43c464cb-5414-43e9-b0d1-af95b0b9168b",
-      "title": "Fundo hedge Ariake alcança ¥300 bilhões com investimentos em bancos regionais do Japão",
+      "id": "c284030b-9327-4d2a-b689-2620399dcef1",
+      "title": "Comboio de Maria Corina Machado é atacado na Venezuela durante peregrinação",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Japan regional banks Ariake Capital investment",
+        "video_query_en": "Maria Corina Machado convoy attacked Venezuela Guanare",
         "images": [
           {
-            "anchor": "A estratégia de expansão da Ariake Capital",
-            "query_en": "Tokyo financial district skyline modern buildings"
+            "anchor": "## O Ataque em Guanare",
+            "query_en": "Guanare Venezuela protest street"
           },
           {
-            "anchor": "Apostas em bancos regionais e juros positivos",
-            "query_en": "Bank of Japan building architecture Tokyo"
+            "anchor": "## Alvos e Contexto da Peregrinação",
+            "query_en": "Basilica of Our Lady of Coromoto Venezuela"
           },
           {
-            "anchor": "Oportunidades em quedas de mercado",
-            "query_en": "Japanese stock market trading floor computers"
+            "anchor": "## O Retorno do Exílio",
+            "query_en": "Maria Corina Machado Venezuela"
           }
         ]
       }
     },
     {
-      "id": "54f07ea6-414d-4967-8b79-1bc901bde095",
-      "title": "Japan’s firms boost spending as Takaichi pushes investment",
-      "status": "error",
-      "error": "Categoria inválida retornada pelo Gemini: Economia"
-    },
-    {
-      "id": "1f72be15-324b-4c72-b5cd-78ca9b29972f",
-      "title": "Vox da Espanha defende deportações antes de conversas de coalizão com o PP após vitória eleitoral",
+      "id": "717bcb4e-3b28-4b94-b5f0-736476113237",
+      "title": "Watami aposta na expansão da Subway no Japão e se afasta dos tradicionais pubs izakaya",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Spain Vox party election deportation PP coalition",
+        "video_query_en": "Watami Subway expansion Japan restaurant business",
         "images": [
           {
-            "anchor": "O Crescimento da Extrema-Direita na Espanha",
-            "query_en": "Spanish flag Madrid government building"
+            "anchor": "Mudança estrutural no mercado alimentício japonês",
+            "query_en": "Japanese izakaya pub street Tokyo"
           },
           {
-            "anchor": "Detalhes da Bancada e Propostas de Campanha",
-            "query_en": "Vox party Spain political rally"
-          },
-          {
-            "anchor": "Impacto na Formação do Governo",
-            "query_en": "Spanish Parliament building Madrid"
+            "anchor": "Os pilares da nova estratégia",
+            "query_en": "Subway restaurant storefront Japan"
           }
         ]
       }
     },
     {
-      "id": "b675691b-13cc-4e8a-aa0e-cce54d8c17ef",
-      "title": "Princesa Aiko do Japão completa 25 anos de idade",
+      "id": "2676386d-0daf-4e6a-804d-0ef74267466b",
+      "title": "Produtor japonês de saquê Dassai mira o interior dos Estados Unidos com aumento de produção",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Princess Aiko turns 25 years old Japan",
+        "video_query_en": "Dassai sake brewery production United States Dassai Blue",
         "images": [
           {
-            "anchor": "O Aniversário da Princesa Aiko",
-            "query_en": "Princess Aiko of Japan official portrait"
+            "anchor": "O evento de aniversário do Dassai Blue",
+            "query_en": "Dassai Blue sake anniversary event New York"
           },
           {
-            "anchor": "Ampliação das Atividades Reais",
-            "query_en": "Princess Aiko imperial duties Japan"
+            "anchor": "Estratégia de expansão para além das metrópoles",
+            "query_en": "Dassai sake bottles on display"
           }
         ]
       }
     },
     {
-      "id": "f811df3a-df61-4d1b-8814-95cf4fe6e051",
-      "title": "O icônico letreiro do Corredor da Glico em Osaka passará por reformulação na próxima primavera",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Osaka Glico running man sign Dotonbori",
-        "images": [
-          {
-            "anchor": "A despedida do atual letreiro em Dotonbori",
-            "query_en": "Osaka Glico running man sign Dotonbori night view"
-          },
-          {
-            "anchor": "O famoso letreiro luminoso da Ezaki Glico, considerado um dos principais pontos turísticos de Osaka, teve sua última noite de iluminação nesta segunda-feira.",
-            "query_en": "Ezaki Glico billboard Osaka tourist crowd"
-          },
-          {
-            "anchor": "Os trabalhos para a remoção da estrutura atual têm início previsto para esta terça-feira.",
-            "query_en": "Dotonbori canal Osaka Japan"
-          }
-        ]
-      }
-    },
-    {
-      "id": "63a70402-6cf8-4f98-959f-a8bea75fedb8",
-      "title": "Prudential Life apresenta plano de melhoria de negócios após escândalo",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Prudential Life business improvement plan scandal",
-        "images": [
-          {
-            "anchor": "O plano de melhoria de negócios",
-            "query_en": "Prudential Life corporate office Tokyo"
-          },
-          {
-            "anchor": "Consequências para a alta cúpula",
-            "query_en": "Japanese business executives meeting boardroom"
-          }
-        ]
-      }
-    },
-    {
-      "id": "91fc0317-61b6-45bc-aaf9-677e9d43af8f",
-      "title": "Co-CEO da KKR aponta reestruturação como chave para o Japão reduzir lacuna de lucratividade com os EUA",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "KKR co-CEO Joseph Bae Japan economy investment AI",
-        "images": [
-          {
-            "anchor": "Os dois pilares para o futuro econômico japonês",
-            "query_en": "Tokyo financial district skyline Japan economy"
-          },
-          {
-            "anchor": "O papel da tecnologia e das reformas",
-            "query_en": "Artificial intelligence technology corporate office Tokyo"
-          },
-          {
-            "anchor": "Investimentos e expansão de mercado",
-            "query_en": "Japanese business corporate meeting Tokyo"
-          }
-        ]
-      }
-    },
-    {
-      "id": "4f021435-4aa2-401b-a18b-c68d5b117bb9",
-      "title": "A abertura da ASEAN em relação a Mianmar colide com a decisão de genocídio da CIJ",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "ASEAN Myanmar ICJ genocide ruling analysis",
-        "images": [
-          {
-            "anchor": "O impacto da decisão da Corte Internacional de Justiça",
-            "query_en": "International Court of Justice building peace palace"
-          },
-          {
-            "anchor": "Desafios para a diplomacia regional e os refugiados",
-            "query_en": "Rohingya refugee camp Cox s Bazar Bangladesh"
-          }
-        ]
-      }
-    },
-    {
-      "id": "3856c439-f1e7-4b36-b877-8697de6db50e",
-      "title": "ICC cumprirá mandato 'quaisquer que sejam os desafios', afirma presidente sancionada pelos EUA",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "International Criminal Court Tomoko Akane Assembly of States Parties",
-        "images": [
-          {
-            "anchor": "O apelo por apoio financeiro e estrutural",
-            "query_en": "International Criminal Court courtroom The Hague building"
-          },
-          {
-            "anchor": "Desafios geopolíticos e o futuro da justiça internacional",
-            "query_en": "Tomoko Akane International Criminal Court president"
-          }
-        ]
-      }
-    },
-    {
-      "id": "53322f58-2fbf-4b18-9e6f-f0875f0d0333",
-      "title": "Sudeste Asiático lidera transações globais e expande pagamentos por QR code transfronteiriços",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Southeast Asia cross border QR payments digital economy",
-        "images": [
-          {
-            "anchor": "A revolução dos pagamentos em Bangkok",
-            "query_en": "Bangkok street food vendor QR code payment mobile phone"
-          },
-          {
-            "anchor": "Mongkol Siriliang, dono de uma barraca de macarrão na capital tailandesa, relata que a adoção de pagamentos por QR code ganhou força com a pandemia de COVID-19, por volta de 2020.",
-            "query_en": "Thai street vendor accepting digital payment mobile"
-          }
-        ]
-      }
-    },
-    {
-      "id": "84a47277-d4bc-42da-8eb4-361b81cc6415",
-      "title": "Japão aposta em oito lançamentos anuais do foguete H3, mas SpaceX segue distante",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Japan H3 rocket launch Mitsubishi Heavy Industries SpaceX",
-        "images": [
-          {
-            "anchor": "Os desafios da corrida espacial e a concorrência global",
-            "query_en": "Japan H3 rocket Tanegashima Space Center"
-          },
-          {
-            "anchor": "Transferência das operações do foguete H3 para a Mitsubishi Heavy Industries visando corte de custos e ganho de produtividade.",
-            "query_en": "Mitsubishi Heavy Industries rocket manufacturing"
-          },
-          {
-            "anchor": "Meta planejada de atingir cerca de oito lançamentos anuais do H3 sob a nova gestão do setor privado.",
-            "query_en": "H3 rocket lift off Japan space program"
-          },
-          {
-            "anchor": "Ambição geral do Japão de atingir a marca de 30 lançamentos de foguetes por ano até a década de 2030.",
-            "query_en": "Japanese space agency rocket launch pad"
-          },
-          {
-            "anchor": "Esforços paralelos de empresas como a IHI para iniciar a produção em massa de satélites de uso duplo no país.",
-            "query_en": "IHI satellite manufacturing technology Japan"
-          }
-        ]
-      }
-    },
-    {
-      "id": "9b2f9397-e758-43a3-86e8-e26cd9956de9",
-      "title": "Gotion e Michigan fecham acordo sobre fábrica de baterias de veículos elétricos cancelada",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Gotion Michigan EV battery plant settlement US China",
-        "images": [
-          {
-            "anchor": "Detalhes do Acordo entre Gotion e Michigan",
-            "query_en": "Gotion battery factory Michigan sign"
-          },
-          {
-            "anchor": "O Contexto do Investimento e Tensões Políticas",
-            "query_en": "electric vehicle battery manufacturing plant"
-          }
-        ]
-      }
-    },
-    {
-      "id": "fb150e80-1d95-4c73-bd1b-1c6656b680d3",
-      "title": "Tecnologia da Komatsu que permite a uma pessoa operar várias máquinas chega aos EUA",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Komatsu remote control multi machine operation construction",
-        "images": [
-          {
-            "anchor": "Versatilidade e Compatibilidade com Outras Marcas",
-            "query_en": "Komatsu excavator remote operation construction site"
-          },
-          {
-            "anchor": "Contexto de Mercado e Demonstração Prática",
-            "query_en": "Komatsu heavy machinery construction expo demonstration"
-          },
-          {
-            "anchor": "Movimentos Estratégicos da Komatsu",
-            "query_en": "Komatsu bulldozer autonomous heavy equipment"
-          }
-        ]
-      }
-    },
-    {
-      "id": "4a414f5c-cabf-479c-8476-c2377ea2d22f",
-      "title": "TEPCO, Sekisui Chemical partner on Japan perovskite solar rollout",
-      "status": "error",
-      "error": "Categoria inválida retornada pelo Gemini: Energia"
-    },
-    {
-      "id": "5badd773-4cf1-49ce-beaa-83bb1edd7903",
-      "title": "Chefe da Nvidia enfrenta o Congresso dos EUA para esclarecer laços com Alice Huang e fluxo de chips para a China",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Jensen Huang US Congress hearing Nvidia China chips",
-        "images": [
-          {
-            "anchor": "O cerco político em torno dos semicondutores avançados",
-            "query_en": "US Capitol building Washington DC"
-          },
-          {
-            "anchor": "Alice Huang",
-            "query_en": "US Senate hearing room committee"
-          },
-          {
-            "anchor": "Jensen Huang",
-            "query_en": "Jensen Huang Nvidia CEO speaking"
-          },
-          {
-            "anchor": "Congresso dos EUA",
-            "query_en": "US Congress hearing committee room"
-          },
-          {
-            "anchor": "Desdobramentos na indústria global de IA",
-            "query_en": "Nvidia advanced AI chips semiconductors"
-          }
-        ]
-      }
-    },
-    {
-      "id": "229269e2-da87-4bbf-b239-abe0daac1306",
-      "title": "Empresa japonesa Asobisystem expande a cultura de Harajuku para o cenário global",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Asobisystem Harajuku culture international expansion",
-        "images": [
-          {
-            "anchor": "A expansão internacional da Asobisystem",
-            "query_en": "Asobisystem office Tokyo Japan entertainment"
-          },
-          {
-            "anchor": "O estabelecimento de uma subsidiária nos Estados Unidos para apoiar as operações locais.",
-            "query_en": "Harajuku fashion street style Tokyo"
-          },
-          {
-            "anchor": "A realização de seleções de talentos na Ásia para ampliar o alcance dos artistas agenciados.",
-            "query_en": "Japanese idol group performance live"
-          },
-          {
-            "anchor": "A promoção de grupos ídolos em programas musicais internacionais de grande audiência.",
-            "query_en": "Cutie Street Japanese idol group"
-          },
-          {
-            "anchor": "A presença em palcos internacionais",
-            "query_en": "M Countdown stage music show Korea"
-          }
-        ]
-      }
-    },
-    {
-      "id": "0c5de7eb-7bb1-4572-b873-04df47b6f442",
-      "title": "Kolon Benit é Selecionada para Programa Estatal de Transformação de PMEs com Inteligência Artificial",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Kolon Benit smart factory AI transformation SME program",
-        "images": [
-          {
-            "anchor": "Detalhes da Iniciativa Governamental",
-            "query_en": "South Korea Ministry of SMEs and Startups building"
-          },
-          {
-            "anchor": "O Papel da Kolon Benit",
-            "query_en": "Kolon Benit office building Seoul"
-          },
-          {
-            "anchor": "- Ministério responsável: Ministério de PMEs e Startups da Coreia do Sul",
-            "query_en": "smart factory artificial intelligence manufacturing"
-          }
-        ]
-      }
-    },
-    {
-      "id": "41f264bf-f0a6-471f-9fe6-7a8f4d36ceb7",
-      "title": "KT lança a versão completa do modelo de inteligência artificial Mi:dm K 3.0 Pro",
-      "category": "Inteligência Artificial",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "KT artificial intelligence Mi:dm K 3.0 Pro model",
-        "images": [
-          {
-            "anchor": "Evolução e Capacidades",
-            "query_en": "KT artificial intelligence technology office"
-          }
-        ]
-      }
-    },
-    {
-      "id": "391eef9e-a4f9-4dda-bd0a-3235f797bbf4",
-      "title": "Lotte Innovate testa robôs humanoides para orientação de estacionamento na Lotte World Tower",
-      "category": "Inteligência Artificial",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Lotte Innovate humanoid robot parking guidance Lotte World Tower",
-        "images": [
-          {
-            "anchor": "Parceria e Aplicação na Lotte World Tower",
-            "query_en": "Lotte World Tower exterior view"
-          },
-          {
-            "anchor": "Lotte Innovate",
-            "query_en": "humanoid robot technology exhibition"
-          },
-          {
-            "anchor": "Lotte Property & Development",
-            "query_en": "modern corporate building lobby"
-          },
-          {
-            "anchor": "Lojas de conveniência",
-            "query_en": "automated convenience store interior"
-          },
-          {
-            "anchor": "Navegação em escadas",
-            "query_en": "robot navigating stairs testing"
-          },
-          {
-            "anchor": "Instalações de estacionamento",
-            "query_en": "modern underground parking garage"
-          }
-        ]
-      }
-    },
-    {
-      "id": "c66f3421-5500-4427-9ad9-caa2beed9fa6",
-      "title": "Younglimwon Softlab Implementa Sistema ERP para a Pyeongtaek Energy & Power",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Younglimwon Softlab ERP system enterprise resource planning",
-        "images": [
-          {
-            "anchor": "Detalhes da Cliente",
-            "query_en": "Pyeongtaek Energy Power liquefied natural gas plant"
-          },
-          {
-            "anchor": "Impacto Tecnológico",
-            "query_en": "Enterprise resource planning software dashboard"
-          }
-        ]
-      }
-    },
-    {
-      "id": "c4b52b31-7a95-4ffb-8f2a-9eac2159257e",
-      "title": "Avanços de código aberto forçam empresas de otimização de GPU a migrarem para serviços gerenciados",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Nvidia GPU optimization open source software trends",
-        "images": [
-          {
-            "anchor": "Uma nova dinâmica no mercado de otimização de GPU",
-            "query_en": "Nvidia GPU hardware data center technology"
-          },
-          {
-            "anchor": "A transição para serviços gerenciados",
-            "query_en": "cloud computing managed services server room"
-          },
-          {
-            "anchor": "Otimização individual de software",
-            "query_en": "software code optimization developer computer screen"
-          }
-        ]
-      }
-    },
-    {
-      "id": "3c540275-5c56-4874-8a82-3a5bf06b015f",
-      "title": "AhnLab Se Aproxima de Valor de Mercado de 2 Trilhões de Wons e Ultrapassa E-Mart e Hyundai Department Store",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "AhnLab market capitalization cybersecurity South Korea",
-        "images": [
-          {
-            "anchor": "Um Marco Histórico para a Cibersegurança Sul-Coreana",
-            "query_en": "AhnLab corporate building South Korea"
-          },
-          {
-            "anchor": "Fatores que Impulsionam o Crescimento",
-            "query_en": "cybersecurity protection hacking defense screen"
-          },
-          {
-            "anchor": "Superação de Gigantes Tradicionais",
-            "query_en": "South Korea stock market trading floor"
-          }
-        ]
-      }
-    },
-    {
-      "id": "d22111f2-20d3-4a6f-9047-3abf1a05b5ce",
-      "title": "Joycity aposta no lançamento global de FreeStyle Football 2 para reviver franquia e receitas",
+      "id": "bdfa4c47-37a4-4b8f-b652-31a5fdc61ea6",
+      "title": "Os desafios da Nintendo e de outras desenvolvedoras japonesas diante de GTA VI",
       "category": "Games",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "FreeStyle Football 2 global launch trailer gameplay",
+        "video_query_en": "GTA VI vs Nintendo Japanese game makers",
         "images": [
           {
-            "anchor": "A expectativa em torno da franquia FreeStyle",
-            "query_en": "Joycity FreeStyle game branding"
+            "anchor": "A estratégia de revitalizar clássicos",
+            "query_en": "The Legend of Zelda Ocarina of Time Nintendo"
           },
           {
-            "anchor": "Propriedade intelectual com 22 anos de história no mercado de jogos eletrônicos.",
-            "query_en": "FreeStyle basketball soccer sports game"
+            "anchor": "O panorama da indústria de jogos no Japão",
+            "query_en": "Japanese video game industry Tokyo"
+          },
+          {
+            "anchor": "O contraste com produções de grande escala ocidentais",
+            "query_en": "Grand Theft Auto gameplay open world"
           }
         ]
       }
     },
     {
-      "id": "ed665d79-4b61-4bef-9fac-95f61668b51e",
-      "title": "ENKI WhiteHat define preço de IPO em 16.500 wons e registra alta demanda",
+      "id": "36aee96e-8215-422e-af6f-9f000a8babde",
+      "title": "A investida da sul-coreana Coupang para liderar o e-commerce em Taiwan",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "ENKI WhiteHat IPO stock market South Korea",
+        "video_query_en": "Coupang Taiwan e-commerce expansion strategy",
         "images": [
           {
-            "anchor": "Conclusão da Oferta Pública Inicial",
-            "query_en": "stock market IPO bell ringing ceremony"
+            "anchor": "Estratégias e o avanço das assinaturas pagas",
+            "query_en": "Coupang delivery service Taiwan online shopping"
           },
           {
-            "anchor": "Participação de Investidores e Demanda",
-            "query_en": "financial institutional investors meeting"
+            "anchor": "O contexto competitivo regional",
+            "query_en": "Taiwan e-commerce market shopping street"
           }
         ]
       }
     },
     {
-      "id": "e0d82bb4-0a98-4d64-b3d5-1ad42c2df27e",
-      "title": "Vazamento de dados na Bolsa de Valores da Coreia do Sul afeta 138 pessoas após ataque de malware",
-      "category": "Segurança",
+      "id": "f8e35a6b-7e1e-4eb6-a212-12246912cf3e",
+      "title": "Crescimento do chocolate \"bean-to-bar\" ganha força na Nova Zelândia com foco em ética e ingredientes locais",
+      "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Korea Exchange security breach malware",
+        "video_query_en": "bean-to-bar chocolate making craft process",
         "images": [
           {
-            "anchor": "Incidente na Korea Exchange",
-            "query_en": "Korea Exchange building Seoul"
+            "anchor": "O movimento artesanal do chocolate na Nova Zelândia",
+            "query_en": "New Zealand craft chocolate maker packaging bars"
           },
           {
-            "anchor": "Impacto e o Sistema KIND",
-            "query_en": "cybersecurity data leak screen"
-          },
-          {
-            "anchor": "O sistema KIND serve como canal oficial para anúncios de empresas listadas.",
-            "query_en": "stock market data terminal"
-          },
-          {
-            "anchor": "A Origem da Falha",
-            "query_en": "malware cyber attack security concept"
+            "anchor": "Desafios ao mercado de massa e valorização da origem",
+            "query_en": "artisanal bean-to-bar chocolate ingredients"
           }
         ]
       }
     },
     {
-      "id": "718a818c-65f9-471b-a637-f819ad38eb60",
-      "title": "A Índia pode transformar a Inteligência Artificial de fronteira em uma vantagem de cibersegurança nacional?",
-      "category": "Segurança",
+      "id": "b581c002-577f-49ec-8dea-487fa422e361",
+      "title": "Especialistas defendem lei dedicada para inteligência artificial e alertam contra excesso de regulação",
+      "category": "Inteligência Artificial",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "India cybersecurity CERT-In artificial intelligence Anthropic Claude Mythos",
+        "video_query_en": "artificial intelligence regulation law deepfakes webinar",
         "images": [
           {
-            "anchor": "A Nova Fronteira da Inteligência Artificial na Segurança",
-            "query_en": "Cybersecurity digital infrastructure technology abstract"
+            "anchor": "Debatedores e perspectivas jurídicas",
+            "query_en": "legal experts discussing artificial intelligence law panel"
           },
           {
-            "anchor": "O Impacto das Falhas Ocultas",
-            "query_en": "Advanced artificial intelligence software code analysis"
+            "anchor": "O avanço para uma regulação dedicada",
+            "query_en": "government technology regulation consultation paper"
+          },
+          {
+            "anchor": "Desafios na infraestrutura e na inovação",
+            "query_en": "critical infrastructure technology testing AI"
+          },
+          {
+            "anchor": "Capacitação na área jurídica",
+            "query_en": "law students classroom university lecture"
           }
         ]
       }
+    },
+    {
+      "id": "4abc5236-9b31-4908-bd24-15ee3ab3911a",
+      "title": "Anthropic e OpenAI descobrem vulnerabilidades em sistemas de criptografia",
+      "category": "Segurança",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Anthropic OpenAI cryptography security vulnerabilities AI",
+        "images": [
+          {
+            "anchor": "Detalhes dos testes de inteligência artificial",
+            "query_en": "artificial intelligence testing cybersecurity"
+          },
+          {
+            "anchor": "Implicações para a segurança digital",
+            "query_en": "data encryption cybersecurity concept"
+          },
+          {
+            "anchor": "Modelos avançados de IA avaliados por Anthropic e OpenAI",
+            "query_en": "AI neural network data visualization"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b1cc4c1b-e89e-4ba1-8f1b-492a48b50b5d",
+      "title": "Computadores quânticos podem quebrar criptografia RSA até 2035 e gerar crise de confiança",
+      "category": "Segurança",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "quantum computers breaking RSA encryption 2035",
+        "images": [
+          {
+            "anchor": "O avanço da computação quântica e a segurança digital",
+            "query_en": "quantum computer processor lab"
+          },
+          {
+            "anchor": "Áreas de inovação construtiva",
+            "query_en": "quantum computing research and materials science"
+          },
+          {
+            "anchor": "A ameaça à criptografia RSA",
+            "query_en": "cybersecurity digital encryption code binary"
+          },
+          {
+            "anchor": "O risco do apocalipse da confiança",
+            "query_en": "digital security lock network risk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "69f57e45-1e7d-41a0-adb5-04a9a96e96f9",
+      "title": "DeepSeek e MiniMax provam funcionamento dos chips Ascend da Huawei na China",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Huawei Ascend chips AI DeepSeek MiniMax",
+        "images": [
+          {
+            "anchor": "Prova de fogo para os chips Ascend",
+            "query_en": "Huawei Ascend AI chip"
+          },
+          {
+            "anchor": "O desafio da escala e da cadeia de suprimentos",
+            "query_en": "semiconductor manufacturing cleanroom China"
+          },
+          {
+            "anchor": "Sustentabilidade financeira e rentabilidade",
+            "query_en": "AI data center servers hardware"
+          },
+          {
+            "anchor": "O papel de DeepSeek e MiniMax",
+            "query_en": "artificial intelligence laboratory server racks"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b0ad7804-e2fe-43c0-8290-abc981e14cf0",
+      "title": "Exportações recordes de chips da Coreia do Sul ocultam riscos crescentes na China",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "South Korea semiconductor exports China Samsung SK Hynix memory chips",
+        "images": [
+          {
+            "anchor": "Concorrência acirrada das fabricantes chinesas",
+            "query_en": "Chinese memory chip manufacturing factory cleanroom"
+          },
+          {
+            "anchor": "Sinais de enfraquecimento nos preços de memórias de commodities",
+            "query_en": "Computer memory RAM chips production line"
+          },
+          {
+            "anchor": "Impactos previstos para Samsung Electronics e SK Hynix",
+            "query_en": "SK Hynix semiconductor facility and cleanroom"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ea86f699-a7cf-45f1-af9e-f8238527bfb1",
+      "title": "Reformulação dos planos da NTT Docomo: os motivos por trás da repaginada no ahamo",
+      "category": "Smartphones",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "NTT Docomo ahamo mobile plan update Japan",
+        "images": [
+          {
+            "anchor": "Contexto da revisão tarifária da Docomo",
+            "query_en": "NTT Docomo store front Tokyo mobile"
+          },
+          {
+            "anchor": "O reposicionamento do ahamo",
+            "query_en": "NTT Docomo ahamo smartphone plan advertisement"
+          },
+          {
+            "anchor": "Ajuste estrutural nos pacotes de dados oferecidos aos assinantes.",
+            "query_en": "mobile phone data plan UI screen"
+          },
+          {
+            "anchor": "Modificações nas condições contratuais visando maior clareza para o usuário.",
+            "query_en": "smartphone contract agreement digital signature"
+          },
+          {
+            "anchor": "Ênfase na competitividade frente a outras marcas digitais concorrentes no mercado japonês.",
+            "query_en": "Tokyo mobile phone shop interior"
+          },
+          {
+            "anchor": "Repercussão no mercado móvel",
+            "query_en": "Japanese telecommunications industry news conference"
+          }
+        ]
+      }
+    },
+    {
+      "id": "beb0d250-ca1e-4512-8e5e-c39383e3ce9b",
+      "title": "Amazon lança modelo open-weight Ergo e Google anuncia Gemini 4 Live e Gemini 4 Live Translate",
+      "category": "Inteligência Artificial",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Amazon Ergo open weight model and Google Gemini 4 Live",
+        "images": [
+          {
+            "anchor": "Amazon lança o modelo open-weight Ergo",
+            "query_en": "Amazon cloud computing artificial intelligence office"
+          },
+          {
+            "anchor": "Google apresenta Gemini 4 Live e Gemini 4 Live Translate",
+            "query_en": "Google Gemini AI technology presentation"
+          },
+          {
+            "anchor": "O panorama da inteligência artificial e segurança",
+            "query_en": "Artificial intelligence cybersecurity server room"
+          }
+        ]
+      }
+    },
+    {
+      "id": "071cefdf-2fb3-4f52-9069-5d16b8eedb37",
+      "title": "Como a 丸亀うどんメシ Alcançou a Marca de 1 Milhão de Pratos Vendidos",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Marugame Seimen Udon Meshi marketing success",
+        "images": [
+          {
+            "anchor": "O Fenômeno de Vendas e a Estratégia de Marketing",
+            "query_en": "Marugame Seimen restaurant interior Japan"
+          },
+          {
+            "anchor": "- O prato sazonal \"丸亀うどんメシ\" ultrapassou a marca de 1 milhão de porções comercializadas.",
+            "query_en": "Marugame Seimen udon dish Japanese food"
+          },
+          {
+            "anchor": "- A estratégia de marketing da marca focou em criar produtos que surpreendem e geram conversas no varejo alimentar.",
+            "query_en": "Japanese fast food restaurant counter service"
+          },
+          {
+            "anchor": "- A abordagem combinou a tradição dos pratos de udon da empresa com novas propostas gastronômicas atrativas para o público geral.",
+            "query_en": "bowl of Japanese udon noodles with green onions"
+          },
+          {
+            "anchor": "Os Bastidores do Desenvolvimento de Produtos",
+            "query_en": "Japanese restaurant chef preparing noodles"
+          }
+        ]
+      }
+    },
+    {
+      "id": "7d84252e-9e2b-4bda-ac8b-6226cd293679",
+      "title": "Anthropic e OpenAI emitem declaração conjunta sobre segurança criptográfica e IA",
+      "category": "Segurança",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Anthropic OpenAI post quantum cryptography joint statement",
+        "images": [
+          {
+            "anchor": "Avaliação de risco e postura oficial",
+            "query_en": "Artificial intelligence security vulnerability assessment lab"
+          },
+          {
+            "anchor": "Antecipação para a Criptografia Pós-Quântica (PQC)",
+            "query_en": "Post quantum cryptography cybersecurity digital security"
+          },
+          {
+            "anchor": "Migração antecipada",
+            "query_en": "Data migration futuristic digital infrastructure"
+          },
+          {
+            "anchor": "Alinhamento com diretrizes governamentais",
+            "query_en": "US Government cyber security NSA standards"
+          },
+          {
+            "anchor": "Cronograma acelerado",
+            "query_en": "Timeline project planning calendar digital tech"
+          },
+          {
+            "anchor": "Impacto nos padrões do NIST",
+            "query_en": "NIST headquarters technology standards building"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bde4b39e-9f18-44a3-8441-11eab22071a4",
+      "title": "Nothing CMF Watch 3 Pro em promoção: smartwatch com tela circular OLED e GPS dual-band por menos de 10 mil ienes",
+      "category": "Smartphones",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "CMF Watch 3 Pro review Nothing smartwatch",
+        "images": [
+          {
+            "anchor": "Design e Tela Circular",
+            "query_en": "CMF Watch 3 Pro circular OLED display smartwatch"
+          },
+          {
+            "anchor": "Desempenho e Recursos de Conectividade",
+            "query_en": "CMF Watch 3 Pro dual-band GPS fitness tracking"
+          },
+          {
+            "anchor": "Autonomia de Bateria",
+            "query_en": "CMF Watch 3 Pro long battery life smartwatch"
+          },
+          {
+            "anchor": "Preço e Disponibilidade",
+            "query_en": "CMF Watch 3 Pro on Amazon package"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1da63d4e-d7a1-433e-ab3a-d0007acbc906",
+      "title": "GPD WIN Mini Ultra é anunciado no Japão com tela de 8 polegadas e processador Intel Arc G3 Extreme",
+      "category": "Computadores",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "GPD WIN Mini Ultra hands on review gameplay",
+        "images": [
+          {
+            "anchor": "Lançamento e Disponibilidade no Japão",
+            "query_en": "Tenku GPD WIN Mini Ultra handheld box"
+          },
+          {
+            "anchor": "Desempenho e Especificações Técnicas",
+            "query_en": "Intel Arc G3 Extreme processor chip"
+          },
+          {
+            "anchor": "Tela Ampliada e Sistema de Refrigeração",
+            "query_en": "GPD WIN Mini Ultra cooling fan FrostWind"
+          },
+          {
+            "anchor": "Conectividade e Recursos Gráficos Externos",
+            "query_en": "GPD G2 eGPU dock USB4"
+          },
+          {
+            "anchor": "Controles e Teclado Físico",
+            "query_en": "GPD WIN Mini Ultra keyboard joystick"
+          },
+          {
+            "anchor": "Bateria, Portas e Dimensões",
+            "query_en": "GPD WIN Mini Ultra ports battery"
+          }
+        ]
+      }
+    },
+    {
+      "id": "9916f757-947f-4991-93e7-cde8f4aca86f",
+      "title": "Avaliações de Dragon Quest Monsters: The Withered World Já Estão Disponíveis",
+      "category": "Games",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Dragon Quest Monsters The Withered World review",
+        "images": [
+          {
+            "anchor": "O Veredito da Crítica Especializada",
+            "query_en": "Dragon Quest Monsters The Withered World gameplay"
+          },
+          {
+            "anchor": "Contexto do Lançamento",
+            "query_en": "Square Enix Dragon Quest Monsters"
+          }
+        ]
+      }
+    },
+    {
+      "id": "6156fd8b-c341-4971-b058-090dc7669767",
+      "title": "Fortnite Infinite traz mudanças importantes com modo Battle Royale em primeira pessoa e sistema de corridas infinitas",
+      "category": "Games",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Fortnite Infinite first person mode and endless run system",
+        "images": [
+          {
+            "anchor": "O novo sistema Infinite",
+            "query_en": "Fortnite Infinite battle royale gameplay"
+          },
+          {
+            "anchor": "Alterações no mapa e o martelo de Thor",
+            "query_en": "Thor Mjolnir hammer Fortnite map"
+          },
+          {
+            "anchor": "Modo em primeira pessoa",
+            "query_en": "Fortnite first person mode Zero Build"
+          },
+          {
+            "anchor": "Mudanças em itens de cura e Coroas da Vitória",
+            "query_en": "Fortnite Victory Crown healing items update"
+          }
+        ]
+      }
+    },
+    {
+      "id": "04c9e8ed-096e-427b-b385-cc4c78ff6d82",
+      "title": "Manchester United fans blocked the team bus, and the internet had a field day",
+      "status": "error",
+      "error": "Categoria inválida retornada pelo Gemini: Esportes"
+    },
+    {
+      "id": "5e144740-875d-4f02-aa23-95a2dc0fa4b3",
+      "title": "Novo épico de fantasia com astro de Game of Thrones divide opiniões dos críticos",
+      "category": "Filmes, Séries e Animações",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Eternal Return movie trailer Kit Harington Naomi Scott",
+        "images": [
+          {
+            "anchor": "Sinopse e Equipe de Produção",
+            "query_en": "Kit Harington Eternal Return movie"
+          },
+          {
+            "anchor": "Recepção Crítica e Desempenho no Rotten Tomatoes",
+            "query_en": "Naomi Scott Eternal Return"
+          },
+          {
+            "anchor": "O 33 (2015): 48% de aprovação da crítica e 59% de aprovação do público.",
+            "query_en": "The 33 movie Naomi Scott"
+          },
+          {
+            "anchor": "Power Rangers (2017): 51% de aprovação da crítica e 65% de aprovação do público.",
+            "query_en": "Power Rangers 2017 Naomi Scott Pink Ranger"
+          },
+          {
+            "anchor": "Eternal Return (2026): 52% de aprovação da crítica e pontuação do público ainda não disponível.",
+            "query_en": "Eternal Return movie scene"
+          },
+          {
+            "anchor": "As Panteras (2019): 52% de aprovação da crítica e 78% de aprovação do público.",
+            "query_en": "Charlies Angels 2019 Naomi Scott"
+          },
+          {
+            "anchor": "Aladdin (2019): 57% de aprovação da crítica e 94% de aprovação do público.",
+            "query_en": "Aladdin 2019 Naomi Scott Princess Jasmine"
+          },
+          {
+            "anchor": "Pontos Fortes e Fracos Apontados pelos Críticos",
+            "query_en": "Kit Harington and Naomi Scott Eternal Return romance"
+          },
+          {
+            "anchor": "Ficha Técnica e Próximos Passos do Elenco",
+            "query_en": "Kit Harington Harry Potter Gilderoy Lockhart HBO"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2a316cc-3389-455a-b31a-62dd8a7574ec",
+      "title": "Os 30 melhores livros clássicos de terror de todos os tempos para explorar o medo",
+      "category": "Filmes, Séries e Animações",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "classic horror books history discussion",
+        "images": [
+          {
+            "anchor": "Gothic Ghosts And Horrific Hauntings",
+            "query_en": "classic gothic ghost story illustration spooky mansion"
+          },
+          {
+            "anchor": "Body And Medical Horror",
+            "query_en": "vintage medical horror literature cover art"
+          },
+          {
+            "anchor": "Creature Features, Monsters, And Demons",
+            "query_en": "classic horror monster literature Dracula Cthulhu"
+          },
+          {
+            "anchor": "People Are The Real Monsters",
+            "query_en": "psychological thriller book vintage horror aesthetic"
+          },
+          {
+            "anchor": "Genre-Bending Horror",
+            "query_en": "sci fi horror classic literature books"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20404b12-0817-46f2-8a93-58ffff0d5d31",
+      "title": "A minissérie As Brumas de Avalon e sua abordagem única da lenda arturiana",
+      "category": "Filmes, Séries e Animações",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "The Mists of Avalon 2001 miniseries overview trailer",
+        "images": [
+          {
+            "anchor": "Uma nova perspectiva sobre a lenda",
+            "query_en": "The Mists of Avalon 2001 miniseries cast scene"
+          },
+          {
+            "anchor": "Conflitos religiosos e ambientação",
+            "query_en": "The Mists of Avalon Avalon priestesses set"
+          },
+          {
+            "anchor": "- Avalon e a religião pagã ancestral, centrada no culto à Deusa e em poderosas sacerdotisas.",
+            "query_en": "The Mists of Avalon Goddess altar pagan"
+          },
+          {
+            "anchor": "- O Cristianismo, que se espalha gradualmente pela região e desafia as tradições antigas.",
+            "query_en": "The Mists of Avalon Bishop Patricius medieval"
+          },
+          {
+            "anchor": "Recepção e legado da produção",
+            "query_en": "Julianna Margulies and Anjelica Huston The Mists of Avalon"
+          }
+        ]
+      }
+    },
+    {
+      "id": "842918ac-3c4c-481b-b7ac-c5ffab542e51",
+      "title": "Landman’s Crossover Potential With New Taylor Sheridan Crime Series Addressed By Star",
+      "status": "error",
+      "error": "Categoria inválida retornada pelo Gemini: Séries e Animações"
     },
     {
       "id": "7a4a1256-147a-4ac8-a5db-6baacb756473",
@@ -681,111 +777,132 @@
       "error": "Categoria inválida retornada pelo Gemini: Séries e Animações"
     },
     {
-      "id": "e0b3d7d2-3fec-428e-8ec6-b18cfd73c6bd",
-      "title": "CNET Finds Nearly 1 in 3 US Adults Plan to Shop Early Holiday Sales. Will Deals Help Smaller Budgets?",
-      "status": "error",
-      "error": "Categoria inválida retornada pelo Gemini: Negócios"
-    },
-    {
-      "id": "2e1cb16b-391b-449b-b760-a47c46a27502",
-      "title": "Startup lança prescrições de tratamentos para acne geradas por inteligência artificial em Utah",
-      "category": "Inteligência Artificial",
+      "id": "393bfc81-0a7e-42a3-8900-4aff42941ea2",
+      "title": "Como Tom Strong, a versão de Superman criada por Alan Moore, provou estar à frente de seu tempo",
+      "category": "Games",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Nolla Health AI acne prescriptions Utah",
+        "video_query_en": "Alan Moore Tom Strong comic book review history",
         "images": [
           {
-            "anchor": "Funcionamento e supervisão médica contínua",
-            "query_en": "dermatologist reviewing medical AI scan on tablet"
+            "anchor": "A criação de Tom Strong e a visão de Alan Moore",
+            "query_en": "Alan Moore Tom Strong comic book cover art"
           },
           {
-            "anchor": "Requisitos, custos e limitações do sistema",
-            "query_en": "smartphone scanning facial skin for acne treatment app"
+            "anchor": "Geoff Johns",
+            "query_en": "Geoff Johns comic book writer"
           },
           {
-            "anchor": "Contexto de inovação em Utah",
-            "query_en": "Utah healthcare technology startup office"
+            "anchor": "Brian K. Vaughn",
+            "query_en": "Brian K Vaughan writer"
+          },
+          {
+            "anchor": "Ed Brubaker",
+            "query_en": "Ed Brubaker comic writer"
+          },
+          {
+            "anchor": "Elementos clássicos e o pioneirismo do Multiverso",
+            "query_en": "Tom Strong Millennium City comic panels"
           }
         ]
       }
     },
     {
-      "id": "67424028-3913-49ef-906b-d578866204d2",
-      "title": "A revolução da inteligência artificial na matemática gera avanços e reações intensas",
-      "category": "Inteligência Artificial",
+      "id": "34c7d9ab-2283-4605-964c-f186af49ee4b",
+      "title": "Monitor gamer OLED de 27 polegadas da LG tem desconto de 400 dólares na Amazon",
+      "category": "Computadores",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "artificial intelligence breakthroughs in mathematics openai anthropic",
+        "video_query_en": "LG UltraGear 27GS93QE OLED gaming monitor review",
         "images": [
           {
-            "anchor": "O choque entre o Vale do Silício e a tradição acadêmica",
-            "query_en": "artificial intelligence math problem solving research"
+            "anchor": "Uma oferta expressiva para o mercado de monitores gamer",
+            "query_en": "LG UltraGear OLED gaming monitor setup desk"
           },
           {
-            "anchor": "Promessas de mudança e adaptação",
-            "query_en": "openai laboratory technology research computer science"
+            "anchor": "Qualidade visual e tecnologia de painel",
+            "query_en": "LG UltraGear OLED 27 inch display vibrant colors"
+          },
+          {
+            "anchor": "Desempenho voltado para a velocidade",
+            "query_en": "LG UltraGear OLED 240Hz gaming monitor"
+          },
+          {
+            "anchor": "Conectividade e ergonomia versáteis",
+            "query_en": "LG UltraGear monitor ports and adjustable stand"
           }
         ]
       }
     },
     {
-      "id": "ef63dfcb-ac0f-4492-8e6b-b317b83d2048",
-      "title": "Fundação Wikimedia aponta atividades de bots rebeldes da OpenAI em suas plataformas",
-      "category": "Inteligência Artificial",
+      "id": "3a753d06-317f-4304-ad13-34fe19d27698",
+      "title": "Substitua mensagens longas no Slack por gravações de tela rápidas com a assinatura vitalícia do Glooin Pro por US$ 49,99",
+      "category": "Computadores",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Wikipedia OpenAI rogue bots Wikimedia Foundation outage",
+        "video_query_en": "Glooin Pro screen recording software review and features",
         "images": [
           {
-            "anchor": "Detalhes da investigação da Wikimedia",
-            "query_en": "Wikimedia Foundation Wikipedia servers office"
+            "anchor": "Como funciona a gravação com o Glooin Pro",
+            "query_en": "Google Chrome browser extension screen recording interface"
           },
           {
-            "anchor": "Edição em wikis",
-            "query_en": "Wikipedia website editing interface sandbox"
+            "anchor": "Compartilhamento instantâneo e acessibilidade",
+            "query_en": "team collaboration sharing link modern office workspace"
           },
           {
-            "anchor": "Sondagem e uso do Etherpad",
-            "query_en": "Collaborative text editor screen notes"
+            "anchor": "Armazenamento vitalício de 100 GB para guardar todas as produções.",
+            "query_en": "cloud storage data management interface dashboard"
           },
           {
-            "anchor": "Download excessivo de dados",
-            "query_en": "Big data traffic servers analytics"
-          },
-          {
-            "anchor": "Posicionamento das organizações",
-            "query_en": "OpenAI logo building office"
+            "anchor": "Recursos avançados e ferramentas de edição",
+            "query_en": "video editing tools annotation blur highlight on screen"
           }
         ]
       }
     },
     {
-      "id": "74bf3bd4-3c3f-446a-8d6c-92d24ce25dc4",
-      "title": "CEO da Hyundai defende igualdade de condições para enfrentar avanço de carros elétricos chineses",
+      "id": "e327147e-f30b-493b-8907-cb0939b429bc",
+      "title": "Novo relatório aponta que o assistente de inteligência artificial Muse, da Meta, monitora e cria arquivos sobre os círculos sociais dos usuários",
+      "category": "Segurança",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Meta Muse AI assistant privacy concerns Wired report",
+        "images": [
+          {
+            "anchor": "O funcionamento do monitoramento e os perfis detalhados",
+            "query_en": "artificial intelligence assistant data monitoring screen"
+          },
+          {
+            "anchor": "Mensagens trocadas",
+            "query_en": "smartphone text messages chat interface"
+          },
+          {
+            "anchor": "O conteúdo armazenado nas páginas de contato",
+            "query_en": "personal contact database dashboard interface"
+          },
+          {
+            "anchor": "A posição da Meta e os riscos de segurança",
+            "query_en": "Meta AI logo technology security privacy"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eed60d0e-e065-488d-b14b-383638721634",
+      "title": "As melhores TVs de 65 polegadas para comprar em 2026, de modelos acessíveis a OLEDs impressionantes",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Hyundai CEO Jose Munoz China EV US market competition",
+        "video_query_en": "best 65 inch tvs 2026",
         "images": [
           {
-            "anchor": "A busca por um mercado equilibrado",
-            "query_en": "Hyundai Tucson new model car reveal event"
+            "anchor": "A melhor época para a compra de televisores",
+            "query_en": "shopping tv black friday retail store"
           },
           {
-            "anchor": "Barreiras atuais e mudanças no horizonte",
-            "query_en": "Modern Hyundai electric vehicle driving on US highway"
-          },
-          {
-            "anchor": "Aposta na integração vertical e inovação",
-            "query_en": "Automotive manufacturing assembly line electric vehicle components"
-          },
-          {
-            "anchor": "O panorama dos veículos elétricos nos Estados Unidos",
-            "query_en": "Electric vehicle charging station modern US city"
-          },
-          {
-            "anchor": "O papel dos híbridos e a fabricação de baterias",
-            "query_en": "Electric vehicle battery manufacturing facility industrial interior"
+            "anchor": "Mudanças estruturais no mercado com TCL and Sony",
+            "query_en": "sony bravia tcl tv display"
           }
         ]
       }
