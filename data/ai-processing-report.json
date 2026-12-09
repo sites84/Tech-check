@@ -1,671 +1,725 @@
 {
-  "updated_at": "2026-12-08T13:33:25.114Z",
+  "updated_at": "2026-12-09T12:56:56.160Z",
   "model": "gemini-3.5-flash-lite",
   "processed": [
     {
-      "id": "f03db991-e909-4ee2-80e0-3d74d8698279",
-      "title": "Shizuoka anuncia taxas para resgates de helicóptero no Monte Fuji fora de temporada",
-      "category": "Ciência",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Mount Fuji off-season climbing risks and rescue operations",
-        "images": [
-          {
-            "anchor": "Novas medidas de segurança no Monte Fuji",
-            "query_en": "Mount Fuji landscape in winter"
-          },
-          {
-            "anchor": "O contexto das escaladas fora de temporada",
-            "query_en": "Mount Fuji climbing trail in off-season"
-          },
-          {
-            "anchor": "Objetivos da cobrança",
-            "query_en": "Japanese mountain rescue helicopter"
-          }
-        ]
-      }
-    },
-    {
-      "id": "70e27ea3-5422-418b-9e12-dccf238996e3",
-      "title": "Tóquio Central quebra recorde de precipitação anual pela primeira vez em 88 anos",
-      "category": "Ciência",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Tokyo heavy rain climate weather record",
-        "images": [
-          {
-            "anchor": "Um novo marco histórico na meteorologia de Tóquio",
-            "query_en": "Tokyo cityscape rain aerial view"
-          },
-          {
-            "anchor": "Os números oficiais da chuva",
-            "query_en": "Tokyo weather station rain measurement"
-          },
-          {
-            "anchor": "Acumulado atual: 2.230 milímetros na região central de Tóquio",
-            "query_en": "heavy rain in Tokyo streets"
-          },
-          {
-            "anchor": "Contexto temporal do recorde",
-            "query_en": "historic Tokyo streets old buildings"
-          }
-        ]
-      }
-    },
-    {
-      "id": "cbaa3371-794e-44a3-a5ab-34d1ec3ee33f",
-      "title": "Ex-militar das Forças de Autodefesa do Japão é condenado à morte por ataque em 2018",
+      "id": "61426b49-db37-4172-8c03-4cbb40b497af",
+      "title": "Homem é condenado a 15 anos de prisão no Japão por ataques à sede do PLD e ao gabinete do primeiro-ministro",
       "category": "Segurança",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Japan court death penalty trial security guard police box attack",
+        "video_query_en": "Tokyo District Court trial LDP headquarters attack",
         "images": [
           {
-            "anchor": "A Sentença Capital em Toyama",
-            "query_en": "Toyama District Court exterior Japan"
+            "anchor": "A Sentença Judicial",
+            "query_en": "Tokyo District Court building exterior"
           },
           {
-            "anchor": "Detalhes do Novo Julgamento",
-            "query_en": "Japanese courtroom trial lay judges"
+            "anchor": "Detalhes dos Ataques de Outubro de 2024",
+            "query_en": "Liberal Democratic Party headquarters Tokyo"
           }
         ]
       }
     },
     {
-      "id": "2ee7a612-e177-4249-a38f-8225554a5711",
-      "title": "Japão investiga aumento de prescrições do medicamento Mounjaro para turistas estrangeiros",
-      "category": "Ciência",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Japan Mounjaro prescription foreign tourists investigation",
-        "images": [
-          {
-            "anchor": "O contexto da investigação e o uso off-label",
-            "query_en": "Japanese Ministry of Health building Tokyo"
-          },
-          {
-            "anchor": "A medicação e o cenário no país",
-            "query_en": "Mounjaro medication pen package"
-          }
-        ]
-      }
-    },
-    {
-      "id": "bc54dfb8-0ad6-41d6-baa4-0f28acc9dac4",
-      "title": "Membro da Força de Autodefesa Terrestre do Japão morre após 'treinamento privado' violento",
-      "category": "Segurança",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Japan Ground Self-Defense Force training incident investigation",
-        "images": [
-          {
-            "anchor": "O incidente em Nagano",
-            "query_en": "Matsumoto Nagano prefecture landscape"
-          },
-          {
-            "anchor": "Detalhes da investigação",
-            "query_en": "Japanese police investigation scene"
-          },
-          {
-            "anchor": "Chicotes",
-            "query_en": "leather whip"
-          },
-          {
-            "anchor": "Espadas de bambu (shinai)",
-            "query_en": "kendo shinai bamboo sword"
-          },
-          {
-            "anchor": "Contexto da Força de Autodefesa",
-            "query_en": "Japan Ground Self-Defense Force soldiers"
-          }
-        ]
-      }
-    },
-    {
-      "id": "ecd2f2b2-2fe9-45e7-8748-1c9abc899dd3",
-      "title": "Homem é preso novamente suspeito de abandonar corpo de jovem de 16 anos no Japão",
-      "category": "Segurança",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Japan police investigation Miyagi Prefecture crime",
-        "images": [
-          {
-            "anchor": "Novo mandado de prisão",
-            "query_en": "Japanese police station exterior Yokohama"
-          },
-          {
-            "anchor": "Investigação conjunta",
-            "query_en": "Kanagawa prefectural police headquarters"
-          },
-          {
-            "anchor": "Silêncio do suspeito",
-            "query_en": "Japanese criminal interrogation room concept"
-          },
-          {
-            "anchor": "Detalhes do crime",
-            "query_en": "Miyagi Prefecture forest landscape Japan"
-          }
-        ]
-      }
-    },
-    {
-      "id": "06331bbf-27d8-4d51-b9b7-61b27e437a25",
-      "title": "Japan business failures up 14.6% in November",
-      "status": "error",
-      "error": "Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
-    },
-    {
-      "id": "1a6b626d-c1e6-4e03-ae50-c03467ac6377",
-      "title": "Extrema-direita alemã assume governo estadual pela primeira vez desde a Segunda Guerra",
+      "id": "c447f46b-93a4-484b-9f7c-dc44045c4e3c",
+      "title": "Rapidus desenvolve gêmeo digital para fábrica de semicondutores em Chitose",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "German far right AfD state power Saxony Anhalt Ulrich Siegmund",
+        "video_query_en": "Rapidus Chitose semiconductor plant digital twin Nvidia",
         "images": [
           {
-            "anchor": "Uma vitória histórica e o cordão sanitário",
-            "query_en": "German parliament Berlin government building"
+            "anchor": "O projeto de gêmeo digital da Rapidus",
+            "query_en": "Rapidus semiconductor factory Chitose Hokkaido"
           },
           {
-            "anchor": "Fatores impulsionadores e a ascensão do partido",
-            "query_en": "Alternative for Germany AfD protest flag"
+            "anchor": "Detalhes técnicos e a parceria com a Nvidia",
+            "query_en": "Nvidia digital twin technology AI manufacturing"
           },
           {
-            "anchor": "A posse de Ulrich Siegmund e a nova agenda regional",
-            "query_en": "Ulrich Siegmund AfD politician portrait"
+            "anchor": "Cronograma e metas para a produção em massa",
+            "query_en": "advanced semiconductor manufacturing cleanroom"
           }
         ]
       }
     },
     {
-      "id": "ea344987-f58d-42eb-bbc8-eadbbbd84b34",
-      "title": "Especialistas chineses instalaram maquinário em fábrica iraniana ligada a empresa aeroespacial sancionada pelos EUA",
+      "id": "c105c296-a808-4254-b413-59cbd4414528",
+      "title": "CDP busca reunificação com o DRP até o final do ano no Japão",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "China Iran sanctions aerospace machinery",
+        "video_query_en": "Constitutional Democratic Party of Japan politics Diet",
         "images": [
           {
-            "anchor": "A ajuda chinesa à indústria aeroespacial iraniana",
-            "query_en": "Chinese factory machinery industrial manufacturing"
+            "anchor": "O cenário de realinhamento político",
+            "query_en": "Japanese parliament building Tokyo politics"
           },
           {
-            "anchor": "Detalhes logísticos e cronograma dos especialistas",
-            "query_en": "aerospace engineering precision casting factory"
+            "anchor": "A posição do Partido Democrático Constitucional",
+            "query_en": "Masayo Tanabu politician Japan"
+          },
+          {
+            "anchor": "Expectativas e próximos passos",
+            "query_en": "Japanese opposition political party meeting"
           }
         ]
       }
     },
     {
-      "id": "971e9516-70e1-4f19-897a-d4983dd38b5f",
-      "title": "Por que os robôs do Japão preferem trabalhar em vez de dançar",
+      "id": "5a6dc7c0-441e-4aa1-a062-b7b2cb51c015",
+      "title": "Falhas em sistemas provocam cancelamentos e atrasos em aeroportos do Japão",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Japan Airlines system failure airport delays Haneda",
+        "images": [
+          {
+            "anchor": "O impacto das falhas nos aeroportos japoneses",
+            "query_en": "Haneda Airport terminal Tokyo Japan Airlines"
+          },
+          {
+            "anchor": "Cronologia e normalização do atendimento",
+            "query_en": "Japan Airlines check in counter airport"
+          },
+          {
+            "anchor": "- Aeroportos impactados: Vários terminais no Japão, com destaque para o Aeroporto de Haneda em Tóquio.",
+            "query_en": "Tokyo Haneda Airport interior"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d791fa2c-6813-45c7-956a-47e4f3af0fdb",
+      "title": "Inspeções de segurança da usina nuclear de Hamaoka podem enfrentar atrasos prolongados",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Hamaoka nuclear plant safety screening delays NRA Japan",
+        "images": [
+          {
+            "anchor": "Atrasos nas avaliações de segurança",
+            "query_en": "Nuclear Regulation Authority Japan meeting"
+          },
+          {
+            "anchor": "Decisão unânime dos comissários",
+            "query_en": "Chubu Electric Power Hamaoka nuclear plant"
+          },
+          {
+            "anchor": "Classificação da infração legal",
+            "query_en": "Japanese nuclear safety inspection sign"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bedb86aa-e355-4ced-a01b-365f4017bba6",
+      "title": "Coreia do Norte dispara múltiplos mísseis balísticos de curto alcance",
+      "category": "Ciência",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "North Korea short-range ballistic missile launch December",
+        "images": [
+          {
+            "anchor": "O lançamento na região de Pyongyang",
+            "query_en": "Pyongyang North Korea cityscape"
+          },
+          {
+            "anchor": "Detecção pelas defesas do Japão",
+            "query_en": "Japan Ministry of Defense building Tokyo"
+          },
+          {
+            "anchor": "O primeiro míssil detectado pelo Japão viajou cerca de 530 quilômetros.",
+            "query_en": "Sea of Japan coastal view"
+          },
+          {
+            "anchor": "Avaliação das autoridades de Seul",
+            "query_en": "South Korea military Seoul headquarters"
+          }
+        ]
+      }
+    },
+    {
+      "id": "85c845e0-ece9-45f2-9c6c-b541eb4d792a",
+      "title": "Suprema Corte do Japão rejeita pedido de novo julgamento em caso de assassinato duplo de 1992",
+      "category": "Segurança",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Japan Supreme Court news",
+        "images": [
+          {
+            "anchor": "Detalhes do segundo processo de retaliação e novas evidências",
+            "query_en": "Japanese court room trial"
+          },
+          {
+            "anchor": "Contexto histórico do caso e da execução",
+            "query_en": "Supreme Court of Japan building Tokyo"
+          }
+        ]
+      }
+    },
+    {
+      "id": "f6dd8d2e-2cb2-4bc7-9e2e-5ae48c3b1303",
+      "title": "Ordem de evacuação em cidade de Fukushima será suspensa até o final do ano fiscal de 2027",
+      "category": "Ciência",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Namie Fukushima evacuation order lifted nuclear accident recovery",
+        "images": [
+          {
+            "anchor": "O Anúncio da Prefeitura",
+            "query_en": "Namie Fukushima town hall mayor Eiko Yoshida"
+          },
+          {
+            "anchor": "Contexto das Zonas de Restrição",
+            "query_en": "Fukushima Daiichi nuclear power plant exclusion zone"
+          }
+        ]
+      }
+    },
+    {
+      "id": "925dd2bf-8068-4c4e-a017-1efdec4a631c",
+      "title": "O boom de fusões e aquisições no Japão ainda tem fôlego para continuar, diz CEO do Aozora Bank",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Japan M and A boom Aozora Bank Hideto Oomi",
+        "images": [
+          {
+            "anchor": "O cenário recorde de fusões e aquisições no Japão",
+            "query_en": "Tokyo business district skyline corporate buildings"
+          },
+          {
+            "anchor": "O impacto dos custos de empréstimos",
+            "query_en": "Japanese bank office interior finance meeting"
+          },
+          {
+            "anchor": "Dificuldades para empresas com menor crescimento",
+            "query_en": "business presentation corporate strategy meeting Tokyo"
+          },
+          {
+            "anchor": "Maior rigor dos bancos na análise de crédito corporativo.",
+            "query_en": "banker reviewing financial documents data"
+          },
+          {
+            "anchor": "Custos elevados de financiamento para novas transações.",
+            "query_en": "financial charts rising interest rates graph"
+          },
+          {
+            "anchor": "Desafios acentuados para atrair potenciais compradores em empresas com menor crescimento.",
+            "query_en": "corporate board room meeting discussion Japan"
+          },
+          {
+            "anchor": "Exigência de planos estratégicos mais sólidos por parte das companhias vendedoras.",
+            "query_en": "business executives shaking hands deal agreement"
+          },
+          {
+            "anchor": "Números históricos do mercado corporativo",
+            "query_en": "Tokyo stock exchange trading floor screens"
+          }
+        ]
+      }
+    },
+    {
+      "id": "28907227-ca67-4983-a943-f361ee788878",
+      "title": "Autoridade do Pentágono se reúne com homólogo japonês em meio a debates sobre orçamento de defesa",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Japan US defense talks Tokyo Pentagon official",
+        "images": [
+          {
+            "anchor": "Reunião em Tóquio e o contexto político",
+            "query_en": "Tokyo defense ministry building Japan"
+          },
+          {
+            "anchor": "Detalhes das discussões bilaterais",
+            "query_en": "Pentagon official meeting Japanese defense"
+          }
+        ]
+      }
+    },
+    {
+      "id": "75388e3b-6148-486e-b5f4-dbfe1db96c5d",
+      "title": "China enfrenta o pessimismo econômico enquanto a pressão deflacionária persiste",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "China economy deflation property slump consumption",
+        "images": [
+          {
+            "anchor": "## O cenário econômico na China e a pressão deflacionária",
+            "query_en": "Shanghai shopping mall consumers China economy"
+          },
+          {
+            "anchor": "## A reação oficial e o desafio às narrativas de crise",
+            "query_en": "Beijing government building China officials"
+          }
+        ]
+      }
+    },
+    {
+      "id": "9c58f18c-e8c3-4bf1-aaef-5bceb8e48eec",
+      "title": "Apple Pay desembarca no Paquistão e expande alcance da gigante norte-americana",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Apple Pay Pakistan launch",
+        "images": [
+          {
+            "anchor": "Contexto de Mercado e Lançamentos Anteriores",
+            "query_en": "Apple logo storefront Islamabad Pakistan"
+          },
+          {
+            "anchor": "Estratégia Voltada para o Consumidor de Alta Renda",
+            "query_en": "Apple Pay smartphone contactless transaction"
+          }
+        ]
+      }
+    },
+    {
+      "id": "07e5b5f2-535f-4463-8933-fbf6ea9b3c4b",
+      "title": "Nuvem de IA da Malásia apoiada pelos EUA levanta preocupações sobre soberania tecnológica",
       "category": "Inteligência Artificial",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Japan industrial robots smart factory automation Nikkei Asia",
+        "video_query_en": "Malaysia AI cloud US data center technology sovereignty",
         "images": [
           {
-            "anchor": "A abordagem japonesa para a robótica industrial",
-            "query_en": "Japanese industrial factory automation robots"
+            "anchor": "O desafio da soberania de dados",
+            "query_en": "Data center servers technology infrastructure Malaysia"
           },
           {
-            "anchor": "O impacto da inteligência artificial nas fábricas",
-            "query_en": "Artificial intelligence smart factory manufacturing Japan"
+            "anchor": "Necessidade de acelerar o desenvolvimento da infraestrutura digital local",
+            "query_en": "Modern data center interior servers technology"
           },
           {
-            "anchor": "Desafios na substituição de trabalhadores humanos",
-            "query_en": "Human workers and industrial robots smart factory"
+            "anchor": "Desafio de manter a autonomia sobre dados governamentais e corporativos",
+            "query_en": "Cybersecurity digital data network protection"
+          },
+          {
+            "anchor": "Dependência de hardware e software provenientes dos Estados Unidos",
+            "query_en": "Advanced computer microchips semiconductors hardware"
+          },
+          {
+            "anchor": "O contexto das restrições de exportação",
+            "query_en": "Global trade technology shipping port containers"
+          },
+          {
+            "anchor": "Impactos na cadeia de suprimentos",
+            "query_en": "Semiconductor manufacturing facility cleanroom workers"
           }
         ]
       }
     },
     {
-      "id": "e246d814-3073-464d-a48f-d7f786be3556",
-      "title": "Ataque fatal à mina de cobre e ouro de Reko Diq no Paquistão: 5 coisas que você precisa saber",
+      "id": "78d73451-50bc-40f0-8e8b-4728f1cbf27d",
+      "title": "Rapidus fecha parceria com a Nvidia para acelerar fabricação de semicondutores no Japão",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Reko Diq mine attack Pakistan security",
+        "video_query_en": "Rapidus Nvidia semiconductor manufacturing virtual fab",
         "images": [
           {
-            "anchor": "Detalhes do ataque e vítimas",
-            "query_en": "Reko Diq mine Pakistan landscape"
+            "anchor": "A iniciativa da fábrica virtual",
+            "query_en": "Nvidia artificial intelligence virtual factory simulation"
           },
           {
-            "anchor": "Oito trabalhadores perderam a vida durante a ação criminosa no complexo de mineração de Reko Diq.",
-            "query_en": "Balochistan Pakistan mining area"
-          },
-          {
-            "anchor": "Entre as vítimas fatais encontram-se três cidadãos estrangeiros, sendo dois sul-africanos e um australiano.",
-            "query_en": "protest vigil Islamabad Pakistan candles"
-          },
-          {
-            "anchor": "Cerca de 24 funcionários foram feitos reféns pelos militantes por um período de várias horas antes de serem liberados.",
-            "query_en": "security forces Pakistan checkpoint"
-          },
-          {
-            "anchor": "Impacto nos investimentos e na economia",
-            "query_en": "copper and gold mine industrial site Pakistan"
+            "anchor": "Contexto e desafios na produção de chips",
+            "query_en": "Semicon Japan trade show exhibition floor"
           }
         ]
       }
     },
     {
-      "id": "47091986-6270-4410-aa96-c3006ea95091",
-      "title": "China se aproxima de recorde em superávit comercial com avanço das exportações",
+      "id": "1e35259d-47e3-4f75-89d9-05d7ee867dfd",
+      "title": "Empresa japonesa Mitsui & Co. nomeia novo CEO com histórico em energia",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "China export trade surplus economic growth Shenzhen port",
+        "video_query_en": "Mitsui and Co energy sector strategy",
         "images": [
           {
-            "anchor": "O desempenho das remessas em novembro",
-            "query_en": "Shipping containers stacked at Mawan Port Shenzhen China"
+            "anchor": "A Nomeação de Kenichiro Yamaguchi",
+            "query_en": "Kenichiro Yamaguchi Mitsui CEO"
           },
           {
-            "anchor": "Desafios globais e o horizonte comercial",
-            "query_en": "Cargo ships container terminal China trade economy"
+            "anchor": "Estratégia de Crescimento nos Recursos Naturais",
+            "query_en": "Mitsui and Co natural gas energy plant"
           },
           {
-            "anchor": "Novas regras da União Europeia voltadas para a diversificação e diminuição de riscos nas cadeias de suprimento.",
-            "query_en": "European Union trade policy flags shipping port"
-          },
-          {
-            "anchor": "Prazos limite para acordos e tréguas comerciais com os Estados Unidos, que frequentemente reavivam a imposição de tarifas.",
-            "query_en": "US China trade negotiations customs containers"
-          },
-          {
-            "anchor": "Pressões contínuas sobre o setor industrial e o mercado de câmbio em decorrência da volatilidade geopolítica.",
-            "query_en": "Chinese manufacturing factory industrial production export"
+            "anchor": "Contexto das Grandes Casas de Comércio do Japão",
+            "query_en": "Tokyo business district commercial buildings"
           }
         ]
       }
     },
     {
-      "id": "43277b49-602a-4f42-8cec-2930b584d672",
-      "title": "Capital do Vietnã deve iniciar construção de torre Trump de 86 andares no próximo ano",
+      "id": "ecce1a8a-e8a0-4cab-8aed-6dd9cd31ca49",
+      "title": "Empresa japonesa JX Advanced Metals investirá em mineradora de tungstênio em Ruanda",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Vietnam capital Trump Tower Hanoi construction",
+        "video_query_en": "JX Advanced Metals semiconductor tungsten supply chain",
         "images": [
           {
-            "anchor": "Contexto Político e Comercial",
-            "query_en": "Hanoi Vietnam cityscape government"
+            "anchor": "A importância estratégica do tungstênio na tecnologia",
+            "query_en": "semiconductor manufacturing clean room microchips"
           },
           {
-            "anchor": "Expansão da Marca Trump no Vietnã",
-            "query_en": "Eric Trump Vietnam golf resort project"
+            "anchor": "O impacto das restrições de exportação da China",
+            "query_en": "industrial mining site raw materials"
           }
         ]
       }
     },
     {
-      "id": "5f900d7c-38b1-417f-9c07-1fde3a6116d2",
-      "title": "Won sul-coreano se fortalece frente ao dólar e ao iene impulsionado por alta nas exportações de chips",
+      "id": "d43f66d1-1397-4986-bda1-98e6009e8da1",
+      "title": "Google fecha acordo hidrelétrico com TEPCO e Sumitomo para data centers no Japão",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "South Korea won economy semiconductor exports Samsung SK Hynix",
+        "video_query_en": "Google hydro deal TEPCO Sumitomo Japan data centers",
         "images": [
           {
-            "anchor": "O impacto do boom de semicondutores",
-            "query_en": "Samsung Electronics semiconductor manufacturing facility South Korea"
+            "anchor": "Os detalhes da parceria com TEPCO e Sumitomo",
+            "query_en": "TEPCO hydroelectric dam Kanagawa Japan"
           },
           {
-            "anchor": "Samsung Electronics: Principal expoente industrial do país, impulsiona a balança comercial com o avanço nas vendas externas de componentes avançados.",
-            "query_en": "Samsung Electronics logo building Seoul"
+            "anchor": "O mecanismo do contrato de energia virtual",
+            "query_en": "Google data center server room Japan"
           },
           {
-            "anchor": "SK Hynix: Desempenha papel fundamental no fornecimento de chips de memória, fortalecendo a entrada de capital estrangeiro.",
-            "query_en": "SK Hynix semiconductor factory plant"
+            "anchor": "O Google atua como o demandante de energia verde por meio de contrato virtual.",
+            "query_en": "Google office Tokyo Japan"
           },
           {
-            "anchor": "Setor de semicondutores: Base central da alta das exportações que sustentam a valorização do won frente a outras moedas asiáticas e ocidentais.",
-            "query_en": "South Korean won currency banknotes"
+            "anchor": "A Sumitomo Corp. participa da estruturação comercial e negociação do projeto.",
+            "query_en": "Sumitomo Corporation Tokyo headquarters"
           },
           {
-            "anchor": "Desafios para a indústria automobilística",
-            "query_en": "Hyundai Motor factory assembly line South Korea"
+            "anchor": "A Tokyo Electric Power Co. Holdings fornece a expertise técnica e a gestão das usinas hidrelétricas.",
+            "query_en": "TEPCO corporate building Tokyo"
+          },
+          {
+            "anchor": "A infraestrutura alvo do acordo inclui barragens e instalações situadas em regiões estratégicas, como a prefeitura de Kanagawa.",
+            "query_en": "Kanagawa prefecture hydroelectric plant Japan"
           }
         ]
       }
     },
     {
-      "id": "4ab0c1ea-f512-4a9c-b47c-b69240792728",
-      "title": "Marubeni adquire marca de beleza americana Kitsch por US$ 623 milhões",
+      "id": "20b1738f-3971-4b02-85b4-d8e81b669326",
+      "title": "Falhas em sistemas de aeroportos causam atrasos em voos domésticos da Japan Airlines e ANA",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Marubeni acquires US beauty brand Kitsch",
+        "video_query_en": "Japan Airlines ANA domestic flights delayed airport system glitches",
         "images": [
           {
-            "anchor": "A estratégia da Marubeni no mercado americano",
-            "query_en": "Marubeni office building Tokyo Japan"
+            "anchor": "Impacto nas operações da Japan Airlines",
+            "query_en": "Japan Airlines airplane parked at Japanese airport"
           },
           {
-            "anchor": "Participação adquirida: 85% da Kitsch",
-            "query_en": "Kitsch beauty products hair accessories"
+            "anchor": "A situação da All Nippon Airways",
+            "query_en": "All Nippon Airways ANA aircraft at boarding gate"
           },
           {
-            "anchor": "O impacto e o contexto da aquisição",
-            "query_en": "US beauty brand products display"
+            "anchor": "Contexto da infraestrutura aeroportuária",
+            "query_en": "Tokyo airport security checkpoint queue passengers"
           }
         ]
       }
     },
     {
-      "id": "995e39a5-94a5-49cf-b38b-a1f729688088",
-      "title": "Austrália prende cidadão sob suspeita de espionagem para a China",
-      "category": "Segurança",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Australian Federal Police press conference national security",
-        "images": [
-          {
-            "anchor": "Detalhes da operação e investigação",
-            "query_en": "Australian Federal Police headquarters Canberra"
-          },
-          {
-            "anchor": "O alvo da vigilância",
-            "query_en": "Hong Kong democracy activist protest"
-          },
-          {
-            "anchor": "Consequências diplomáticas e de segurança",
-            "query_en": "Australian flag parliament building Canberra"
-          }
-        ]
-      }
-    },
-    {
-      "id": "b55a05c1-d5ea-4d9e-a4f5-d4af705f9b22",
-      "title": "Suntory anuncia novo uísque de preço intermediário para atrair o público jovem",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Suntory new mid-price whisky launch Japan",
-        "images": [
-          {
-            "anchor": "O novo posicionamento de mercado",
-            "query_en": "Suntory whisky bottle display Tokyo"
-          },
-          {
-            "anchor": "O impacto no mercado interno",
-            "query_en": "Japanese whisky bottles in bar Tokyo"
-          },
-          {
-            "anchor": "O lançamento representa a primeira novidade em uísque da Suntory em oito anos.",
-            "query_en": "Suntory whisky product display"
-          }
-        ]
-      }
-    },
-    {
-      "id": "740a07ee-cd32-4798-96c7-0aba5d466f18",
-      "title": "Papua riots highlight reemergence of separatist sentiment in Indonesia",
-      "status": "error",
-      "error": "Categoria inválida retornada pelo Gemini: Política"
-    },
-    {
-      "id": "601ee6b1-7abf-4e3b-b699-07b6565eb9d5",
-      "title": "KAI apresenta sua visão para o futuro da aviação do exército na K-DEX",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Korea Aerospace Industries KAI military defense exhibition AI unmanned teaming",
-        "images": [
-          {
-            "anchor": "Pavilhão e Novidades Tecnológicas",
-            "query_en": "Korea Aerospace Industries exhibition booth defense"
-          },
-          {
-            "anchor": "O Papel da Inteligência Artificial",
-            "query_en": "AI manned unmanned teaming military aviation"
-          }
-        ]
-      }
-    },
-    {
-      "id": "ab9d8a90-fdef-4b68-ad53-c39680d29e34",
-      "title": "Duksan Navcours apresenta tecnologias de navegação por satélite e antidistúrbio na K-DEX",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Duksan Navcours anti-jamming satellite navigation technology KDEX",
-        "images": [
-          {
-            "anchor": "A participação na K-DEX",
-            "query_en": "Korea International Army Defense Exhibition defense tech exhibition"
-          },
-          {
-            "anchor": "Destaques do portfólio de produtos",
-            "query_en": "Chunmoo multiple rocket launcher defense system military"
-          }
-        ]
-      }
-    },
-    {
-      "id": "3681ce7e-1148-439e-be65-79c0c7f974c1",
-      "title": "Hanwha Ocean Intensifica Esforços no Mercado de Defesa Naval do Chile",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Hanwha Ocean ExpoNaval Chile",
-        "images": [
-          {
-            "anchor": "Destaques da Exposição Naval",
-            "query_en": "Hanwha Ocean naval defense exhibition booth"
-          },
-          {
-            "anchor": "- FRIGATE 4000: Projeto de fragata exibido com foco nas demandas da marinha chilena.",
-            "query_en": "Hanwha Ocean FRIGATE 4000 model"
-          },
-          {
-            "anchor": "- OCEAN 2000: Modelo de submarino apresentado pela empresa no mesmo evento.",
-            "query_en": "Hanwha Ocean OCEAN 2000 submarine model"
-          }
-        ]
-      }
-    },
-    {
-      "id": "966f57e6-77f2-4e1c-8d67-dfaf836012bf",
-      "title": "Innox Lithium conquista o prêmio Export Tower de 7 milhões de dólares",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Innox Lithium export tower lithium hydroxide",
-        "images": [
-          {
-            "anchor": "Reconhecimento oficial na Coreia do Sul",
-            "query_en": "South Korea Trade Day ceremony"
-          },
-          {
-            "anchor": "Estabilização rápida da linha de produção",
-            "query_en": "lithium hydroxide production line factory"
-          }
-        ]
-      }
-    },
-    {
-      "id": "0e243944-0378-468e-a676-598411e61a40",
-      "title": "Lotte Infracell e Lotte Packaging Solutions conquistam prêmios de exportação na Coreia do Sul",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "South Korea Trade Day ceremony export tower",
-        "images": [
-          {
-            "anchor": "Premiações de destaque",
-            "query_en": "Trade Day export tower award ceremony South Korea"
-          },
-          {
-            "anchor": "Contexto corporativo",
-            "query_en": "Lotte corporate building Seoul"
-          }
-        ]
-      }
-    },
-    {
-      "id": "d57c91df-1a66-4e1e-87f0-130d2962dd27",
-      "title": "CEO da Hana Aerodynamics recebe comenda ministerial no Trade Day da Coreia do Sul",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "South Korea Trade Day ceremony export awards",
-        "images": [
-          {
-            "anchor": "Reconhecimento ao setor de exportação",
-            "query_en": "South Korea trade ministry award ceremony"
-          },
-          {
-            "anchor": "Detalhes da premiação",
-            "query_en": "business executive receiving commendation award"
-          }
-        ]
-      }
-    },
-    {
-      "id": "431b386c-ca66-4ad8-a737-ebfc5b3e28f8",
-      "title": "Coway Anuncia Promoção de Fim de Ano em Sua Loja Online",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Coway household products year end promotion",
-        "images": [
-          {
-            "anchor": "Detalhes da Campanha e Vantagens",
-            "query_en": "Coway online store homepage"
-          }
-        ]
-      }
-    },
-    {
-      "id": "29387f07-1c8c-4701-9a00-fad1dd28f282",
-      "title": "DAPA conclui o desenvolvimento de sistema de previsão de perigos NRBQ",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "DAPA South Korea CBRN hazard prediction system development",
-        "images": [
-          {
-            "anchor": "O Projeto e sua Execução",
-            "query_en": "South Korea defense technology research laboratory"
-          },
-          {
-            "anchor": "Importância e Aplicações",
-            "query_en": "CBRN defense equipment and analysis system"
-          }
-        ]
-      }
-    },
-    {
-      "id": "37de9298-c726-4d7a-b9f1-869ad7f84001",
-      "title": "LG Energy Solution e Elentec iniciam envio de blocos de bateria para a Chery",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "LG Energy Solution battery pack Chery EV",
-        "images": [
-          {
-            "anchor": "## O início dos envios para a Chery",
-            "query_en": "Chery Automobile electric vehicle"
-          },
-          {
-            "anchor": "## A tecnologia por trás dos blocs",
-            "query_en": "LG Energy Solution cylindrical battery cell"
-          },
-          {
-            "anchor": "- Elentec:",
-            "query_en": "battery pack manufacturing facility"
-          },
-          {
-            "anchor": "- Chery Automobile:",
-            "query_en": "Chery electric car"
-          },
-          {
-            "anchor": "- LG Energy Solution:",
-            "query_en": "LG Energy Solution factory"
-          }
-        ]
-      }
-    },
-    {
-      "id": "54bb974b-a5c0-4118-8561-91cd7b4284e4",
-      "title": "Hyundai Rotem apresenta sistemas de armas terrestres de próxima geração",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Hyundai Rotem K-DEX ground weapon systems",
-        "images": [
-          {
-            "anchor": "Exposição conjunta no K-DEX",
-            "query_en": "Korea International Army Defense Exhibition K-DEX booth"
-          },
-          {
-            "anchor": "Participação do grupo automotivo",
-            "query_en": "Hyundai Motor Group defense exhibition"
-          },
-          {
-            "anchor": "Hyundai Rotem",
-            "query_en": "Hyundai Rotem military weapon systems"
-          },
-          {
-            "anchor": "Hyundai Wia",
-            "query_en": "Hyundai Wia defense products"
-          },
-          {
-            "anchor": "Kia",
-            "query_en": "Kia military vehicles defense"
-          }
-        ]
-      }
-    },
-    {
-      "id": "fb18c21e-2919-4cd1-8af9-5bc5e2c746e9",
-      "title": "SpaceX e Tesla encerram discussões sobre possível fusão corporativa",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "SpaceX and Tesla terminate merger discussions Elon Musk",
-        "images": [
-          {
-            "anchor": "## O Fim das Negociações Entre as Gigantes",
-            "query_en": "SpaceX and Tesla headquarters sign"
-          },
-          {
-            "anchor": "## Motivos para o Impasse e Término dos Comitês",
-            "query_en": "US Securities and Exchange Commission building"
-          },
-          {
-            "anchor": "## A Estrutura de Liderança e os Interesses de Elon Musk",
-            "query_en": "Elon Musk speaking at podium"
-          },
-          {
-            "anchor": "## Contexto Histórico das Companhias",
-            "query_en": "SpaceX rocket launch and Tesla electric car"
-          }
-        ]
-      }
-    },
-    {
-      "id": "cf34a2b9-1bf1-4311-9d44-a6e85871fde7",
-      "title": "Reino Unido define proibição de redes sociais para menores de 16 anos a partir de 2027",
+      "id": "a28a3fa2-ee3c-4d7a-abff-927f126d45ab",
+      "title": "Austrália aplica primeira penalidade ao TikTok sob lei de banimento de redes sociais para jovens",
       "category": "Internet",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "UK social media ban for under 16s explanation",
+        "video_query_en": "Australia TikTok fine social media ban teen",
         "images": [
           {
-            "anchor": "O cronograma da nova legislação",
-            "query_en": "UK government digital regulation sign"
+            "anchor": "Contexto da Legislação e Impacto no Setor",
+            "query_en": "TikTok app smartphone screen Australia"
           },
           {
-            "anchor": "Plataformas afetadas e critérios de exclusão",
-            "query_en": "social media app icons on smartphone screen"
+            "anchor": "Desdobramentos e Repercussões",
+            "query_en": "Australian Parliament House Canberra building"
+          }
+        ]
+      }
+    },
+    {
+      "id": "9563a8a4-9684-4803-8735-a70cd326b183",
+      "title": "Samsung SDI Recebe Prêmio Presidencial por Tecnologia de Baterias",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Samsung SDI battery technology electric vehicles",
+        "images": [
+          {
+            "anchor": "Reconhecimento em Seul",
+            "query_en": "COEX Seoul convention center"
           },
           {
-            "anchor": "Fiscalização e penalidades",
-            "query_en": "Ofcom UK regulator office"
+            "anchor": "Inovação em Veículos Elétricos",
+            "query_en": "Samsung SDI electric vehicle battery technology"
+          }
+        ]
+      }
+    },
+    {
+      "id": "f7bd96fd-15ad-4267-add3-ae7fea56c201",
+      "title": "Empresas coreanas buscam a nacionalização de chips de bateria para uso militar",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "South Korea military defense semiconductor battery management system localization",
+        "images": [
+          {
+            "anchor": "O avanço na soberania tecnológica militar",
+            "query_en": "South Korea military defense fighter jet submarine"
+          },
+          {
+            "anchor": "O papel da Anabatic Semi",
+            "query_en": "South Korea semiconductor chip design lab"
+          }
+        ]
+      }
+    },
+    {
+      "id": "6af01ee6-70db-4039-8550-e839d201de9e",
+      "title": "Victek fecha contrato com a Hanwha Systems para fornecer unidades de imagem térmica para tanques K2",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "K2 tank thermal imaging system Hanwha Systems Victek",
+        "images": [
+          {
+            "anchor": "O Novo Contrato com a Hanwha Systems",
+            "query_en": "Victek company logo or corporate building"
+          },
+          {
+            "anchor": "Valores e Impacto Financeiro",
+            "query_en": "K2 Black Panther tank military vehicle"
+          }
+        ]
+      }
+    },
+    {
+      "id": "618d3282-f15d-4808-a41a-1b06a1c9bff5",
+      "title": "KAI e Synergy IB Investment unem forças para identificar empresas aeroespaciais promissoras",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Korea Aerospace Industries KAI aerospace defense exhibition",
+        "images": [
+          {
+            "anchor": "Parceria estratégica no setor aeroespacial",
+            "query_en": "Korea Aerospace Industries KAI logo and headquarters"
+          },
+          {
+            "anchor": "Identificar empresas inovadoras",
+            "query_en": "aerospace technology innovation exhibition"
+          },
+          {
+            "anchor": "Fomento ao setor",
+            "query_en": "defense industry investment business meeting"
+          }
+        ]
+      }
+    },
+    {
+      "id": "311b8cef-199e-481c-8741-8ce102a6e366",
+      "title": "Hanwha Aerospace firma parceria com empresas de defesa francesas para artilharia de foguetes",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Hanwha Aerospace rocket artillery defense partnership",
+        "images": [
+          {
+            "anchor": "Aliança estratégica no setor de defesa",
+            "query_en": "Hanwha Aerospace defense exhibition"
+          },
+          {
+            "anchor": "Os parceiros franceses",
+            "query_en": "Safran Electronics Defense MBDA France"
+          }
+        ]
+      }
+    },
+    {
+      "id": "efabe910-703e-4812-a8d4-235b5cb03aa7",
+      "title": "Korean Air e HD Hyundai Heavy Industries fecham parceria para desenvolver drones navais voltados à exportação",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Korean Air HD Hyundai Heavy Industries naval drones K-DEX",
+        "images": [
+          {
+            "anchor": "Parceria Estratégica no setor naval e aeroespacial",
+            "query_en": "Korean Air and HD Hyundai Heavy Industries MOU signing"
+          },
+          {
+            "anchor": "Oportunidades de negócios e expansão",
+            "query_en": "Korea International Army Defense Exhibition K-DEX naval drones"
+          },
+          {
+            "anchor": "Desenvolvimento conjunto de drones adaptados para operações em navios de guerra",
+            "query_en": "naval UAV drone on warship deck"
+          },
+          {
+            "anchor": "Foco em atender às demandas do mercado global de defesa por meio de embarcações voltadas à exportação",
+            "query_en": "HD Hyundai Heavy Industries naval vessel export"
+          },
+          {
+            "anchor": "Busca ativa por novas oportunidades de negócios no setor de tecnologia militar e naval unificada",
+            "query_en": "Korean Air aerospace defense technology"
+          }
+        ]
+      }
+    },
+    {
+      "id": "72245b83-2061-41b5-9388-6b15d48d3feb",
+      "title": "KTE Planeja Produção de Disjuntores Industriais nos Estados Unidos Sob a Iniciativa MASGA",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "KTE switchgear US production MASGA initiative",
+        "images": [
+          {
+            "anchor": "Expansão para o Mercado Norte-Americano",
+            "query_en": "KTE marine power equipment switchgear"
+          },
+          {
+            "anchor": "Alinhamento com a Iniciativa MASGA",
+            "query_en": "Make American Shipbuilding Great Again initiative ship"
+          },
+          {
+            "anchor": "Fabricação de switchgear para embarcações marítimas.",
+            "query_en": "marine switchgear electrical equipment ship"
+          },
+          {
+            "anchor": "Atendimento a demandas de infraestrutura para centros de dados.",
+            "query_en": "data center electrical switchgear room"
+          },
+          {
+            "anchor": "Parceria com construtoras navais sul-coreanas operando no mercado norte-americano.",
+            "query_en": "South Korean shipyard manufacturing"
+          }
+        ]
+      }
+    },
+    {
+      "id": "e96e6cd7-7a73-4173-aef7-22a3cc45c8e8",
+      "title": "Associação Coreana de Baterias Projeta Subsídios Extras para Materiais Nacionais",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "South Korea battery industry association POSCO Future M",
+        "images": [
+          {
+            "anchor": "Proposta de Incentivos na Coreia do Sul",
+            "query_en": "South Korea battery factory production"
+          },
+          {
+            "anchor": "Subsídios para Materiais Domésticos",
+            "query_en": "battery raw materials manufacturing"
+          },
+          {
+            "anchor": "Objetivos da Iniciativa",
+            "query_en": "lithium ion battery components"
+          }
+        ]
+      }
+    },
+    {
+      "id": "110b9842-7b10-4961-81d0-4078496c0ecd",
+      "title": "LS Electric e Nan Ya Plastics avaliam produção de equipamentos elétricos nos Estados Unidos",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "LS Electric high voltage switchgear power equipment",
+        "images": [
+          {
+            "anchor": "O mercado norte-americano e a inteligência artificial",
+            "query_en": "AI data center power infrastructure electrical substation"
+          }
+        ]
+      }
+    },
+    {
+      "id": "24cd2b41-b706-4319-bab5-3b0008edbee7",
+      "title": "Grinergy vai desenvolver baterias militares em parceria com empreiteira de defesa global",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Grinergy military batteries LTO technology defense contractor",
+        "images": [
+          {
+            "anchor": "Uma parceria estratégica no setor de defesa",
+            "query_en": "military defense contractor technology partnership"
+          },
+          {
+            "anchor": "Foco no mercado de veículos militares",
+            "query_en": "military vehicle battery technology"
+          },
+          {
+            "anchor": "Tecnologia proprietária de titanato de lítio (LTO)",
+            "query_en": "lithium titanate LTO battery"
+          },
+          {
+            "anchor": "Participação em projeto de nova geração para fins militares",
+            "query_en": "next-generation military battery development"
+          },
+          {
+            "anchor": "Parceria com grande empreiteira de defesa global",
+            "query_en": "global defense contractor meeting"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fc62af90-7839-4dc1-9fc8-c0cbb47db471",
+      "title": "Anthropic proíbe uso de seu modelo Claude para quebra de criptografia",
+      "category": "Inteligência Artificial",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Anthropic Claude AI encryption security policy update",
+        "images": [
+          {
+            "anchor": "## Atualização de políticas da Anthropic",
+            "query_en": "Anthropic company San Francisco office building"
+          },
+          {
+            "anchor": "## Escopo das novas salvaguardas",
+            "query_en": "cybersecurity encryption code on computer screen"
+          },
+          {
+            "anchor": "- Ataques aos algoritmos padrão atuais",
+            "query_en": "cybersecurity threat matrix digital data"
+          },
+          {
+            "anchor": "- Tentativas de burlar substitutos pós-quânticos",
+            "query_en": "quantum computing processor cryptography concept"
+          },
+          {
+            "anchor": "- Projetos de protocolos de comunicação seguros",
+            "query_en": "secure communication network digital encryption"
+          },
+          {
+            "anchor": "- Tentativas de resolver problemas matemáticos que sustentam a criptografia",
+            "query_en": "advanced mathematics equations on blackboard"
+          },
+          {
+            "anchor": "## Declarações da liderança e contexto regulatório",
+            "query_en": "Sam Altman podcast interview technology"
+          },
+          {
+            "anchor": "## O avanço matemático da inteligência artificial",
+            "query_en": "artificial intelligence neural network math visualization"
           }
         ]
       }
@@ -707,71 +761,41 @@
       "error": "Categoria inválida retornada pelo Gemini: Séries e Animações"
     },
     {
-      "id": "10dac47a-58eb-4897-a4dd-7aabc5156c24",
-      "title": "Google testa expansão do recurso Gemini Call for Me para ligações pessoais",
-      "category": "Inteligência Artificial",
+      "id": "3b7cbda0-747d-46fc-b287-676afa24f064",
+      "title": "OVA clássico de 'Angel Densetsu' estreia na plataforma Darkroom",
+      "category": "Filmes, Séries e Animações",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Google Gemini Call for Me AI feature expansion",
+        "video_query_en": "Angel Densetsu OVA trailer Toei Animation",
         "images": [
           {
-            "anchor": "A evolução das chamadas automatizadas",
-            "query_en": "Google Gemini AI app interface smartphone"
+            "anchor": "Detalhes da Plataforma e Acesso",
+            "query_en": "Darkroom streaming platform logo website"
           },
           {
-            "anchor": "Exemplos de uso cotidiano",
-            "query_en": "Person making phone call using smartphone"
-          },
-          {
-            "anchor": "Controles de privacidade e permissões",
-            "query_en": "Android app permissions settings screen"
+            "anchor": "Sinopse e Enredo",
+            "query_en": "Angel Densetsu anime Seiichiro Kitano"
           }
         ]
       }
     },
     {
-      "id": "3b7cbda0-747d-46fc-b287-676afa24f064",
-      "title": "&#8216;Angel Densetsu&#8217; OVA Premieres on Darkroom",
+      "id": "76901e94-919c-4707-9837-6f1cd19c2243",
+      "title": "Netflix’s The Diplomat S4 Release Avoiding Major TV Streaming Complaint Detailed By Series Creator",
       "status": "error",
       "error": "Categoria inválida retornada pelo Gemini: Séries e Animações"
     },
     {
-      "id": "0261bfc1-97f2-4797-a458-d917732d5d21",
-      "title": "The World Animation Summit Anuncia os Premiados do Hall da Fama de 2026",
-      "category": "Filmes, Séries e Animações",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "The World Animation Summit Animation Magazine Hall of Fame",
-        "images": [
-          {
-            "anchor": "Os Homenageados e a Gala de Premiação",
-            "query_en": "Eric Bauza voice actor award"
-          },
-          {
-            "anchor": "Importância da Comunidade Global de Animation",
-            "query_en": "World Animation Summit audience animation"
-          }
-        ]
-      }
+      "id": "f32771ef-c793-4c6e-a958-a018f5ca6be3",
+      "title": "Mike Flanagan's 7-Part Netflix Masterpiece Is So Good, It Demands To Be Watched Twice",
+      "status": "error",
+      "error": "Categoria inválida retornada pelo Gemini: Séries e Animações"
     },
     {
-      "id": "4465cc54-7aac-4df4-8fee-e9e1a90f5e7e",
-      "title": "Now What?! se une ao projeto Walk Cycle to the Polls para incentivar a participação eleitoral",
-      "category": "Filmes, Séries e Animações",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Walk Cycle to the Polls University of Michigan animation politics",
-        "images": [
-          {
-            "anchor": "O objetivo da parceria",
-            "query_en": "University of Michigan Stamps School of Art Design building"
-          },
-          {
-            "anchor": "Ferramentas criativas e educacionais",
-            "query_en": "animation and video game political education"
-          }
-        ]
-      }
+      "id": "424e176b-db37-4b6e-b101-e154aaab414b",
+      "title": "CBS Confirmed Demotion To Jerry Bruckheimer's Hit Franchise-Starter Is Unwarranted",
+      "status": "error",
+      "error": "Categoria inválida retornada pelo Gemini: Séried e Animações"
     }
   ]
 }
