@@ -1,564 +1,649 @@
 {
-  "updated_at": "2026-12-11T10:32:45.364Z",
+  "updated_at": "2026-12-12T04:21:08.536Z",
   "model": "gemini-3.5-flash-lite",
   "processed": [
     {
-      "id": "4607b59e-4640-431f-a638-e97de81f4e8d",
-      "title": "Fraudes Especiais atingem recorde histórico no Japão em 2025 com prejuízos dobrados",
+      "id": "24f7326f-8559-41e0-8f9f-d6caae3350ff",
+      "title": "Vladimir Putin aceita cessar-fogo de fim de ano na Ucrânia",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Putin holiday ceasefire Ukraine Trump",
+        "images": [
+          {
+            "anchor": "O anúncio do acordo de trégua",
+            "query_en": "Vladimir Putin Russian flag Moscow"
+          },
+          {
+            "anchor": "A posição do governo ucraniano",
+            "query_en": "Volodymyr Zelenskyy Ukraine flag"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ae0cf442-58bb-44ac-b786-10e6e535f5eb",
+      "title": "Hacker afirma ter invadido sistemas de imigração e exposto documentos de líderes mundiais",
       "category": "Segurança",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Japan special fraud cases white paper 2025",
+        "video_query_en": "cybersecurity government immigration systems breach hacking",
         "images": [
           {
-            "anchor": "O panorama dos golpes no Japão em 2025",
-            "query_en": "Tokyo police station Japan street view"
+            "anchor": "Investigação no Reino Unido e o escândalo de segurança",
+            "query_en": "UK government building London"
           },
           {
-            "anchor": "Principais modalidades e o avanço dos golpes virtuais",
-            "query_en": "smartphone screen showing romance scam warning"
+            "anchor": "A identidade do autor e as autoridades afetadas",
+            "query_en": "Sam Altman and Emmanuel Macron"
           },
           {
-            "anchor": "Golpes do tipo \"Sou eu\"",
-            "query_en": "elderly person using smartphone worried"
+            "anchor": "Países alvos da invasão cibernética",
+            "query_en": "global cybersecurity server room"
           },
           {
-            "anchor": "Fraudes de investimento via redes sociais",
-            "query_en": "financial fraud online investment warning graphic"
+            "anchor": "Nigéria",
+            "query_en": "Nigeria flag and government building"
           },
           {
-            "anchor": "Golpes de romance através de plataformas digitais",
-            "query_en": "dating app scam cybercrime concept"
+            "anchor": "Etiópia",
+            "query_en": "Ethiopia capital city skyline"
           },
           {
-            "anchor": "A atuação de grupos criminosos anônimos",
-            "query_en": "Japanese police officers investigating cybercrime"
+            "anchor": "Fiji",
+            "query_en": "Fiji passport document"
+          },
+          {
+            "anchor": "Sri Lanka",
+            "query_en": "Sri Lanka government office"
+          },
+          {
+            "anchor": "Zâmbia",
+            "query_en": "Zambia flag"
+          },
+          {
+            "anchor": "Gana",
+            "query_en": "Ghana capital Accra"
+          },
+          {
+            "anchor": "Falta de verificação independente e o contexto tecnológico",
+            "query_en": "cyber hacker computer code screen"
           }
         ]
       }
     },
     {
-      "id": "23ffc759-5170-41cf-9b74-f68ed858a22b",
-      "title": "Kenso Soai e Henri Kagan recebem o Prêmio Nobel de Química de 2026",
+      "id": "ffcd9e4c-f04d-4dcf-88c3-8848a64a3b41",
+      "title": "Ilia Malinin lands highest-scoring element in history en route to Grand Prix Final title",
+      "status": "error",
+      "error": "Categoria inválida retornada pelo Gemini: Esportes"
+    },
+    {
+      "id": "1c7059ab-0024-4d1b-bc39-e6d07752c189",
+      "title": "Morre Ethel Caterham, a pessoa mais velha do mundo, aos 117 anos",
       "category": "Ciência",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Nobel Prize ceremony 2026 chemistry Stockholm",
+        "video_query_en": "worlds oldest person Ethel Caterham passes away at 117",
         "images": [
           {
-            "anchor": "A Cerimônia de Premiação em Estocolmo",
-            "query_en": "Stockholm Nobel Prize ceremony hall Sweden"
+            "anchor": "A despedida de Ethel Caterham",
+            "query_en": "English care home exterior"
           },
           {
-            "anchor": "Marcos Históricos para o Japão",
-            "query_en": "Tokyo University of Science campus building"
+            "anchor": "Uma vida marcada pela história global",
+            "query_en": "historic London streets early 20th century"
+          },
+          {
+            "anchor": "Sobrevivência a duas guerras mundiais",
+            "query_en": "World War historic archive photo"
+          },
+          {
+            "anchor": "Experiências de viagens por várias regiões do planeta",
+            "query_en": "vintage travel globe and map"
+          },
+          {
+            "anchor": "Superação da pandemia de COVID-19 em idade avançada",
+            "query_en": "elderly healthcare elderly care facility"
+          },
+          {
+            "anchor": "O novo recordista mundial",
+            "query_en": "Greenville Pennsylvania town view"
           }
         ]
       }
     },
     {
-      "id": "18ae961b-d646-4631-9396-ff403d20ada0",
-      "title": "Kintetsu Liners investiga ex-All Black Akira Ioane após briga de rua",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Akira Ioane Kintetsu Liners rugby street violence investigation",
-        "images": [
-          {
-            "anchor": "O incidente sob investigação",
-            "query_en": "Kintetsu Liners rugby stadium Japan"
-          },
-          {
-            "anchor": "Detalhes do vídeo em análise",
-            "query_en": "Akira Ioane rugby All Blacks"
-          },
-          {
-            "anchor": "Próximos passos do clube",
-            "query_en": "Rugby player press conference apology"
-          }
-        ]
-      }
-    },
-    {
-      "id": "8a039f24-99f0-49be-b6f0-4af55783183e",
-      "title": "CDP e Partido da Reforma Democrática do Japão anunciam negociações para reunificação",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Japan politics CDP Democratic Reform Party reunification talks",
-        "images": [
-          {
-            "anchor": "O início das conversas para reunificação partidária",
-            "query_en": "Japanese parliament building Tokyo"
-          },
-          {
-            "anchor": "Panorama atual das forças parlamentares",
-            "query_en": "Shunichi Mizuoka politician Japan"
-          }
-        ]
-      }
-    },
-    {
-      "id": "acf5e9cb-06f9-4cfb-8b0e-a2cc67e3e6c9",
-      "title": "Vikings grind out 10-9 win over Patriots in defensive struggle",
-      "status": "error",
-      "error": "Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
-    },
-    {
-      "id": "f50705d7-6f4e-48d2-9305-655a8c0009e7",
-      "title": "Comissão da Câmara Alta do Japão deve rejeitar projeto de corte de imposto",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Japan parliament consumption tax bill Upper House",
-        "images": [
-          {
-            "anchor": "O Cenário Político Atual",
-            "query_en": "Japanese Diet building Tokyo"
-          },
-          {
-            "anchor": "A Composição da Comissão e os Desafios da Coalizão",
-            "query_en": "Liberal Democratic Party Japan politicians"
-          },
-          {
-            "anchor": "Precedentes Históricos",
-            "query_en": "Japanese politicians meeting Diet"
-          }
-        ]
-      }
-    },
-    {
-      "id": "09f88486-ef26-4a9f-976d-426d75bdb4f6",
-      "title": "Parlamento do Japão prepara extensão de sessão para votar projeto de redução de assentos",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Japan parliament extension lower house seats Takaichi",
-        "images": [
-          {
-            "anchor": "Extensão da sessão parlamentar",
-            "query_en": "Japanese parliament building Tokyo"
-          },
-          {
-            "anchor": "Fatores de atraso nas deliberações",
-            "query_en": "Japanese Diet session interior"
-          },
-          {
-            "anchor": "O escândalo envolvendo o ministro da Educação",
-            "query_en": "Sanae Takaichi Prime Minister Japan"
-          }
-        ]
-      }
-    },
-    {
-      "id": "8814e835-f2cd-4ff4-8e0a-265cfb0f1dde",
-      "title": "Nagoya court awards damages in lawsuit over detained Sri Lankan woman’s death",
-      "status": "error",
-      "error": "Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
-    },
-    {
-      "id": "79de6811-e846-40a7-833c-47b587a59504",
-      "title": "Rakuten Securities oferece compensação de ¥2.000 após vazamento massivo de dados",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Rakuten Securities data breach press conference",
-        "images": [
-          {
-            "anchor": "Pedido de desculpas e primeira coletiva de imprensa",
-            "query_en": "Yuji Kusunoki Rakuten Securities press conference"
-          },
-          {
-            "anchor": "Clientes impactados pelo incidente de segurança receberão a quantia de ¥2.000, equivalente a aproximadamente US$ 12,42.",
-            "query_en": "Japanese yen currency banknotes"
-          }
-        ]
-      }
-    },
-    {
-      "id": "90bd19d6-5e0b-4910-963d-44f020a589b3",
-      "title": "Punch, o macaco bebê viral, morre aos 1 ano de idade no Japão",
+      "id": "7c2329ca-66f2-427a-8359-45180a4fc24a",
+      "title": "França vai exumar restos mortais de Guilherme, o Conquistador, em 2027",
       "category": "Ciência",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Punch the viral monkey Ichikawa City Zoo",
+        "video_query_en": "William the Conqueror remains exhumation France 2027",
         "images": [
           {
-            "anchor": "Uma perda sentida globalmente",
-            "query_en": "Ichikawa City Zoo and Botanical Gardens Chiba Japan"
+            "anchor": "O anúncio da exumação histórica",
+            "query_en": "Abbaye-aux-Hommes Caen William the Conqueror tomb"
           },
           {
-            "anchor": "Diagnóstico e tratamento da infecção",
-            "query_en": "baby macaque monkey cute"
+            "anchor": "O legado de Guilherme, o Conquistador",
+            "query_en": "Bayeux Tapestry Battle of Hastings"
+          },
+          {
+            "anchor": "O paradeiro e o estado dos restos mortais",
+            "query_en": "William the Conqueror statue Caen France"
           }
         ]
       }
     },
     {
-      "id": "fd4acc01-ef63-4aca-8ea4-c4ba0627960d",
-      "title": "Donas de casa da TSMC viram empreendedoras na transformação do Arizona",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "TSMC Arizona Phoenix semiconductor plant impact",
-        "images": [
-          {
-            "anchor": "Histórias de Transição na Indústria",
-            "query_en": "TSMC Phoenix Arizona semiconductor facility exterior"
-          },
-          {
-            "anchor": "Novos Empreendimentos em Phoenix",
-            "query_en": "Taiwanese bakery business storefront Arizona"
-          },
-          {
-            "anchor": "- Jenny Huang uniu forças com Becca Li, que também atuava como engenheira no setor de tecnologia em Taiwan, para abrir uma padaria em solo americano.",
-            "query_en": "Asian bakery interior with pastries"
-          },
-          {
-            "anchor": "- Sharon Lee optou por um caminho diferente na mesma região, lançando uma consultoria voltada para dar suporte a negócios e recém-chegados.",
-            "query_en": "Business consultancy office meeting professional"
-          },
-          {
-            "anchor": "O Impacto da Expansão da TSMC",
-            "query_en": "Modern tech manufacturing campus Arizona"
-          }
-        ]
-      }
-    },
-    {
-      "id": "fd4eca99-c2d4-4b21-9f73-9ea91fb97d47",
-      "title": "Kazakhstan's plan for a 'new Singapore' slowly takes shape",
-      "status": "error",
-      "error": "Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
-    },
-    {
-      "id": "7b6ae619-d639-4544-839d-f8ab28bef33a",
-      "title": "Fyre Festival busca apoio financeiro em Fiji para planejar nova edição",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Fyre Festival Fiji planned revamp tourism",
-        "images": [
-          {
-            "anchor": "Negociações em Fiji",
-            "query_en": "Fiji tropical beach palm trees"
-          },
-          {
-            "anchor": "O histórico do evento",
-            "query_en": "Fyre Festival logo branding event"
-          },
-          {
-            "anchor": "Localização planejada: Fiji, substituindo os locais anteriores associados ao fiasco original.",
-            "query_en": "Fiji island landscape ocean"
-          },
-          {
-            "anchor": "Objetivo dos organizadores: Realizar um festival de música de alto padrão em um cenário tropical.",
-            "query_en": "Luxury music festival stage beach"
-          },
-          {
-            "anchor": "Articulação atual: Discussões em andamento com autoridades de turismo para buscar suporte financeiro.",
-            "query_en": "Tourism board meeting tropical resort"
-          }
-        ]
-      }
-    },
-    {
-      "id": "b6951740-8fc0-4aec-af16-ef9ed65b56b6",
-      "title": "Editor's Choice: In the age of AI, human intelligence matters most",
-      "status": "error",
-      "error": "Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
-    },
-    {
-      "id": "5b50a234-7ae4-43c4-92e1-795c543e71d5",
-      "title": "Itochu-led Japan group to buy Singapore shipper, eyeing ammonia",
-      "status": "error",
-      "error": "Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
-    },
-    {
-      "id": "4bd8a231-805b-47ad-a14f-5d07ee3639c2",
-      "title": "Mudança de postura: por que o Japão pode precisar de submarinos nucleares",
-      "category": "Ciência",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Japan military defense submarine strategy",
-        "images": [
-          {
-            "anchor": "O impacto da marinha chinesa na estratégia de Tóquio",
-            "query_en": "Japan Maritime Self-Defense Force fleet review"
-          },
-          {
-            "anchor": "As limitações dos submarinos convencionais",
-            "query_en": "conventional submarine underwater operation"
-          },
-          {
-            "anchor": "Autonomia limitada debaixo d'água, exigindo retornos frequentes à superfície ou o uso de sistemas de recarga.",
-            "query_en": "submarine surfacing ocean"
-          },
-          {
-            "anchor": "Velocidade máxima inferior em operações de longa duração em mar aberto.",
-            "query_en": "diesel electric submarine at sea"
-          },
-          {
-            "anchor": "Necessidade de proximidade a bases logísticas para suporte contínuo em missões estendidas.",
-            "query_en": "naval base port Japan"
-          },
-          {
-            "anchor": "Dificuldade em acompanhar movimentações rápidas em teatros de operações distantes da costa japonesa.",
-            "query_en": "open ocean naval fleet maneuvers"
-          },
-          {
-            "anchor": "O debate sobre a propulsão nuclear",
-            "query_en": "nuclear submarine underwater defense"
-          }
-        ]
-      }
-    },
-    {
-      "id": "5708c166-cfb3-43c8-be75-d6fa82389cd7",
-      "title": "Changi Airport data breach raises risks beyond flight operations",
-      "status": "error",
-      "error": "Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
-    },
-    {
-      "id": "ec191f74-d718-443c-9d5e-29bf0791e107",
-      "title": "Assembleia da Indonésia nomeia Ministro da Agricultura Andi Amran Sulaiman como novo vice-presidente",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Indonesia vice president Andi Amran Sulaiman Jakarta politics",
-        "images": [
-          {
-            "anchor": "Nova Liderança na Indonésia",
-            "query_en": "Indonesian People's Consultative Assembly Jakarta building"
-          },
-          {
-            "anchor": "Contexto da Substituição",
-            "query_en": "Prabowo Subianto President of Indonesia"
-          },
-          {
-            "anchor": "Ministro da Agricultura Andi Amran Sulaiman foi empossado em 11 de dezembro de 2026.",
-            "query_en": "Andi Amran Sulaiman Agriculture Minister Indonesia"
-          }
-        ]
-      }
-    },
-    {
-      "id": "f96492e8-8b7a-44d9-b9b2-02b8f2a1c076",
-      "title": "Polo tecnológico da Índia busca investimentos do Japão em semicondutores no evento Semicon",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Karnataka semiconductor industry investment Japan Semicon",
-        "images": [
-          {
-            "anchor": "A estratégia de Karnataka em Tóquio",
-            "query_en": "Semicon Japan trade show exhibition floor"
-          },
-          {
-            "anchor": "Vantagens competitivas e o ecossistema de semicondutores",
-            "query_en": "Bengaluru tech hub office buildings India"
-          },
-          {
-            "anchor": "Talentos em design de chips",
-            "query_en": "Indian semiconductor chip design engineers working"
-          },
-          {
-            "anchor": "Ciclos de desenvolvimento mais curtos",
-            "query_en": "Advanced microelectronics research laboratory India"
-          },
-          {
-            "anchor": "Apoio governamental e institucional",
-            "query_en": "Technology business meeting Tokyo Japan"
-          }
-        ]
-      }
-    },
-    {
-      "id": "8a76a6cc-ed71-4559-bc64-c4823591f03b",
-      "title": "Japan Tobacco to make takeover bid for Imperial Brands with Marlboro owner",
-      "status": "error",
-      "error": "Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
-    },
-    {
-      "id": "b3c95a2d-8d99-4bd8-ba0b-144efacabec2",
-      "title": "Chips&Media revela IP de Inteligência Artificial para Aprimoramento de Imagem",
+      "id": "552d6d55-cb8d-4e9d-a0c5-e9dc75466da6",
+      "title": "Pesquisadores australianos criam fonte tipográfica para frustrar robôs de inteligência artificial",
       "category": "Inteligência Artificial",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Chips Media AI video quality enhancement semiconductor IP",
+        "video_query_en": "Australian researchers create font to frustrate AI bots",
         "images": [
           {
-            "anchor": "Introdução ao Novo PIE",
-            "query_en": "Chips and Media semiconductor logo technology"
+            "anchor": "O desafio da proteção de conteúdos na era dos chatbots",
+            "query_en": "artificial intelligence data scraping concept"
           },
           {
-            "anchor": "Funcionamento e Vantagens",
-            "query_en": "Artificial intelligence video processing chip"
+            "anchor": "Conheça a Sans AI, a fonte resistente a máquinas",
+            "query_en": "RMIT University Melbourne campus"
+          },
+          {
+            "anchor": "Ser perfeitamente legível para leitores humanos.",
+            "query_en": "typography design on computer screen"
           }
         ]
       }
     },
     {
-      "id": "003a9afd-23de-4138-9f00-7b80f0689f2b",
-      "title": "Synopsys e Samsung SDI firmam parceria para simulação na fabricação de baterias",
+      "id": "33ce8159-90b3-4825-8716-2d2fca38f40c",
+      "title": "Quase 1.500 migrantes repatriados pela Malásia chegam a Mianmar",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Synopsys Samsung SDI battery manufacturing simulation",
+        "video_query_en": "Malaysia Myanmar migrant repatriation navy ships",
         "images": [
           {
-            "anchor": "Parceria estratégica no setor de baterias",
-            "query_en": "Synopsys and Samsung SDI battery partnership"
+            "anchor": "A chegada dos navios a Thanlyin",
+            "query_en": "Thanlyin port Myanmar navy ships"
           },
           {
-            "anchor": "Validação de projetos de equipamentos em ambiente virtual",
-            "query_en": "battery manufacturing simulation virtual environment"
+            "anchor": "O processo de repatriação da Malásia",
+            "query_en": "Anwar Ibrahim Malaysia prime minister"
           }
         ]
       }
     },
     {
-      "id": "f161d25f-75ef-4951-92e1-172939452729",
-      "title": "ADTechnology conquista contrato de ASIC no valor de 27,4 bilhões de wons com startup apoiada pela Samsung",
+      "id": "71415586-0a35-4b68-ae8d-1de5cd4f83f6",
+      "title": "‘A kinder place’: Sister of Osaka arson victim calls for dialogue in picture book",
+      "status": "error",
+      "error": "Categoria inválida retornada pelo Gemini: Sociedade"
+    },
+    {
+      "id": "6ed1f5a5-1375-42e8-af71-c154e4ab23e5",
+      "title": "Congresso dos EUA aprova projeto de financiamento para evitar paralisação federal no Natal",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "ADTechnology semiconductor ASIC chip development",
+        "video_query_en": "US Congress passes funding bill government shutdown",
         "images": [
           {
-            "anchor": "O contrato com a Euclyd",
-            "query_en": "Samsung semiconductor chip office building"
+            "anchor": "A Corrida Contra o Tempo em Washington",
+            "query_en": "US Capitol building Washington DC"
           },
           {
-            "anchor": "Divulgação oficial",
-            "query_en": "AI chip processor microchip technology"
+            "anchor": "Expectativa de Sanção Presidencial",
+            "query_en": "Donald Trump signing legislation"
+          },
+          {
+            "anchor": "Memória Recente e Impactos Evitados",
+            "query_en": "US federal workers protest shutdown"
           }
         ]
       }
     },
     {
-      "id": "4c42f475-f946-4c80-9b40-36651d51332b",
-      "title": "DEEPX prepara lançamento da plataforma de IA DX-Newton e do chip DX-M2 de 2nm para a CES 2027",
+      "id": "18fefe09-385e-4538-ba27-173ae3e23b88",
+      "title": "A solidão do poder na China de Xi Jinping rumo a 2027",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "DEEPX robotics AI platform DX-Newton CES 2027 Samsung 2nm chip",
+        "video_query_en": "Xi Jinping China fourth term political analysis",
         "images": [
           {
-            "anchor": "Novidades da DEEPX para a CES 2027",
-            "query_en": "CES Las Vegas convention center exhibition"
+            "anchor": "O cenário político rumo a 2027",
+            "query_en": "Xi Jinping Beijing China politics"
           },
           {
-            "anchor": "Exibição do chip DX-M2 de 2 nanômetros",
-            "query_en": "Samsung semiconductor microchip wafer fabrication"
+            "anchor": "Impacto de crises internacionais",
+            "query_en": "China economy energy trade Beijing"
+          },
+          {
+            "anchor": "Consolidação interna e expurgos",
+            "query_en": "Chinese Communist Party meeting Beijing"
           }
         ]
       }
     },
     {
-      "id": "8280f966-9e54-4908-80bd-edea97314bbc",
-      "title": "ROHM Lança o Kit de Inicialização Solist-AI para Avaliação de Inteligência Artificial em Borda",
+      "id": "3c3fa577-e756-4c8e-a2c4-8acee1bfc092",
+      "title": "Demanda chinesa por condomínios em Tóquio cai após endurecimento de regras de visto no Japão",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Tokyo real estate market Chinese investment housing trends",
+        "images": [
+          {
+            "anchor": "O impacto das novas regras de imigração",
+            "query_en": "Tokyo cityscape modern buildings real estate"
+          },
+          {
+            "anchor": "Queda acentuada nas transações de corretoras",
+            "query_en": "Tokyo real estate agency office interior"
+          },
+          {
+            "anchor": "Reflexos nos preços dos imóveis à beira-mar",
+            "query_en": "Tokyo waterfront condominiums architecture"
+          }
+        ]
+      }
+    },
+    {
+      "id": "f6a62e2b-9ff3-4e71-a0fa-d8457ff1d2b8",
+      "title": "Boom da inteligência artificial eleva número de startups promissoras no Japão a recorde de 19 empresas",
       "category": "Inteligência Artificial",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "ROHM Solist-AI starter kit edge AI evaluation",
+        "video_query_en": "Japan startup ecosystem artificial intelligence unicorn boom",
         "images": [
           {
-            "anchor": "Detalhes do Kit Solist-AI",
-            "query_en": "ROHM starter kit electronics hardware"
+            "anchor": "O impacto da inteligência artificial no mercado japonês",
+            "query_en": "Tokyo business district technology office building Japan"
           },
           {
-            "anchor": "Aplicações Práticas",
-            "query_en": "industrial equipment edge AI sensor"
+            "anchor": "Sete das dez principais startups do país estão diretamente ligadas ao segmento de inteligência artificial.",
+            "query_en": "Artificial intelligence technology software code screen Tokyo"
+          },
+          {
+            "anchor": "O total de empresas consideradas unicórnios ou candidatas de forte potencial atingiu o recorde de 19 organizações.",
+            "query_en": "Startup meeting investors Tokyo business presentation"
+          },
+          {
+            "anchor": "O salto de cinco novas companhias em relação ao ano anterior demonstra a aceleração do ecossistema.",
+            "query_en": "Japanese yen financial market growth chart technology"
+          },
+          {
+            "anchor": "Movimentações e perspectivas para as empresas locais",
+            "query_en": "Tokyo stock exchange trading floor modern building"
           }
         ]
       }
     },
     {
-      "id": "f661e460-6d6b-4469-9b2b-994300bd8fa1",
-      "title": "ASICLAND fecha contrato de US$ 16,5 milhões para desenvolver chip de IA com a Dnotitia",
+      "id": "406b0d7a-c16a-4706-a76f-7055d32e239f",
+      "title": "Japão endurece controle sobre a compra de terras sensíveis à segurança",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "ASICLAND AI chip development contract Dnotitia semiconductor",
+        "video_query_en": "Japan defense land purchase restrictions security",
         "images": [
           {
-            "anchor": "Detalhes do contrato e prazos",
-            "query_en": "semiconductor chip manufacturing facility cleanroom"
+            "anchor": "Novo sistema de permissões e transparência",
+            "query_en": "Japan Self-Defense Forces facility aerial view"
           },
           {
-            "anchor": "Foco em infraestrutura de IA de alto desempenho",
-            "query_en": "artificial intelligence server infrastructure hardware"
+            "anchor": "Contexto e motivações das novas regras",
+            "query_en": "Tokyo skyline government buildings Japan"
           }
         ]
       }
     },
     {
-      "id": "f9d103d5-e3ac-4248-82fe-30ddf933a1e0",
-      "title": "Corning Precision Materials Promotes Choi Jong-soon to Senior Vice President",
+      "id": "6a587b2f-0efb-477b-b49c-eff7bfb3c034",
+      "title": "Toyota corre risco de multas de emissão caso fique de fora de incentivos da UE para veículos elétricos",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Toyota EU electric vehicles emissions fines regulations",
+        "images": [
+          {
+            "anchor": "O impacto do projeto europeu para montadoras e fornecedores",
+            "query_en": "Toyota factory in France Europe"
+          },
+          {
+            "anchor": "Desafios regulatórios e o contexto internacional",
+            "query_en": "Toyota hybrid electric vehicle EU charging"
+          },
+          {
+            "anchor": "Movimentos recentes da indústria automotiva global",
+            "query_en": "Global automotive manufacturing assembly line"
+          }
+        ]
+      }
+    },
+    {
+      "id": "389eba94-7c4d-4f87-9d0b-89ece9ba4a46",
+      "title": "China's industrial edge blocks Southeast Asia's growth path",
       "status": "error",
-      "error": "Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      "error": "Categoria inválida retornada pelo Gemini: Economia"
     },
     {
-      "id": "bf2b7c71-3c7e-4736-b729-e3c0dbf90077",
-      "title": "ZEISS, CHA Biotech Sign MOU to Establish Imaging Center",
-      "status": "error",
-      "error": "Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
-    },
-    {
-      "id": "2c76fd07-1362-4559-9480-8eca481b5b51",
-      "title": "Panmnesia e OSS se unem para desenvolver bandeja de switches CXL para data centers de IA",
+      "id": "6ebfd6a8-550d-47e5-b849-a90788ed3faf",
+      "title": "Parque temático Junglia em Okinawa vai oferecer passe anual para impulsionar a frequência",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Compute Express Link CXL AI data centers Panmnesia OSS",
+        "video_query_en": "Junglia Okinawa theme park",
         "images": [
           {
-            "anchor": "Parceria Estratégica para o Futuro dos Data Centers",
-            "query_en": "AI data center server racks high performance computing"
+            "anchor": "Uma nova estratégia para atrair visitantes",
+            "query_en": "Junglia Okinawa theme park view"
           },
           {
-            "anchor": "Integração de Tecnologias Proprietárias",
-            "query_en": "Compute Express Link CXL hardware switch circuit board"
+            "anchor": "Benefícios incluídos no passe anual",
+            "query_en": "Junglia Okinawa theme park restaurant food"
+          },
+          {
+            "anchor": "Contexto e desafios do mercado de turismo",
+            "query_en": "Okinawa Japan tourism landscape"
           }
         ]
       }
     },
     {
-      "id": "ca404069-9bd9-4bc3-98fe-1ca2d885bba0",
-      "title": "Grandes Empresas de Defesa da Coreia do Sul Registram Crescimento de Dois Dígitos pelo Terceiro Ano Consecutivo",
+      "id": "47f2f4db-2b68-4020-b551-1191eda3521f",
+      "title": "O desafio do suporte social no Japão em meio ao endurecimento das regras de imigração",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "South Korea defense industry growth Hanwha Hyundai Rotem KAI",
+        "video_query_en": "Japan immigration policy foreign workers challenges",
         "images": [
           {
-            "anchor": "O Crescimento Contínuo no Setor de Defesa Sul-Coreano",
-            "query_en": "South Korean military defense exhibition technology"
+            "anchor": "O dilema demográfico e trabalhista",
+            "query_en": "Foreign nationals study Japanese at a language school in Ibaraki prefecture"
           },
           {
-            "anchor": "As Principais Empresas Envolvidas",
-            "query_en": "South Korea defense companies headquarters"
+            "anchor": "Desafios estruturais e regionais",
+            "query_en": "Foreign workers in Japan construction industry"
           },
           {
-            "anchor": "Hanwha Group",
-            "query_en": "Hanwha defense military equipment artillery"
+            "anchor": "O impacto econômico e educacional",
+            "query_en": "International students in Tokyo Japan"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1580eb9e-5524-4064-b285-0b50ada4713f",
+      "title": "Investigação de baterias nos EUA ameaça cadeias de suprimentos da China e da Ásia",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "US commerce department battery investigation tariffs China",
+        "images": [
+          {
+            "anchor": "O impacto nas cadeias de suprimentos da Ásia",
+            "query_en": "Lithium-ion battery manufacturing line factory China"
           },
           {
-            "anchor": "LIG Defense & Aerospace (D&A)",
-            "query_en": "LIG Nex1 defense aerospace technology"
+            "anchor": "China",
+            "query_en": "Industrial battery production facility China"
           },
           {
-            "anchor": "Hyundai Rotem",
-            "query_en": "Hyundai Rotem K2 Black Panther tank"
+            "anchor": "Fornecedores asiáticos",
+            "query_en": "Asian technology supply chain manufacturing electronic components"
           },
           {
-            "anchor": "Korea Aerospace Industries (KAI)",
-            "query_en": "Korea Aerospace Industries fighter jet aircraft"
+            "anchor": "Contexto das políticas comerciais e tensões bilaterais",
+            "query_en": "US Department of Commerce building Washington DC"
+          }
+        ]
+      }
+    },
+    {
+      "id": "711372b7-f568-43dd-b9d3-c00c2978c513",
+      "title": "Cinco passeios de um dia a partir de Quioto para fugir das multidões",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "day trips from Kyoto to escape the crowds Japan travel",
+        "images": [
+          {
+            "anchor": "Uji",
+            "query_en": "Uji river Japan historic tea houses"
           },
           {
-            "anchor": "Fatores Impulsionadores das Vendas",
-            "query_en": "modern military tanks and artillery systems"
+            "anchor": "Ine",
+            "query_en": "Ine fishing village funaya boat houses Japan"
+          },
+          {
+            "anchor": "Ohara",
+            "query_en": "Ohara Kyoto moss gardens temples"
+          },
+          {
+            "anchor": "- Uji: a 30 minutos de trem, famosa pelo Rio Uji, casas de chá tradicionais e cultivo de matcha.",
+            "query_en": "Japanese matcha tea house Uji"
+          },
+          {
+            "anchor": "- Ine: vilarejo de pescadores conhecido pelas tradicionais garagens de barcos funaya à beira d'água.",
+            "query_en": "Ine boathouses funaya Japan coast"
+          },
+          {
+            "anchor": "- Ohara: refúgio montanhoso ideal para explorar jardins tranquilos e templos cercados de musgo.",
+            "query_en": "Sanzen-in temple Ohara moss garden"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a53136c5-8fa3-4bef-8846-0dc82a9091a9",
+      "title": "Viral Chinese app lets users crowdsource opinions on impulse buys",
+      "status": "error",
+      "error": "Categoria inválida retornada pelo Gemini: Startups"
+    },
+    {
+      "id": "5f61402b-10a2-4808-b671-604f1e9d3ede",
+      "title": "Cofundador da Fadu evita comentar sobre planos de venda de fatia de 8,9% na empresa",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Fadu semiconductor company Korea",
+        "images": [
+          {
+            "anchor": "Movimentações recentes no cenário corporativo",
+            "query_en": "corporate business office building Seoul"
+          },
+          {
+            "anchor": "A resposta sobre a participação acionária",
+            "query_en": "stock market trading board finance"
+          },
+          {
+            "anchor": "Em agosto, Lee Ji-hyo estabeleceu uma nova empresa no mercado.",
+            "query_en": "businessman working on startup company"
+          }
+        ]
+      }
+    },
+    {
+      "id": "5940d550-70b9-49f3-a4f1-fb49391a2886",
+      "title": "Sigetronics muda de controle e passa para as mãos de fabricante de cosméticos após anos de prejuízo",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Sigetronics KOSDAQ acquisition cosmetics manufacturer",
+        "images": [
+          {
+            "anchor": "Mudança de controle acionário",
+            "query_en": "KOSDAQ stock market building Seoul South Korea"
+          },
+          {
+            "anchor": "Histórico financeiro e desafios",
+            "query_en": "business loss financial chart declining"
+          }
+        ]
+      }
+    },
+    {
+      "id": "6d425fb9-5175-4504-8b27-9f979c029ecc",
+      "title": "Bolsa de Valores da Coreia recebeu dados de vendas baixas antes da abertura de capital da Fadu",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Korea Exchange IPO Fadu stock market regulation",
+        "images": [
+          {
+            "anchor": "O volume de vendas de curto prazo",
+            "query_en": "financial documents charts sales data"
+          },
+          {
+            "anchor": "A projeção anual para o comitê de listagem",
+            "query_en": "stock exchange trading floor financial district"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2906cd92-bb81-451d-968d-b1f3c7dee7c1",
+      "title": "JWMT ingressa no mercado de substratos de vidro para semicondutores",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "semiconductor glass substrate manufacturing technology",
+        "images": [
+          {
+            "anchor": "Mudança de Controle Acionário",
+            "query_en": "corporate business meeting acquisition"
+          },
+          {
+            "anchor": "Expansão Tecnológica e de Mercado",
+            "query_en": "semiconductor glass substrate technology"
+          }
+        ]
+      }
+    },
+    {
+      "id": "5f6e4b82-b11b-43dd-9942-45fed6f6c7bd",
+      "title": "Kolon Industries realiza seu primeiro evento voltado para fornecedores em Seul",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Kolon Industries supplier day Seoul corporate event",
+        "images": [
+          {
+            "anchor": "Fortalecimento de parcerias estratégicas",
+            "query_en": "Kolon One and Only Tower Magok Seoul corporate building"
+          }
+        ]
+      }
+    },
+    {
+      "id": "9d1243fd-36ba-4ba7-ba07-cb097338e24b",
+      "title": "DEEPX conquista prêmio máximo no programa IP-R&D Excellence Program de 2026",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "DEEPX AI semiconductor patent analysis IP-R&D",
+        "images": [
+          {
+            "anchor": "Reconhecimento em Inovação e Propriedade Intelectual",
+            "query_en": "DEEPX semiconductor company logo and office"
+          },
+          {
+            "anchor": "Estratégia de Desenvolvimento de IA",
+            "query_en": "AI semiconductor chip technology futuristic"
+          },
+          {
+            "anchor": "Comércio e Tecnologia: A empresa recebeu reconhecimento oficial relacionado ao setor comercial e tecnológico.",
+            "query_en": "business award ceremony technology trophy"
+          }
+        ]
+      }
+    },
+    {
+      "id": "59f0757c-5fcf-40b6-ac67-bb127a701e81",
+      "title": "Wonik Group promove segundo filho Lee Kyu-min e filha Lee Min-kyung a cargos executivos",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Wonik Group corporate structure leadership",
+        "images": [
+          {
+            "anchor": "Reorganização na Wonik IPS",
+            "query_en": "Wonik IPS semiconductor equipment facility"
+          },
+          {
+            "anchor": "Mudanças na Wonik H&X",
+            "query_en": "Wonik HX corporate building office"
+          },
+          {
+            "anchor": "Contexto da Governança",
+            "query_en": "South Korea corporate headquarters business meeting"
+          }
+        ]
+      }
+    },
+    {
+      "id": "12dbe610-e94c-4ec3-9e94-0d90512aa510",
+      "title": "HyperAccel aumenta preço de lançamento do chip Bertha em até 50% devido à alta nos custos de memória",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "HyperAccel Bertha AI inference chip memory costs",
+        "images": [
+          {
+            "anchor": "O impacto do encarecimento dos semicondutores",
+            "query_en": "semiconductor memory chips manufacturing"
+          },
+          {
+            "anchor": "Mudanças na estratégia inicial",
+            "query_en": "artificial intelligence microchip hardware"
+          }
+        ]
+      }
+    },
+    {
+      "id": "74a44fcc-517d-4e00-b604-6f46584ff6d0",
+      "title": "Foosung fecha acordo de cinco anos para fornecer AHF à japonesa Stella Chemifa",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Foosung Stella Chemifa hydrogen fluoride supply deal",
+        "images": [
+          {
+            "anchor": "Acordo Estratégico de Longo Prazo",
+            "query_en": "chemical manufacturing facility industrial plant"
+          },
+          {
+            "anchor": "Uma Reviravolta na Cadeia de Suprimentos",
+            "query_en": "global supply chain logistics containers industrial"
+          },
+          {
+            "anchor": "O Papel da Stella Chemifa no Mercado",
+            "query_en": "high purity chemical laboratory equipment research"
+          }
+        ]
+      }
+    },
+    {
+      "id": "302d6ecd-d220-438a-b520-3bea0ef180c0",
+      "title": "Doosan inicia construção de nova fábrica de CCL para Inteligência Artificial na Tailândia com foco em produção em 2028",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Doosan AI CCL plant Thailand groundbreaking",
+        "images": [
+          {
+            "anchor": "Foco na produção em massa para o segundo trimestre de 2028",
+            "query_en": "Doosan factory construction site industrial park Thailand"
+          },
+          {
+            "anchor": "Detalhes do projeto industrial",
+            "query_en": "Copper clad laminate CCL manufacturing technology"
           }
         ]
       }
@@ -567,7 +652,7 @@
       "id": "7a4a1256-147a-4ac8-a5db-6baacb756473",
       "title": "‘Wednesday’ Cast Officially Hints at Series End",
       "status": "error",
-      "error": "Gemini 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+      "error": "Categoria inválida retornada pelo Gemini: Séries e Animações"
     },
     {
       "id": "dfc534e9-48bd-4148-9dce-c8cd6502e19f",
@@ -589,9 +674,22 @@
     },
     {
       "id": "86b679c0-6f60-494b-964f-d3c62ceb6650",
-      "title": "CBS Previews The End Of An Era For Kayce Dutton",
-      "status": "error",
-      "error": "Categoria inválida retornada pelo Gemini: Séries e Animações"
+      "title": "CBS Previews The End Of An Era For Kayce Dutton in Marshals Season 2",
+      "category": "Filmes, Séries e Animações",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Marshals season 2 Kayce Dutton CBS preview",
+        "images": [
+          {
+            "anchor": "Resgate e Consequências na Estreia",
+            "query_en": "Kayce Dutton Marshals season 2"
+          },
+          {
+            "anchor": "Mudanças e Novos Rumos para Kayce Dutton",
+            "query_en": "Luke Grimes Marshals CBS"
+          }
+        ]
+      }
     },
     {
       "id": "cfcec98c-5260-41d2-b922-fad6b3189c2e",
@@ -601,9 +699,34 @@
     },
     {
       "id": "76901e94-919c-4707-9837-6f1cd19c2243",
-      "title": "Netflix’s The Diplomat S4 Release Avoiding Major TV Streaming Complaint Detailed By Series Creator",
-      "status": "error",
-      "error": "Categoria inválida retornada pelo Gemini: Séries e Animações"
+      "title": "Criadora de The Diplomat detalha como a série da Netflix evita grande reclamação do streaming",
+      "category": "Filmes, Séries e Animações",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "The Diplomat Netflix interview Debora Cahn season 4",
+        "images": [
+          {
+            "anchor": "O desafio de manter lançamentos anuais",
+            "query_en": "Debora Cahn The Diplomat interview"
+          },
+          {
+            "anchor": "Um feito cada vez mais raro no streaming",
+            "query_en": "The Diplomat season 4 Netflix Keri Russell"
+          },
+          {
+            "anchor": "O contraste com outras produções populares",
+            "query_en": "Wednesday Netflix season 2"
+          },
+          {
+            "anchor": "Recepção crítica e impacto na audiência",
+            "query_en": "The Diplomat season 3 Keri Russell Rufus Sewell"
+          },
+          {
+            "anchor": "O que esperar da quarta temporada",
+            "query_en": "Allison Janney Grace Penn The Diplomat"
+          }
+        ]
+      }
     },
     {
       "id": "f32771ef-c793-4c6e-a958-a018f5ca6be3",
@@ -613,15 +736,65 @@
     },
     {
       "id": "886bf927-3d4d-460b-8e88-371a2ce98f8f",
-      "title": "Over 12 Major Easter Eggs, Comics References, And DCU Ties In Lanterns' Season Finale",
-      "status": "error",
-      "error": "Categoria inválida retornada pelo Gemini: Séries e Animações"
+      "title": "Os Maiores Easter Eggs, Referências e Conexões com o DCU no Final de Temporada de Lanterns",
+      "category": "Filmes, Séries e Animações",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Lanterns season finale HBO Easter eggs and DCU connections",
+        "images": [
+          {
+            "anchor": "O Segredo da Pele de Hal Jordan",
+            "query_en": "Hal Jordan Kyle Chandler Lanterns HBO"
+          },
+          {
+            "anchor": "As Rachaduras no Lanterna",
+            "query_en": "Green Lantern power ring yellow energy DCU"
+          },
+          {
+            "anchor": "A Força Mais Poderosa do Universo",
+            "query_en": "Sinestro Green Lantern corps DC comics"
+          },
+          {
+            "anchor": "A Promessa de Ressurreição e o Paralelo com Rebirth",
+            "query_en": "Green Lantern Rebirth comic book art"
+          },
+          {
+            "anchor": "Programação versus Criação",
+            "query_en": "John Stewart Aaron Pierre Lanterns HBO"
+          }
+        ]
+      }
     },
     {
       "id": "81a2d48f-210b-4395-b6a2-5a1f70f31da9",
-      "title": "5 Best New HBO Max Series To Watch This Week (October 5–9, 2026)",
-      "status": "error",
-      "error": "Categoria inválida retornada pelo Gemini: Séries e Animações"
+      "title": "As 5 Melhores Séries Para Assistir na HBO Max Esta Semana (5 a 9 de Outubro de 2026)",
+      "category": "Filmes, Séries e Animações",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "HBO Max best new shows October 2026 Lanterns War",
+        "images": [
+          {
+            "anchor": "Youth",
+            "query_en": "Sharon Hogan Youth HBO series"
+          },
+          {
+            "anchor": "Scariest House In America",
+            "query_en": "Scariest House in America Retta"
+          },
+          {
+            "anchor": "Get Jiro",
+            "query_en": "Get Jiro Anthony Bourdain graphic novel adult swim"
+          },
+          {
+            "anchor": "Lanterns",
+            "query_en": "Lanterns DC series Aaron Pierre Kyle Chandler"
+          },
+          {
+            "anchor": "War",
+            "query_en": "War HBO series Dominic West Sienna Miller"
+          }
+        ]
+      }
     }
   ]
 }
