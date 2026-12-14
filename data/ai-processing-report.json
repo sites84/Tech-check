@@ -1,735 +1,680 @@
 {
-  "updated_at": "2026-12-14T01:08:00.005Z",
+  "updated_at": "2026-12-14T15:51:15.177Z",
   "model": "gemini-3.5-flash-lite",
   "processed": [
     {
-      "id": "c76814ab-e925-45a3-82fc-4eb3bec080f9",
-      "title": "Putin set out to capture Ukraine. Now he’s trying to destroy it.",
+      "id": "ffe8df90-f18f-4666-be5d-3494d4a90405",
+      "title": "Fukushima cuts cat euthanasia with help from private rescue groups",
       "status": "error",
-      "error": "Categoria inválida retornada pelo Gemini: Guerra"
+      "error": "Categoria inválida retornada pelo Gemini: Sociedade"
     },
     {
-      "id": "9aa5488c-350d-4ee8-bc10-04710cabd957",
-      "title": "Acordo da Netflix para a Copa do Mundo eleva a aposta do streaming nos esportes",
-      "category": "Empresas",
+      "id": "dc647951-7296-4778-9ce6-9f2bf56b0bef",
+      "title": "O futuro promissor da patinação artística japonesa após domínio histórico na Final do Grand Prix",
+      "category": "Games",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Netflix World Cup streaming rights broadcast",
+        "video_query_en": "Japan figure skating Grand Prix Final dominant showing",
         "images": [
           {
-            "anchor": "## A expansão do streaming nos grandes eventos esportivos",
-            "query_en": "Netflix streaming office building"
+            "anchor": "Um momento histórico para o esporte no Japão",
+            "query_en": "Japan figure skating team Grand Prix Final podium"
           },
           {
-            "anchor": "- Copa do Mundo Feminina de 2027:",
-            "query_en": "Womens World Cup soccer stadium match"
-          },
-          {
-            "anchor": "- Copa do Mundo Feminina de 2031:",
-            "query_en": "Womens soccer players celebrating goal"
-          },
-          {
-            "anchor": "- Copa do Mundo Masculina de 2030:",
-            "query_en": "FIFA World Cup trophy stadium"
-          },
-          {
-            "anchor": "- Copa do Mundo Masculina de 2034:",
-            "query_en": "Soccer match broadcast stadium lights"
-          },
-          {
-            "anchor": "## O fim da era da televisão aberta",
-            "query_en": "Fox Sports broadcast studio television"
+            "anchor": "Sinais de um futuro brilhante",
+            "query_en": "Japanese figure skater competing at Grand Prix"
           }
         ]
       }
     },
     {
-      "id": "6e47c167-43c3-4e88-9b85-d108f525bead",
-      "title": "China afirma que não permitirá o ressurgimento do militarismo japonês",
-      "category": "Empresas",
+      "id": "d2b76bc6-974b-4caa-9f95-a3159b32e990",
+      "title": "Arashi é escolhido como o kanji de 2026 no Japão após um ano de fortes emoções",
+      "category": "Filmes, Séries e Animações",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "China Vice Premier Liu Guozhong Nanjing incident speech",
+        "video_query_en": "Japan kanji of the year announcement Arashi 2026",
         "images": [
           {
-            "anchor": "Discurso em memorial e o aviso a Tóquio",
-            "query_en": "Liu Guozhong Chinese Vice Premier"
+            "anchor": "A escolha do kanji do ano",
+            "query_en": "Japan Kanji of the Year announcement calligraphy"
           },
           {
-            "anchor": "A persistência da influência militarista",
-            "query_en": "Nanjing Massacre Memorial Hall China"
+            "anchor": "Fim de uma era na música e grandes momentos no esporte",
+            "query_en": "Arashi Japanese idol group concert"
+          },
+          {
+            "anchor": "Jogos Olímpicos de Inverno de Milão-Cortina",
+            "query_en": "Winter Olympics athletes celebrating medal"
+          },
+          {
+            "anchor": "Copa do Mundo de Futebol",
+            "query_en": "World Cup soccer stadium match"
+          },
+          {
+            "anchor": "Jogos Asiáticos",
+            "query_en": "Asian Games stadium opening ceremony"
+          },
+          {
+            "anchor": "Desafios climáticos, sociais e o sucesso na televisão",
+            "query_en": "Japanese TV drama broadcast production"
           }
         ]
       }
     },
     {
-      "id": "ceef6459-d2d6-46d3-a497-172c2243b8f1",
-      "title": "Trump afirma que Putin participará da cúpula do G20 por Zoom enquanto Zelenskyy fica de fora",
+      "id": "53f96cf1-aa1c-42ce-ba41-6a0c95ca6ba6",
+      "title": "Como as potências médias estão redefinindo a segurança na Ásia",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Donald Trump Vladimir Putin G20 Zoom Zelenskyy",
+        "video_query_en": "Asia security network middle powers US China rivalry",
         "images": [
           {
-            "anchor": "A Participação Virtual de Vladimir Putin",
-            "query_en": "Vladimir Putin virtual meeting screen"
+            "anchor": "O novo cenário geopolítico em Shenzhen",
+            "query_en": "Shenzhen city skyline China"
           },
           {
-            "anchor": "A Situação de Volodymyr Zelenskyy",
-            "query_en": "Volodymyr Zelenskyy speech press conference"
+            "anchor": "Canhões, tribunais e cooperação",
+            "query_en": "International law courtroom gavel"
           },
           {
-            "anchor": "Contexto Político e Promessas de Paz",
-            "query_en": "Donald Trump Air Force One Palm Beach"
+            "anchor": "A evolução do sistema hub-and-spoke",
+            "query_en": "Global diplomatic conference meeting"
+          },
+          {
+            "anchor": "Alianças bilaterais tradicionais lideradas por Washington no centro da segurança regional.",
+            "query_en": "US Capitol building Washington DC"
+          },
+          {
+            "anchor": "Relações diretas entre potências médias para complementar a estrutura existente.",
+            "query_en": "Asian leaders handshake summit"
+          },
+          {
+            "anchor": "Parcerias emergentes que formam uma rede de suporte ao redor do sistema tradicional.",
+            "query_en": "Geopolitical network map Asia"
+          },
+          {
+            "anchor": "Construindo uma rede de segurança resiliente",
+            "query_en": "Tokyo Japan modern skyline"
           }
         ]
       }
     },
     {
-      "id": "8deaebf4-c626-481d-8c0a-738f244cd62d",
-      "title": "Aliados europeus avaliam que entrada da Ucrânia na OTAN é a opção de segurança mais viável",
+      "id": "c03d746d-01df-43db-83d2-3ea375b8227f",
+      "title": "Sequestro mortal reduz esperanças do Paquistão na mineração de Reko Diq",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Ukraine NATO membership security guarantee European allies",
+        "video_query_en": "Barrick Mining Pakistan Reko Diq project Balochistan",
         "images": [
           {
-            "anchor": "A avaliação de segurança dos aliados europeus",
-            "query_en": "European allies meeting NATO flags"
+            "anchor": "O ambicioso projeto de Reko Diq",
+            "query_en": "copper and gold mining landscape Pakistan"
           },
           {
-            "anchor": "Custos e tamanho do exército sob a proteção da OTAN",
-            "query_en": "Ukrainian military troops training"
+            "anchor": "Riquezas e financiamento internacional",
+            "query_en": "heavy mining machinery gold copper"
           },
           {
-            "anchor": "Comparação com opções alternativas de segurança",
-            "query_en": "US and European leaders press conference diplomacy"
+            "anchor": "Tensões locais e o desafio da segurança",
+            "query_en": "Balochistan landscape Pakistan mountains"
           }
         ]
       }
     },
     {
-      "id": "276b35a9-4850-47a6-8258-4ed50fd75f69",
-      "title": "Japão e União Europeia vão aprofundar cooperação em segurança econômica",
+      "id": "fc6b8a12-4c76-45c5-b1af-d525498f68c8",
+      "title": "Tóquio mantém a segunda posição enquanto Seul supera Singapura em ranking global de cidades",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Japan EU economic security electric vehicles G20",
+        "video_query_en": "Tokyo global city ranking Mori Foundation Seoul Singapore",
         "images": [
           {
-            "anchor": "Encontro na Cúpula do G20 em Miami",
-            "query_en": "G20 summit venue Miami"
+            "anchor": "O cenário do ranking global de cidades",
+            "query_en": "Tokyo cityscape skyline aerial view"
           },
           {
-            "anchor": "O Impasse sobre os Veículos Elétricos",
-            "query_en": "electric vehicle manufacturing line"
+            "anchor": "O desempenho das cidades japonesas",
+            "query_en": "Osaka Japan urban landscape"
           }
         ]
       }
     },
     {
-      "id": "239700f7-abc7-4a2c-a4c6-93b99b091325",
-      "title": "As esperanças de Trump para um espetáculo no G20 enfraquecem com a ausência de principais líderes globais",
-      "category": "Empresas",
+      "id": "2d476e53-411c-44a8-a97a-347ec35d15eb",
+      "title": "Líder de grupo criminoso conhecido como \"Luffy\" é condenado à morte no Japão",
+      "category": "Segurança",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Donald Trump G20 summit Florida missing leaders",
+        "video_query_en": "Luffy crime group trial Japan death penalty Yuki Watanabe",
         "images": [
           {
-            "anchor": "O início da cúpula do G20 na Flórida",
-            "query_en": "Donald Trump G20 summit Florida"
+            "anchor": "Condenação inédita em Tribunal de Tóquio",
+            "query_en": "Tokyo District Court building exterior"
           },
           {
-            "anchor": "Ausências de líderes de destaque",
-            "query_en": "Vladimir Putin remote meeting G20"
+            "anchor": "Atuação a distância a partir das Filipinas",
+            "query_en": "Manila Philippines cityscape"
           },
           {
-            "anchor": "Acordos comerciais e de inteligência artificial em baixa",
-            "query_en": "G20 trade and artificial intelligence meetings"
-          },
-          {
-            "anchor": "Promessas de investimentos e ceticismo",
-            "query_en": "Global investment summit meeting room"
+            "anchor": "Conexão com o fenômeno tokuryū",
+            "query_en": "Japanese police investigation press conference"
           }
         ]
       }
     },
     {
-      "id": "0b5cb8b4-a450-4548-b674-69bacd283089",
-      "title": "Takaichi busca convencer Trump sobre gastos de defesa do Japão no G20",
+      "id": "b844e1b2-fdd3-4b9f-bfb5-f610f0d68a7d",
+      "title": "Koizumi anuncia inspeção especial sobre morte de oficial das Forças de Auto-Defesa do Japão",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Sanae Takaichi Donald Trump G20 defense spending",
+        "video_query_en": "Shinjiro Koizumi Japan Defense Ministry announcement",
         "images": [
           {
-            "anchor": "Expectativas para a Cúpula do G20",
-            "query_en": "Group of 20 summit leaders meeting"
+            "anchor": "O Anúncio da Inspeção Especial",
+            "query_en": "Shinjiro Koizumi press conference Tokyo"
           },
           {
-            "anchor": "Encontro bilateral direto entre Sanae Takaichi e Donald Trump agendado em meio aos debates da cúpula.",
-            "query_en": "Sanae Takaichi prime minister Japan"
+            "anchor": "Detalhes da Investigação Policial",
+            "query_en": "Japan Ground Self Defense Force uniform"
           },
           {
-            "anchor": "Foco central nas diretrizes de gastos militares do Japão para o horizonte de cinco anos.",
-            "query_en": "Japan Self Defense Forces equipment"
+            "anchor": "O Apelo da Família e a Posição do Governo",
+            "query_en": "Japanese Ministry of Defense building Tokyo"
           },
           {
-            "anchor": "Discussões voltadas para responder às demandas de Washington sobre o financiamento de defesa de aliados.",
-            "query_en": "US Japan alliance military cooperation"
+            "anchor": "Abrangência das Apurações Oficiais",
+            "query_en": "Japan Self Defense Forces press briefing"
           }
         ]
       }
     },
     {
-      "id": "47303ffe-82a6-4e5e-ad2c-2fe549bd6400",
-      "title": "Agência financeira máxima do Japão adotará inspetor de inteligência artificial na fiscalização",
+      "id": "55c91bb8-ebab-4d2f-9f8e-3c1315ce99f2",
+      "title": "Governo japonês dificilmente incluirá exceção aos princípios não nucleares",
+      "category": "Segurança",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Japan nonnuclear principles security documents",
+        "images": [
+          {
+            "anchor": "O panorama da revisão de segurança",
+            "query_en": "Japanese government building Tokyo"
+          },
+          {
+            "anchor": "Apresentação do esboço oficial",
+            "query_en": "Liberal Democratic Party Japan meeting"
+          }
+        ]
+      }
+    },
+    {
+      "id": "3015c88d-d95b-4948-8119-ba83a01b262a",
+      "title": "Príncipe Hitachi do Japão é hospitalizado após diagnóstico de infarto cerebral",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Prince Hitachi hospitalized cerebral infarction Imperial Household Agency",
+        "images": [
+          {
+            "anchor": "Internação e Diagnóstico Médico",
+            "query_en": "Cancer Institute Hospital Tokyo"
+          },
+          {
+            "anchor": "Cronologia dos Sintomas e Atendimento",
+            "query_en": "Imperial Household Agency Tokyo"
+          }
+        ]
+      }
+    },
+    {
+      "id": "9b4b03d1-b88c-4d8b-b063-b675f4550e89",
+      "title": "Ferrovia construída pela China na Malásia destaca laços estreitos e preocupações com dívida",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "East Coast Rail Link Malaysia China railway opening",
+        "images": [
+          {
+            "anchor": "A inauguração do projeto e os laços bilaterais",
+            "query_en": "Anwar Ibrahim China railway opening ceremony"
+          },
+          {
+            "anchor": "Impacto econômico e riscos financeiros",
+            "query_en": "East Coast Rail Link train Malaysia"
+          },
+          {
+            "anchor": "O contexto regional de ferrovias financiadas pela China",
+            "query_en": "ASEAN high speed railway China Belt and Road"
+          }
+        ]
+      }
+    },
+    {
+      "id": "8bc9ce18-52cd-42a9-a488-3b1c83062b48",
+      "title": "Japão aprova corte de impostos sobre alimentos por dois anos em meio a pressões fiscais",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Japan food consumption tax cut Sanae Takaichi economy",
+        "images": [
+          {
+            "anchor": "A aprovação da nova política econômica no Japão",
+            "query_en": "Japanese parliament building Tokyo exterior"
+          },
+          {
+            "anchor": "Ceticismo de economistas e dúvidas sobre os preços",
+            "query_en": "supermarket grocery shopping Japan Tokyo"
+          }
+        ]
+      }
+    },
+    {
+      "id": "6a971578-6b49-4574-89af-529716ab0e5a",
+      "title": "Ações da Great Wall Motor disparam após subsídio de US$ 625 milhões no exterior",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Great Wall Motor cars factory overseas subsidy",
+        "images": [
+          {
+            "anchor": "Impacto financeiro e o mistério da origem",
+            "query_en": "Great Wall Motor SUV factory China"
+          },
+          {
+            "anchor": "Contexto de expansão e concorrência internacional",
+            "query_en": "Chinese cars export cargo port"
+          },
+          {
+            "anchor": "Fatores que impulsionam o setor automotivo chinês",
+            "query_en": "Great Wall Motor vehicle lineup"
+          }
+        ]
+      }
+    },
+    {
+      "id": "6f876484-517b-4db3-8d10-5dfd5a890aed",
+      "title": "Cúpula entre Trump e Xi pode comprar tempo, mas tensões profundas ameaçam 2027",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Trump and Xi Jinping summit trade relations semiconductors",
+        "images": [
+          {
+            "anchor": "O cenário de cúpulas e o horizonte de 2027",
+            "query_en": "Donald Trump and Xi Jinping summit meeting"
+          },
+          {
+            "anchor": "Disputas tecnológicas e o impasse dos semicondutores",
+            "query_en": "advanced computer chips semiconductor manufacturing"
+          },
+          {
+            "anchor": "- O fracasso recente nas negociações de segurança em Inteligência Artificial entre Estados Unidos e China, prejudicadas diretamente por novas restrições americanas ao envio de chips avançados.",
+            "query_en": "artificial intelligence microchip processor hardware"
+          },
+          {
+            "anchor": "- A manutenção de barreiras comerciais e o labirinto de licenciamento rigoroso imposto pela China sobre minerais e terras raras, essenciais para a indústria tecnológica global.",
+            "query_en": "rare earth elements metals mining industry"
+          },
+          {
+            "anchor": "- A extensão de tréguas comerciais pontuais, que incluem alívio tarifário mútuo sobre cerca de 30 bilhões de dólares em mercadorias não sensíveis de cada lado, como enfeites de Natal e madeira.",
+            "query_en": "cargo shipping containers port logistics trade"
+          },
+          {
+            "anchor": "Desafios econômicos e barreiras tarifárias",
+            "query_en": "global stock market trading floor economy"
+          },
+          {
+            "anchor": "Perspectivas diplomáticas e avisos corporativos",
+            "query_en": "corporate business handshake meeting boardroom"
+          }
+        ]
+      }
+    },
+    {
+      "id": "348874de-9630-4578-a325-3dae74e3ef57",
+      "title": "Sun PhuQuoc Air fecha acordo de US$ 19,5 bilhões com a Boeing para aquisição de jatos 777X",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Boeing 777X flight test and commercial operations",
+        "images": [
+          {
+            "anchor": "A expansão acelerada da Sun PhuQuoc Air",
+            "query_en": "Boeing 777X aircraft in flight"
+          },
+          {
+            "anchor": "Planos ambiciosos de conexões internacionais",
+            "query_en": "Phu Quoc island Vietnam aerial view"
+          },
+          {
+            "anchor": "O impacto no mercado de aviação asiático",
+            "query_en": "Commercial airplane parked at airport gate"
+          }
+        ]
+      }
+    },
+    {
+      "id": "e1c41afb-9c00-4ec4-b705-a8a603f964f0",
+      "title": "Empresário japonês retorna ao Japão após cumprir pena por espionagem na China",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Japan businessman released China spy sentence Astellas Pharma",
+        "images": [
+          {
+            "anchor": "O Retorno ao Japão",
+            "query_en": "Japanese embassy Beijing exterior"
+          },
+          {
+            "anchor": "O Contexto das Detenções na China",
+            "query_en": "Beijing skyline city view"
+          },
+          {
+            "anchor": "Tensões Diplomáticas e Relações Bilaterais",
+            "query_en": "Japan China flags diplomatic meeting"
+          }
+        ]
+      }
+    },
+    {
+      "id": "f463a16e-4976-4871-a2f5-4149a3d00454",
+      "title": "Diplomatas do BRICS duvidam que Cúpula do G20 em Miami alcance consenso",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "G20 summit Miami Donald Trump BRICS diplomats",
+        "images": [
+          {
+            "anchor": "O contexto da Cúpula do G20 em Miami",
+            "query_en": "G20 summit Miami skyline event"
+          },
+          {
+            "anchor": "Ceticismo entre os diplomatas do BRICS",
+            "query_en": "BRICS diplomats meeting international relations"
+          },
+          {
+            "anchor": "O contraponto com a conferência do BRICS na Índia",
+            "query_en": "BRICS conference India summit"
+          }
+        ]
+      }
+    },
+    {
+      "id": "5a05ce2b-54dd-4536-beca-a98f374f1a7b",
+      "title": "Nissan aposta no clássico Skyline para reconquistar fãs e revitalizar sua marca",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Nissan Skyline new model reveal Tokyo Ivan Espinosa",
+        "images": [
+          {
+            "anchor": "O contexto de desafios e reestruturação",
+            "query_en": "Nissan headquarters Tokyo building"
+          },
+          {
+            "anchor": "Iniciativas recentes da montadora",
+            "query_en": "Nissan factory production line"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d159d241-adf1-4501-b749-879bfd7c7e23",
+      "title": "Volkswagen perde recurso fiscal de US$ 1,25 bilhão na Índia e vê investimentos ameaçados",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Volkswagen India tax case import duties dispute",
+        "images": [
+          {
+            "anchor": "O impacto nos investimentos na Índia",
+            "query_en": "Volkswagen factory in India automotive manufacturing"
+          },
+          {
+            "anchor": "Detalhes da disputa judicial",
+            "query_en": "Indian court building legal justice system"
+          },
+          {
+            "anchor": "Contexto do mercado automotivo asiático",
+            "query_en": "Modern cars dealership automotive market Asia"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2c2af75b-3ce7-44f9-99de-6927b9492b4e",
+      "title": "Panasonic desiste de abertura de capital planejada para a unidade americana Blue Yonder",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Panasonic Blue Yonder supply chain software",
+        "images": [
+          {
+            "anchor": "Mudança de rota estratégica",
+            "query_en": "Panasonic Holdings corporate headquarters Osaka"
+          },
+          {
+            "anchor": "O histórico da aquisição",
+            "query_en": "Blue Yonder supply chain technology solutions"
+          },
+          {
+            "anchor": "Contexto e desafios corporativos",
+            "query_en": "Tokyo Stock Exchange building exterior"
+          }
+        ]
+      }
+    },
+    {
+      "id": "3e835e44-5fda-49a3-91c8-d9ce5dd4b421",
+      "title": "Microsoft encontra segunda vulnerabilidade no IIS e afeta mais de 2.700 organizações",
+      "category": "Segurança",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Microsoft IIS vulnerability security patch emergency",
+        "images": [
+          {
+            "anchor": "Impacto nas Organizações Afetadas",
+            "query_en": "Microsoft IIS server security vulnerability data center"
+          },
+          {
+            "anchor": "Resposta e Medidas de Mitigação",
+            "query_en": "Cybersecurity emergency patch update computer screen"
+          }
+        ]
+      }
+    },
+    {
+      "id": "981b05c2-0bf4-469c-802b-c5ba6f1908c2",
+      "title": "IBM Mira a Marca de 5 Bilhões de Dólares em Pedidos de Computação Quântica até 2030",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "IBM quantum computing business strategy investor event",
+        "images": [
+          {
+            "anchor": "Projeções Financeiras e Metas para a Próxima Década",
+            "query_en": "IBM quantum computing lab hardware"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eff6a659-1378-4842-919f-bb76d487956c",
+      "title": "DoubleU Games planeja fechar o capital de sua subsidiária nos Estados Unidos com caixa bilionário",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "DoubleU Games DoubleDown Interactive Nasdaq delisting",
+        "images": [
+          {
+            "anchor": "Detalhes da operação e reservas financeiras",
+            "query_en": "Nasdaq stock exchange building New York"
+          },
+          {
+            "anchor": "DoubleU Games:",
+            "query_en": "South Korea corporate office building"
+          },
+          {
+            "anchor": "DoubleDown Interactive:",
+            "query_en": "mobile casino games digital entertainment"
+          },
+          {
+            "anchor": "SEC:",
+            "query_en": "US Securities and Exchange Commission building"
+          },
+          {
+            "anchor": "Contexto e próximos passos",
+            "query_en": "financial documents business meeting corporate"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2aeafc97-d5d3-402d-802c-3a9f00dbcd83",
+      "title": "Naver e Kakao restringem acesso a dados e dificultam vida de desenvolvedores de IA menores",
       "category": "Inteligência Artificial",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Japan Financial Services Agency artificial intelligence oversight",
+        "video_query_en": "Naver Kakao data access restrictions AI developers",
         "images": [
           {
-            "anchor": "Modernização de processos e escassez de pessoal",
-            "query_en": "Tokyo financial district skyline buildings"
+            "anchor": "Mudanças no acesso a dados",
+            "query_en": "Naver building Seoul South Korea"
           },
           {
-            "anchor": "O cronograma e os próximos passos",
-            "query_en": "Japanese government office building Tokyo"
+            "anchor": "Impacto nas ferramentas de busca e mapas",
+            "query_en": "Kakao office building Seoul"
+          },
+          {
+            "anchor": "Desafios para a inteligência artificial",
+            "query_en": "artificial intelligence development code screen"
           }
         ]
       }
     },
     {
-      "id": "6f71ba13-c1c2-4019-8246-658944e2d04b",
-      "title": "EUA e Índia devem investir em conjunto para reduzir a dependência das cadeias globais de suprimentos em relação à China",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "US India supply chain China dependencies critical minerals",
-        "images": [
-          {
-            "anchor": "A necessidade de um fundo conjunto",
-            "query_en": "US India economic partnership meeting technology supply chain"
-          },
-          {
-            "anchor": "Setores prioritários: minerais críticos e farmacêuticos",
-            "query_en": "Cadila Pharmaceuticals manufacturing plant India"
-          },
-          {
-            "anchor": "Minerais críticos essenciais para a transição energética e tecnologias avançadas",
-            "query_en": "critical minerals mining processing supply chain"
-          },
-          {
-            "anchor": "Indústria farmacêutica e produção de insumos médicos essenciais, exemplificada por plantas de fabricação como as da Cadila Pharmaceuticals em Ahmedabad",
-            "query_en": "pharmaceutical production line factory India"
-          },
-          {
-            "anchor": "O contexto da geopolítica industrial",
-            "query_en": "global supply chain container port cargo logistics"
-          }
-        ]
-      }
-    },
-    {
-      "id": "b32f2dd2-37ee-4b52-a7c3-8bfac339cccb",
-      "title": "Hitachi lança serviço de 'gêmeo digital' para ajudar fabricantes a fortalecer ciberdefesas",
+      "id": "9162c90d-02a5-4bc8-8594-dabfa139906a",
+      "title": "ENKI WhiteHat estreia na Bolsa Kosdaq com salto de 240% e valor de mercado acima de 590 bilhões de wons",
       "category": "Segurança",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Hitachi digital twin cyberdefense manufacturing",
+        "video_query_en": "ENKI WhiteHat Kosdaq debut cybersecurity stock surge",
         "images": [
           {
-            "anchor": "O funcionamento do gêmeo digital na segurança industrial",
-            "query_en": "digital twin factory cybersecurity simulation"
+            "anchor": "Desempenho e Valor de Mercado",
+            "query_en": "South Korea stock exchange trading floor Kosdaq"
           },
           {
-            "anchor": "Contexto e iniciativas de ciberdefesa no Japão",
-            "query_en": "Hitachi headquarters Tokyo building"
+            "anchor": "Relevância no Setor de Cibersegurança",
+            "query_en": "Cybersecurity technology digital security concept"
           }
         ]
       }
     },
     {
-      "id": "f99054eb-2bf6-477b-98b4-2285acea6aaf",
-      "title": "Riscos de crédito do SoftBank colocam apostas em inteligência artificial sob escrutínio",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "SoftBank AI investment credit risk financial analysis",
-        "images": [
-          {
-            "anchor": "O impacto nos custos de empréstimo",
-            "query_en": "SoftBank corporate headquarters Tokyo stock exchange"
-          },
-          {
-            "anchor": "Desafios e contratempos recentes",
-            "query_en": "Masayoshi Son SoftBank CEO presentation AI"
-          },
-          {
-            "anchor": "O momento dos mercados asiáticos",
-            "query_en": "Tokyo financial district trading floor Japan"
-          }
-        ]
-      }
-    },
-    {
-      "id": "f57f67be-667a-4a82-9e74-92f90ea6939a",
-      "title": "Empresas da Indonésia adotam estratégia voltada para o público de menor renda com a retração da classe média",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Indonesian middle class economy consumption trends",
-        "images": [
-          {
-            "anchor": "A aposta em refeições baratas no setor de restaurantes",
-            "query_en": "Indonesian cheap food restaurant market"
-          },
-          {
-            "anchor": "Hospedagem econômica e hotéis cápsula",
-            "query_en": "capsule hotel Indonesia budget accommodation"
-          },
-          {
-            "anchor": "O contexto macroeconômico da Indonésia",
-            "query_en": "Jakarta Indonesia urban economic activity retail"
-          }
-        ]
-      }
-    },
-    {
-      "id": "71484ad8-4c72-4a7c-b91e-6a1d879acadc",
-      "title": "Japan manufacturers' business confidence hits highest level since 1991",
-      "status": "error",
-      "error": "Categoria inválida retornada pelo Gemini: Economia"
-    },
-    {
-      "id": "76ac5886-576e-4daa-ba3d-902f36e3c0dd",
-      "title": "Gigante de defesa alemão Rheinmetall mira o Japão como polo de exportação",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Rheinmetall CEO interview defense Japan export hub",
-        "images": [
-          {
-            "anchor": "Planos de expansão e parcerias industriais",
-            "query_en": "Rheinmetall manufacturing plant artillery military equipment"
-          },
-          {
-            "anchor": "Parcerias locais",
-            "query_en": "Armin Papperger CEO Rheinmetall portrait"
-          },
-          {
-            "anchor": "Polo de exportação",
-            "query_en": "Japanese defense industry manufacturing technology"
-          },
-          {
-            "anchor": "Cooperação bilateral",
-            "query_en": "German and Japanese flags diplomatic meeting"
-          },
-          {
-            "anchor": "Contexto da indústria de defesa no Japão",
-            "query_en": "Japan Self-Defense Forces military equipment exhibition"
-          }
-        ]
-      }
-    },
-    {
-      "id": "be758810-01ae-4b9b-bdb6-fea37e7ff471",
-      "title": "LG Chem Realiza Conferência de Tecnologia de Materiais para Veículos Elétricos",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "LG Chem electric vehicle materials technology conference teardown",
-        "images": [
-          {
-            "anchor": "Análise Prática de Veículos Elétricos",
-            "query_en": "LG Chem electric vehicle teardown component analysis"
-          },
-          {
-            "anchor": "Estratégia de Próxima Geração",
-            "query_en": "LG Chem CS Campus Osan Gyeonggi Province"
-          }
-        ]
-      }
-    },
-    {
-      "id": "30f8fe54-1606-4227-b556-ec37472c4eae",
-      "title": "SM Kukil adquire a Daejin Machinery por 37 bilhões de wons",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "SM Group Daejin Machinery acquisition battery semiconductor equipment",
-        "images": [
-          {
-            "anchor": "Negociação e Assinatura do Contrato",
-            "query_en": "business contract signing corporate acquisition meeting"
-          },
-          {
-            "anchor": "Perfil da Empresa Adquirida",
-            "query_en": "battery and semiconductor production equipment manufacturing"
-          },
-          {
-            "anchor": "Histórico do Processo de Aquisição",
-            "query_en": "corporate headquarters office building modern exterior"
-          }
-        ]
-      }
-    },
-    {
-      "id": "91588ebb-61a9-4c98-bdbc-797f95453caa",
-      "title": "Smart Home: Como coletar e analisar graficamente dados meteorológicos",
-      "category": "Smartphones",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "smart home weather station data analysis python",
-        "images": [
-          {
-            "anchor": "O projeto de monitoramento meteorológico",
-            "query_en": "weather station rooftop smart home sensors"
-          },
-          {
-            "anchor": "Coleta contínua de métricas sobre a radiação solar.",
-            "query_en": "solar radiation weather sensor device"
-          },
-          {
-            "anchor": "A importância da análise gráfica",
-            "query_en": "weather data charts graphs dashboard"
-          },
-          {
-            "anchor": "Integração e autonomia no ecossistema",
-            "query_en": "smart home automation control panel"
-          }
-        ]
-      }
-    },
-    {
-      "id": "cb1edfa6-9383-4762-ad4b-b2565853322c",
-      "title": "Ataque cibernético força República Tcheca a desconectar sistemas governamentais",
-      "category": "Segurança",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Czech Republic cyber attack government systems offline",
-        "images": [
-          {
-            "anchor": "O incidente cibernético na República Tcheca",
-            "query_en": "Ministry of Interior Czech Republic building Prague"
-          },
-          {
-            "anchor": "Restauração gradual dos serviços",
-            "query_en": "cybersecurity operations center server room monitors"
-          }
-        ]
-      }
-    },
-    {
-      "id": "693bafba-ba91-4070-ae83-5493a0c56b6f",
-      "title": "Balkonkraftwerk com armazenamento Anker recebe desconto exclusivo de 600 euros",
-      "category": "Internet",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Anker solar balcony power plant storage review",
-        "images": [
-          {
-            "anchor": "Uma oferta especial para energia solar residencial",
-            "query_en": "balcony solar power plant kit installation"
-          },
-          {
-            "anchor": "Detalhes da parceria e vantagens do sistema",
-            "query_en": "Anker battery energy storage system home solar"
-          },
-          {
-            "anchor": "Sistema integrado de geração solar para varandas",
-            "query_en": "solar panels installed on balcony apartment"
-          },
-          {
-            "anchor": "Acumulador de energia Anker para armazenamento eficiente",
-            "query_en": "Anker solar storage battery device"
-          },
-          {
-            "anchor": "Desconto promocional exclusivo de 600 euros para o público da oferta",
-            "query_en": "solar energy discount offer promotion"
-          }
-        ]
-      }
-    },
-    {
-      "id": "081a8e26-28d3-4810-9592-69a4241142d7",
-      "title": "Hacking: Jogos Clássicos Distorcem e Desviam Modelos de Inteligência Artificial de Ataques",
-      "category": "Segurança",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "artificial intelligence safety classic games distraction security",
-        "images": [
-          {
-            "anchor": "O Fascínio por Jogos Clássicos",
-            "query_en": "retro video game screen tetris nethack"
-          },
-          {
-            "anchor": "Implicações para a Segurança da Informação",
-            "query_en": "cybersecurity artificial intelligence server admin keys"
-          }
-        ]
-      }
-    },
-    {
-      "id": "3c11a61a-dc52-4564-8b53-719034e50f00",
-      "title": "Vazamento de dados da Ryanair afeta cerca de 500 mil clientes após invasão de prestador de serviços de pagamento",
-      "category": "Segurança",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Ryanair data breach payment provider security incident",
-        "images": [
-          {
-            "anchor": "O impacto nos dados dos passageiros",
-            "query_en": "Ryanair airplane flying in the sky"
-          },
-          {
-            "anchor": "Medidas de segurança e resposta",
-            "query_en": "Cybersecurity data leak lock concept"
-          }
-        ]
-      }
-    },
-    {
-      "id": "0358c906-5538-418e-92a8-4c8148757a26",
-      "title": "Líder da Saxônia-Anhalt considera Tesla Cybertruck como carro oficial",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Tesla Cybertruck official use and German politics",
-        "images": [
-          {
-            "anchor": "Uma proposta inusitada na política alemã",
-            "query_en": "Tesla Cybertruck on German road"
-          },
-          {
-            "anchor": "O objetivo por trás da escolha",
-            "query_en": "Tesla Gigafactory Berlin Brandenburg"
-          },
-          {
-            "anchor": "Desafios e contexto do Cybertruck",
-            "query_en": "Tesla Cybertruck design details"
-          }
-        ]
-      }
-    },
-    {
-      "id": "87eeb53f-d724-418b-bc68-6533d8e0c9a2",
-      "title": "Huawei projeta modelos de IA com dez trilhões de parâmetros na China até 2027",
+      "id": "5e31b04e-afef-472b-8817-d407ca2403d3",
+      "title": "Naver se prepara para lançar seu agente de inteligência artificial pessoal chamado Bird",
       "category": "Inteligência Artificial",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Huawei AI strategy China ten trillion parameters",
+        "video_query_en": "Naver AI agent Bird launch",
         "images": [
           {
-            "anchor": "O salto para dez trilhões de parâmetros",
-            "query_en": "artificial intelligence neural network visualization"
+            "anchor": "O novo ecossistema de inteligência artificial da Naver",
+            "query_en": "Naver company building headquarters South Korea"
           },
           {
-            "anchor": "Modelos de IA previstos para 2027",
-            "query_en": "futuristic data center servers"
-          },
-          {
-            "anchor": "Capacidade planejada de dez trilhões de parâmetros",
-            "query_en": "advanced microchip processor technology"
-          },
-          {
-            "anchor": "Foco em manter competitividade com os EUA",
-            "query_en": "global technology competition concept"
-          },
-          {
-            "anchor": "O papel dos servidores da Huawei",
-            "query_en": "Huawei enterprise server hardware rack"
-          },
-          {
-            "anchor": "Substituição de hardware estrangeiro por alternativas locais",
-            "query_en": "semiconductor manufacturing technology"
-          },
-          {
-            "anchor": "Uso de servidores fabricados pela Huawei",
-            "query_en": "Huawei cloud data center equipment"
-          },
-          {
-            "anchor": "Manutenção do desenvolvimento autônomo de inteligência artificial",
-            "query_en": "artificial intelligence supercomputer facility"
+            "anchor": "Realização de buscas na internet utilizando a tecnologia proprietária da Naver",
+            "query_en": "artificial intelligence search engine assistant"
           }
         ]
       }
     },
     {
-      "id": "920eda16-c732-44c6-beb9-539e8a0b2743",
-      "title": "OpenAI avalia lançamento de oferta pública inicial de ações no início de 2027",
+      "id": "dd1b7467-76d7-4404-8f9e-e4014f5d6b16",
+      "title": "Falha zero-day em appliances de segurança de e-mail da Cisco permite acesso root com mensagem maliciosa",
+      "category": "Segurança",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Cisco email security zero day vulnerability root access",
+        "images": [
+          {
+            "anchor": "A vulnerabilidade crítica na segurança da Cisco",
+            "query_en": "Cisco email security appliance hardware"
+          },
+          {
+            "anchor": "Exploração ativa e resposta urgente",
+            "query_en": "Cybersecurity update emergency warning"
+          }
+        ]
+      }
+    },
+    {
+      "id": "3a2c8ca8-31d2-4c74-87e7-f76a0a5ddf05",
+      "title": "KOHSIA realiza a Noite de Premiação da Indústria de Segurança Avançada de 2026 em Seul",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "OpenAI IPO 2027 stock market plans",
+        "video_query_en": "KOHSIA Advanced Safety Industry Awards Seoul",
         "images": [
           {
-            "anchor": "Motivações para a entrada na bolsa",
-            "query_en": "OpenAI office building technology business"
-          },
-          {
-            "anchor": "Desafios e perspectivas",
-            "query_en": "Stock market trading floor financial charts"
+            "anchor": "Reconhecimento e Premiações",
+            "query_en": "Grand InterContinental Seoul Parnas hotel"
           }
         ]
       }
     },
     {
-      "id": "763a075b-c065-4860-ada2-9dd62f53082d",
-      "title": "Ferramenta multifuncional sem fio popular atinge menor preço histórico na Amazon",
+      "id": "26a9deb9-ad6e-4189-9dad-f2835a1fee64",
+      "title": "Fabricante sul-coreana PGT dobra capacidade de sal de lítio para baterias da SK On",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "cordless multi tool amazon deal review",
+        "video_query_en": "PGT lithium salt plant Gunsan SK On batteries",
         "images": [
           {
-            "anchor": "Oferta na Amazon",
-            "query_en": "Amazon website shopping interface"
+            "anchor": "Expansão em Gunsan e o Mercado Global",
+            "query_en": "Gunsan industrial city South Korea chemical plant"
           },
           {
-            "anchor": "Detalhes da Promoção",
-            "query_en": "cordless multi tool precision work"
+            "anchor": "Parcerias e Demanda Garantida",
+            "query_en": "lithium salt production chemical laboratory factory"
+          },
+          {
+            "anchor": "SK On",
+            "query_en": "SK On electric vehicle battery manufacturing facility"
+          },
+          {
+            "anchor": "Cadeia de suprimentos dos EUA",
+            "query_en": "US battery supply chain regulatory framework electric vehicles"
+          },
+          {
+            "anchor": "Impacto na Cadeia de Baterias",
+            "query_en": "lithium ion battery production line manufacturing"
           }
         ]
       }
     },
     {
-      "id": "e2dc9fc1-29e3-4d9d-bbd7-ef5d8f68267c",
-      "title": "NASA apresenta planos para radiotelescópio na Lua",
-      "category": "Ciência",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "NASA Lunar Crater Radio Telescope LCRT project",
-        "images": [
-          {
-            "anchor": "O projeto do radiotelescópio lunar",
-            "query_en": "NASA lunar radio telescope concept"
-          },
-          {
-            "anchor": "Por que a Lua é o local ideal",
-            "query_en": "Moon farside landscape view"
-          },
-          {
-            "anchor": "Ausência de uma atmosfera densa que bloqueie ou distorsione ondas de rádio de baixa frequência.",
-            "query_en": "radio telescope dish antenna"
-          },
-          {
-            "anchor": "Proteção natural contra interferências de rádio terrestres, já que o lado oculto da Lua funciona como um escudo definitivo.",
-            "query_en": "moon surface crater topography"
-          },
-          {
-            "anchor": "Possibilidade de observar o Universo primordial em comprimentos de onda superiores a 10 metros, que são refletidos pela ionosfera da Terra.",
-            "query_en": "deep space universe stars galaxy"
-          },
-          {
-            "anchor": "Desafios de engenharia e perspectivas",
-            "query_en": "space exploration robotics NASA rover"
-          }
-        ]
-      }
-    },
-    {
-      "id": "7b88a82f-7026-4735-b73c-bcfd7956b159",
-      "title": "RoboStrategy aponta que fabricantes de robôs e fornecedores de hardware devem ganhar força com a commoditização da inteligência artificial",
+      "id": "c23fd0d9-95f1-44e9-9e94-972eeea96b24",
+      "title": "Bando desenvolve veículo de comando tático voltado para o Oriente Médio",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "robotic hardware manufacturing investment AI trends",
+        "video_query_en": "Bando Electric Communication tactical command vehicle Middle East",
         "images": [
           {
-            "anchor": "A mudança no valor dos investimentos em robótica",
-            "query_en": "robot manufacturing assembly line industrial automation"
+            "anchor": "O novo veículo de comando tático da Bando",
+            "query_en": "tactical command vehicle military defense"
           },
           {
-            "anchor": "O impacto da commoditização dos modelos de inteligência artificial",
-            "query_en": "artificial intelligence software development code futuristic"
-          },
-          {
-            "anchor": "Fabricantes de robôs ganham maior poder de barganha e relevância no mercado.",
-            "query_en": "advanced humanoid robot hardware engineering"
-          },
-          {
-            "anchor": "Fornecedores de hardware assumem um papel de destaque estratégico.",
-            "query_en": "robotic arm electronic components hardware manufacturing"
-          },
-          {
-            "anchor": "Cadeia de suprimentos passa a redefinir onde reside o maior valor agregado.",
-            "query_en": "global supply chain technology logistics chips"
-          },
-          {
-            "anchor": "Perspectivas para fabricantes de robôs e hardware",
-            "query_en": "robotic hardware components industrial factory floor"
-          }
-        ]
-      }
-    },
-    {
-      "id": "c935160e-97be-443d-b811-6e7b5fe5196c",
-      "title": "Samsung busca padrões de equipamentos para fábricas autônomas de chips",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Samsung semiconductor fab automation manufacturing",
-        "images": [
-          {
-            "anchor": "O cenário atual da manutenção em fabs",
-            "query_en": "Samsung semiconductor cleanroom wafer fabrication"
-          },
-          {
-            "anchor": "A busca por eficiência e automação",
-            "query_en": "semiconductor manufacturing equipment automated robotics"
-          },
-          {
-            "anchor": "Padronização técnica",
-            "query_en": "microchip factory assembly line automated"
-          },
-          {
-            "anchor": "Inspeções automatizadas",
-            "query_en": "silicon wafer inspection machine technology"
-          },
-          {
-            "anchor": "Substituição de componentes",
-            "query_en": "semiconductor equipment maintenance robotic arm"
-          }
-        ]
-      }
-    },
-    {
-      "id": "b12d83ba-6e9b-459d-a211-06a3a49c27af",
-      "title": "A ascensão da IA agêntica desafia a demanda por computação e energia da TSMC e ODMs",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "TSMC AI data center power demand and grid constraints",
-        "images": [
-          {
-            "anchor": "A transição da IA generativa para a agêntica",
-            "query_en": "artificial intelligence agentic AI data center servers"
-          },
-          {
-            "anchor": "O impacto sobre a TSMC e fabricantes de hardware",
-            "query_en": "TSMC semiconductor manufacturing clean room chips"
-          },
-          {
-            "anchor": "Desafios globais na cadeia de suprimentos",
-            "query_en": "modern data center power infrastructure electrical grid"
-          },
-          {
-            "anchor": "Restrições de energia",
-            "query_en": "electrical power substation transformer grid"
-          },
-          {
-            "anchor": "Gargalos de infraestrutura",
-            "query_en": "large scale server racks data center cooling"
-          },
-          {
-            "anchor": "Pressão ambiental",
-            "query_en": "carbon footprint renewable energy wind solar data center"
-          },
-          {
-            "anchor": "Adaptação dos fabricantes",
-            "query_en": "advanced semiconductor packaging microprocessor silicon wafer"
+            "anchor": "Planos de apresentação e expansão",
+            "query_en": "Middle East defense exhibition tactical vehicle"
           }
         ]
       }
@@ -766,102 +711,94 @@
     },
     {
       "id": "77bd6b53-7a67-4051-88ab-811a20c7b0a8",
-      "title": "[ITmedia PC USER] LGの27型4Kディスプレイ「27U730A-B」がセールで22％オフの3万8900円に",
+      "title": "LGの27型4Kディスプレイ「27U730A-B」がセールで22％オフの3万8900円に",
+      "category": "Computadores",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "LG 27U730A B 4K monitor review",
+        "images": [
+          {
+            "anchor": "LG 27U730A-Bの主な特徴とスペック",
+            "query_en": "LG 27U730A B 4K monitor"
+          }
+        ]
+      }
+    },
+    {
+      "id": "58c5c189-b529-4ce9-9ee5-54de625f3c2a",
+      "title": "Watch Dogs continua importante para a Ubisoft, mas novo jogo está distante",
+      "category": "Games",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Watch Dogs Ubisoft Yves Guillemot franchise future",
+        "images": [
+          {
+            "anchor": "Atualizações raras sobre o futuro da franquia",
+            "query_en": "Yves Guillemot Ubisoft CEO"
+          },
+          {
+            "anchor": "O histórico da série na Ubisoft",
+            "query_en": "Watch Dogs Legion gameplay"
+          },
+          {
+            "anchor": "Contexto corporativo e reestruturação",
+            "query_en": "Ubisoft headquarters building"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2c762be1-4437-456f-b250-89c2bf42e202",
+      "title": "&#8216;The Snoopy Show,&#8217; &#8216;Snoopy in Space&#8217; and &#8216;Camp Snoopy&#8217; Soar with International TV Deals",
       "status": "error",
-      "error": "Categoria inválida retornada pelo Gemini: 컴퓨터"
+      "error": "Categoria inválida retornada pelo Gemini: Séries e Animações"
     },
     {
-      "id": "16347a08-359b-4eff-89d6-d784517d23d5",
-      "title": "Vazamento revela especificações do Xbox Elite Controller 3 direto do Xbox Design Lab",
+      "id": "519338de-e508-40bb-897b-2d1d3aa018ff",
+      "title": "Star Wars: Galactic Racer já está disponível e se torna o jogo mais bem avaliado da franquia em mais de 20 anos",
       "category": "Games",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Xbox Elite Controller 3 leaks Hall effect joysticks",
+        "video_query_en": "Star Wars Galactic Racer PS5 gameplay review",
         "images": [
           {
-            "anchor": "Detalhes do vazamento e codinomes",
-            "query_en": "Xbox Design Lab customized controller"
+            "anchor": "O sucesso estrondoso de Galactic Racer",
+            "query_en": "Star Wars Galactic Racer PS5 game key art"
           },
           {
-            "anchor": "Novas tecnologias de joysticks e resposta tátil",
-            "query_en": "Hall effect joystick component macro"
-          },
-          {
-            "anchor": "Opções avançadas de personalização e acessórios",
-            "query_en": "Xbox Elite Series 2 controller paddles and buttons"
-          },
-          {
-            "anchor": "Contexto e ceticismo da comunidade",
-            "query_en": "Xbox controller layout closeup"
+            "anchor": "Detalhes do jogo e recepção da crítica",
+            "query_en": "Fuse Games Star Wars Galactic Racer screenshot"
           }
         ]
       }
     },
     {
-      "id": "be679339-19b2-429f-905a-b0b336ada51e",
-      "title": "Este carrinho de carga com controle remoto parece bobo, mas é surpreendentemente útil",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "BougeRV DuneRover remote controlled wagon review",
-        "images": [
-          {
-            "anchor": "Os pontos questionáveis do projeto",
-            "query_en": "BougeRV DuneRover wagon LED lights and remote"
-          },
-          {
-            "anchor": "Desempenho em terrenos difíceis e inclinações",
-            "query_en": "BougeRV DuneRover wagon hauling gear uphill"
-          },
-          {
-            "anchor": "Versatilidade de carga e especificações técnicas",
-            "query_en": "BougeRV DuneRover folding utility wagon battery"
-          }
-        ]
-      }
-    },
-    {
-      "id": "9253a7d2-ce5e-41cc-984e-3a5dbcfd161a",
-      "title": "Nintendo lança os aplicativos gratuitos Hello, Peach! e Hello, Luigi! voltados para o público infantil",
+      "id": "d3718295-ef01-49ee-8e30-e151f8953c30",
+      "title": "Jogos do PS Plus Essential de outubro de 2026 já estão disponíveis para resgate",
       "category": "Games",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Nintendo My Mario apps Hello Peach Hello Luigi",
+        "video_query_en": "October 2026 PS Plus Essential Games",
         "images": [
           {
-            "anchor": "A expansão da linha My Mario para dispositivos móveis e consoles",
-            "query_en": "Nintendo My Mario merchandise and apps"
+            "anchor": "Os jogos de outubro de 2026",
+            "query_en": "PlayStation Plus Essential October 2026 games lineup"
           },
           {
-            "anchor": "Detalhes técnicos e disponibilidade dos novos aplicativos",
-            "query_en": "Nintendo Switch eShop interface"
+            "anchor": "- F1 25 para PlayStation 5",
+            "query_en": "F1 25 PS5 game cover"
           },
           {
-            "anchor": "Novos episódios da série em stop-motion",
-            "query_en": "Super Mario stop motion animation"
-          }
-        ]
-      }
-    },
-    {
-      "id": "c7608fcd-f0a8-414a-8574-0d8910cd83d5",
-      "title": "Ex-chefão da PlayStation critica fim das mídias físicas e aponta dano à reputação da marca",
-      "category": "Games",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Shawn Layden PlayStation physical discs digital future podcast",
-        "images": [
-          {
-            "anchor": "O impacto da decisão para os colecionadores",
-            "query_en": "PlayStation physical game discs collection"
+            "anchor": "- Hunt: Showdown 1896 para PlayStation 5",
+            "query_en": "Hunt Showdown 1896 PS5"
           },
           {
-            "anchor": "Praticidade versus o desejo de posse",
-            "query_en": "gamer controller playing console digital download"
+            "anchor": "- Earth Defense Force: World Brothers 2 para PlayStation 5 e PlayStation 4",
+            "query_en": "Earth Defense Force World Brothers 2 gameplay"
           },
           {
-            "anchor": "A discussão central sobre a propriedade digital",
-            "query_en": "video game store shelf physical media"
+            "anchor": "Recepção da comunidade",
+            "query_en": "PlayStation Plus logo and controller"
           }
         ]
       }
