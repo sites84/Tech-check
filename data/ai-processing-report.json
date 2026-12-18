@@ -1,733 +1,785 @@
 {
-  "updated_at": "2026-12-16T18:11:21.383Z",
+  "updated_at": "2026-12-17T19:28:15.291Z",
   "model": "gemini-3.5-flash-lite",
   "processed": [
     {
-      "id": "a464bdb8-0201-42bb-87f4-698fdfd9bedd",
-      "title": "CEO da Park24 renuncia após megavazamento de dados no serviço Times Car",
+      "id": "d6c0cd2b-03c7-4167-965f-240a1f70b384",
+      "title": "Foxconn confirma furto de chips de inteligência artificial da Nvidia em Taiwan",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Park24 Times Car cyberattack CEO resigns",
+        "video_query_en": "Foxconn Nvidia AI chips stolen Taiwan",
         "images": [
           {
-            "anchor": "O contexto do incidente cibernético",
-            "query_en": "Times Car sharing service Japan cars"
+            "anchor": "Detalhes do incidente na Ingrasys",
+            "query_en": "Foxconn factory Taiwan Hsinchu"
           },
           {
-            "anchor": "Mudança na liderança da Park24",
-            "query_en": "Park24 corporate office building Tokyo"
+            "anchor": "Empresa afetada: Subsidiária Ingrasys, pertencente à Foxconn.",
+            "query_en": "Ingrasys server manufacturing plant"
           },
           {
-            "anchor": "Koichi Nishikawa",
-            "query_en": "Japanese corporate executive businessman in suit"
+            "anchor": "Localização da planta: Cidade de Hsinchu, no norte de Taiwan.",
+            "query_en": "Hsinchu science park Taiwan"
           },
           {
-            "anchor": "Takao Miki",
-            "query_en": "Japanese chief financial officer meeting"
+            "anchor": "Medidas imediatas: Acionamento das autoridades locais e demissão sumária dos funcionários envolvidos.",
+            "query_en": "Foxconn corporate office Taiwan"
+          },
+          {
+            "anchor": "Escala e destino dos componentes furtados",
+            "query_en": "Nvidia Blackwell B200 GPU chip"
+          },
+          {
+            "anchor": "Contexto de controles de exportação e cenário geopolítico",
+            "query_en": "Jensen Huang Nvidia semiconductor"
           }
         ]
       }
     },
     {
-      "id": "9dc4b1c6-d774-4ba4-9dbf-66cd5eb2834c",
-      "title": "Cinco parlamentares do CDP renunciam ao partido no Japão",
+      "id": "3f621d37-385b-4093-9357-be36b3a33b53",
+      "title": "Japão se prepara para impor novos e maiores impostos sobre carros elétricos e híbridos",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Ichiro Ozawa CDP lawmakers resign Japan politics",
+        "video_query_en": "Japan electric vehicles tax policy new rules",
         "images": [
           {
-            "anchor": "Uma baixa importante no cenário político japonês",
-            "query_en": "Japanese parliament building Tokyo politics"
+            "anchor": "Detalhes da nova taxa anual e valores propostos",
+            "query_en": "Japanese license plate electric vehicle tax Tokyo"
           },
           {
-            "anchor": "Os nomes dos parlamentares que deixaram a legenda",
-            "query_en": "Japanese politicians press conference Tokyo"
+            "anchor": "Categorias de peso para novos veículos",
+            "query_en": "Toyota bZ4X electric vehicle parked Japan"
           },
           {
-            "anchor": "Jiro Hata",
-            "query_en": "Japanese male politician portrait"
+            "anchor": "Motivações econômicas e arrecadação para rodovias",
+            "query_en": "Japanese highway road maintenance Tokyo traffic"
           },
           {
-            "anchor": "Yuko Mori",
-            "query_en": "Japanese female politician portrait"
-          },
-          {
-            "anchor": "Ai Aoki",
-            "query_en": "Japanese female lawmaker portrait"
-          },
-          {
-            "anchor": "Eiji Kidoguchi",
-            "query_en": "Japanese male senator portrait"
-          },
-          {
-            "anchor": "Takanori Yokosawa",
-            "query_en": "Japanese male politician smiling portrait"
-          },
-          {
-            "anchor": "Impacto na oposição e próximos passos",
-            "query_en": "Japanese Diet building interior session"
+            "anchor": "Aumento no imposto sobre o peso automotivo",
+            "query_en": "Nissan Sakura electric minicar Japan"
           }
         ]
       }
     },
     {
-      "id": "52b2d12a-6b98-45b6-8c0b-34a9bf17aa9c",
-      "title": "Ações de semicondutores do Japão expostas à China enfrentam riscos com a lei americana Match Act",
+      "id": "45de1b97-b7dc-4652-a0b6-a1e872efe0b3",
+      "title": "Japão descarta exceções para embarcações nucleares dos EUA em documentos de segurança",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Japan chip stocks US export controls China Match Act",
+        "video_query_en": "Japan security documents nuclear submarines defense policy",
         "images": [
           {
-            "anchor": "O impacto do Match Act nas ações japonesas",
-            "query_en": "Japanese semiconductor equipment factory and manufacturing"
+            "anchor": "O contexto dos princípios de não proliferação e as discussões políticas",
+            "query_en": "Japanese parliament Tokyo politics building"
           },
           {
-            "anchor": "A reação do mercado e o futuro incerto",
-            "query_en": "Tokyo Stock Exchange trading floor investors"
+            "anchor": "- Membros do Partido Liberal Democrático (PLD) manifestaram oposição, apontando riscos de danos à diplomacia asiática.",
+            "query_en": "Liberal Democratic Party Japan politicians"
+          },
+          {
+            "anchor": "A questão dos submarinos nucleares e o cenário regional",
+            "query_en": "nuclear powered submarine underwater military"
+          },
+          {
+            "anchor": "Investimentos em defesa e novas tecnologias",
+            "query_en": "Japan defense forces military equipment technology"
           }
         ]
       }
     },
     {
-      "id": "71b09c87-d148-4071-b5a0-c896ebfca79e",
-      "title": "Conversa de 90 segundos entre Takaichi e Xi sinaliza pequeno avanço em meio a relações tensas",
+      "id": "e4f35a14-d9e0-4a48-8c79-076ea586476d",
+      "title": "BYD perde contrato para projeto de transporte inteligente em Hong Kong para consórcio da CRRC",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Sanae Takaichi Xi Jinping G20 Miami talks",
+        "video_query_en": "Hong Kong Kai Tak smart mass transit system CRRC autonomous rail",
         "images": [
           {
-            "anchor": "Um encontro breve na cúpula do G20",
-            "query_en": "Sanae Takaichi Xi Jinping G20 summit"
+            "anchor": "Detalhes financeiros e operacionais do projeto",
+            "query_en": "Kai Tak Sports Park Hong Kong construction site"
           },
           {
-            "anchor": "Detalhes do diálogo e assistência humanitária",
-            "query_en": "Sanae Takaichi press conference Japan"
+            "anchor": "Cronograma e especificações da nova linha de transporte",
+            "query_en": "Hong Kong skyline Kowloon district urban view"
+          },
+          {
+            "anchor": "Funcionamento da tecnologia de trânsito autônomo",
+            "query_en": "CRRC autonomous rail transit system rubber tires"
           }
         ]
       }
     },
     {
-      "id": "43d599ea-d457-4838-ba9f-3dea0cac61f7",
-      "title": "Matrículas no ensino fundamental e ginasial no Japão atingem novos recordes negativos",
-      "category": "Ciência",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Japan school enrollment decline education ministry survey",
-        "images": [
-          {
-            "anchor": "A queda contínua nas escolas japonesas",
-            "query_en": "Japanese school students classroom empty"
-          },
-          {
-            "anchor": "Redução expressiva no ensino fundamental",
-            "query_en": "Elementary school children in Japan"
-          },
-          {
-            "anchor": "Impacto no ensino ginasial",
-            "query_en": "Junior high school students in Japan"
-          }
-        ]
-      }
-    },
-    {
-      "id": "59e5f107-b41b-4c03-8c64-d7be884a4a38",
-      "title": "Famílias de vítimas de incêndio criminoso em Osaka pedem cobertura governamental para indenizações não pagas",
-      "category": "Segurança",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Osaka arson attack victims compensation Japan",
-        "images": [
-          {
-            "anchor": "O apelo das famílias em Osaka",
-            "query_en": "Osaka city press conference Japan"
-          },
-          {
-            "anchor": "O contexto do ataque de 2021",
-            "query_en": "Kita Ward Osaka building street"
-          },
-          {
-            "anchor": "As limitações do sistema atual",
-            "query_en": "Japanese court legal documents"
-          }
-        ]
-      }
-    },
-    {
-      "id": "6dd65e7b-3f45-4b85-b806-72eeb655e351",
-      "title": "Turistas asiáticos impulsionam alta de 3% nas visitas ao Japão em novembro",
+      "id": "db41379e-bf22-4d7f-bba0-97efef53d91f",
+      "title": "Apple expande programas de reparo próprio e distribuição de peças originais para a Índia",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Japan tourism foreign visitors November data",
+        "video_query_en": "Apple Self Service Repair program India",
         "images": [
           {
-            "anchor": "Crescimento em novembro impulsionado pela Ásia",
-            "query_en": "foreign tourists in Japan November"
+            "anchor": "Chegada dos programas de reparo à Índia",
+            "query_en": "Apple store India exterior"
           },
           {
-            "anchor": "Acumulado de onze meses aponta queda geral",
-            "query_en": "Japan tourism statistics data"
+            "anchor": "Autoatendimento para usuários experientes",
+            "query_en": "Apple Self Service Repair tools and parts"
           },
           {
-            "anchor": "Impacto das relações diplomáticas no turismo",
-            "query_en": "Tokyo Japan travel landmark"
+            "anchor": "Suporte a assistências independentes",
+            "query_en": "independent repair shop electronics workspace"
           },
           {
-            "anchor": "Despiora acentuada nos números da China",
-            "query_en": "Chinese tourists in Japan"
+            "anchor": "Declarações oficiais e ampliação da rede",
+            "query_en": "Apple iPhone repair service desk"
           }
         ]
       }
     },
     {
-      "id": "24202912-3d27-45c2-b07c-ac7d80d41e75",
-      "title": "Nidec falha novamente na aprovação de auditoria e risco de deslistagem aumenta",
+      "id": "9738ea23-574d-4614-8450-d19e884bded3",
+      "title": "Amazon oferece conjuntos Lego de Star Wars e Star Trek com descontos especiais",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Nidec financial results auditor delisting risk Tokyo Stock Exchange",
+        "video_query_en": "Amazon Lego Star Wars Star Trek sales deals",
         "images": [
           {
-            "anchor": "Resultados financeiros e o relatório enviado à Bolsa de Tóquio",
-            "query_en": "Tokyo Stock Exchange building exterior Japan"
+            "anchor": "Ofertas especiais na Amazon para fãs de blocos de montar",
+            "query_en": "Amazon delivery boxes and shopping packages"
           },
           {
-            "anchor": "A posição da PwC e a investigação em andamento",
-            "query_en": "PwC office building corporate headquarters"
+            "anchor": "Atenção especial para outras franquias de ficção científica",
+            "query_en": "Sci fi starship toy model collection"
           },
           {
-            "anchor": "Motivo da recusa",
-            "query_en": "forensic accounting investigation documents audit"
+            "anchor": "Condições e disponibilidade das promoções",
+            "query_en": "Online shopping website on computer screen"
           }
         ]
       }
     },
     {
-      "id": "583892f9-a435-44e0-8b98-376d7efdd0b2",
-      "title": "Coreia do Norte dispara pelo menos um míssil balístico, afirma Seul",
-      "category": "Segurança",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "North Korea missile launch Seoul Joint Chiefs of Staff",
-        "images": [
-          {
-            "anchor": "O Lançamento de Mísseis",
-            "query_en": "North Korea missile test launch"
-          },
-          {
-            "anchor": "Resposta das Autoridades Sul-Coreanas",
-            "query_en": "South Korea Joint Chiefs of Staff Seoul"
-          }
-        ]
-      }
-    },
-    {
-      "id": "b903bf27-d485-49fe-b04d-0a70e67a6755",
-      "title": "Presidente sul-coreano Lee e primeira-ministra Takaichi se encontram na cúpula do G20 em Miami",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "South Korea Lee Japan Sanae Takaichi G20 Miami",
-        "images": [
-          {
-            "anchor": "Encontro na Cúpula do G20",
-            "query_en": "G20 summit Miami venue"
-          },
-          {
-            "anchor": "Perspectivas da Diplomacia de Ônibus Espacial",
-            "query_en": "Awara Onsen Fukui Prefecture hot springs"
-          }
-        ]
-      }
-    },
-    {
-      "id": "a4b78d7b-d9f5-4188-9438-abf94d859786",
-      "title": "Governo canadense bloqueia venda de mina de lítio na Argentina para empresa chinesa",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Canada blocks Chinese deal for Argentina lithium mine",
-        "images": [
-          {
-            "anchor": "O bloqueio da transação pelo Canadá",
-            "query_en": "Canadian Parliament building Ottawa"
-          },
-          {
-            "anchor": "Detalhes do acordo e o impacto financeiro",
-            "query_en": "Shenzhen Stock Exchange building"
-          },
-          {
-            "anchor": "O projeto Arizaro e a situação da Lithium Chile",
-            "query_en": "Lithium brine pools Salta Argentina"
-          },
-          {
-            "anchor": "Repercussão diplomática e contexto político",
-            "query_en": "Mark Carney Prime Minister of Canada"
-          }
-        ]
-      }
-    },
-    {
-      "id": "d73012c3-df33-49ff-920f-36ec9a3f3634",
-      "title": "Fabricante indiana de autopeças Motherson anuncia aquisição de empresas no Japão e nas Filipinas",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Samvardhana Motherson acquisitions Akebono Brake IMI",
-        "images": [
-          {
-            "anchor": "## Detalhes financeiros das transações combinadas",
-            "query_en": "Samvardhana Motherson company headquarters India"
-          },
-          {
-            "anchor": "- Akebono Brake Industry: Motherson adquirirá uma participação majoritária com valor de capital social fixado em aproximadamente US$ 242 milhões. A empresa japonesa passará a operar como uma subsidiária indireta, mas manterá sua listagem na Bolsa de Valores de Tóquio.",
-            "query_en": "Akebono Brake Industry manufacturing plant"
-          },
-          {
-            "anchor": "- Integrated Micro-Electronics Inc. (IMI): Motherson iniciará a operação adquirindo uma fatia inicial de 52,7%, com a intenção clara de elevar a participação para 100% e posteriormente retirar a companhia da bolsa de valores filipina. O negócio avalia a IMI em uma faixa entre US$ 269 milhões e US$ 291 milhões, com preço de oferta entre 7,74 e 8,37 pesos filipinos.",
-            "query_en": "Integrated Micro-Electronics Inc factory electronics"
-          },
-          {
-            "anchor": "## Entrada estratégica no mercado de fretes e materiais de fricção",
-            "query_en": "Automotive brake manufacturing assembly line"
-          },
-          {
-            "anchor": "## Expansão para o setor de eletrônicos e não automotivos",
-            "query_en": "Surface mount technology SMT electronics manufacturing"
-          },
-          {
-            "anchor": "## Histórico recente de investimentos e contexto de mercado",
-            "query_en": "Global automotive supply chain industry meeting"
-          }
-        ]
-      }
-    },
-    {
-      "id": "a02837e8-c57d-4315-a6c7-4d1030ab83e2",
-      "title": "Taiwan e Japão assinam acordo econômico estratégico em meio a tensões com a China",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Taiwan Japan economic agreement trade deal China tensions",
-        "images": [
-          {
-            "anchor": "Áreas prioritárias de cooperação bilateral",
-            "query_en": "Taiwan Japan economic framework cooperation summit meeting Tokyo"
-          },
-          {
-            "anchor": "Dimensão política e diplomática do pacto",
-            "query_en": "Japanese flag and Taiwanese flag diplomatic relations regional security"
-          },
-          {
-            "anchor": "Perspectivas globais e reflexos na cadeia de semicondutores",
-            "query_en": "Taiwan semiconductor manufacturing high tech industrial facility cleanroom"
-          }
-        ]
-      }
-    },
-    {
-      "id": "b14a0f6a-19bc-4cf7-bb68-f11500a117a4",
-      "title": "Presidente de empresa chinesa de eletrônicos renuncia após acusação dos EUA por chips da Nvidia",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Nvidia chip restrictions US export controls China investigation",
-        "images": [
-          {
-            "anchor": "A Renúncia e as Acusações dos Estados Unidos",
-            "query_en": "US courthouse government building justice department"
-          },
-          {
-            "anchor": "Conexões com a Megaspeed e Resposta Inicial",
-            "query_en": "Nvidia graphics processing unit AI chip semiconductor"
-          },
-          {
-            "anchor": "Desdobramentos na Jiangsu Lettall",
-            "query_en": "Shanghai Stock Exchange building financial district"
-          }
-        ]
-      }
-    },
-    {
-      "id": "2964537b-90d1-44eb-831f-b19d53eaaee3",
-      "title": "Morte de chef chinês Jacky Liang reaviva temores de violência anti-asiática nos Estados Unidos",
-      "category": "Segurança",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Chinese chef Jacky Liang killing vigil New York protests",
-        "images": [
-          {
-            "anchor": "A trajetória de Liang e a cronologia do crime",
-            "query_en": "Fort Hamilton Parkway subway station Brooklyn New York"
-          },
-          {
-            "anchor": "Mobilização nacional e protestos em massa",
-            "query_en": "Asian American protests Washington Monument Justice for Jacky"
-          },
-          {
-            "anchor": "Demandas por justiça e o debate sobre o sistema juvenil",
-            "query_en": "Kings County Supreme Court Brooklyn New York courthouse"
-          },
-          {
-            "anchor": "Repercussão política e empresarial",
-            "query_en": "Zohran Mamdani New York Mayor press conference"
-          },
-          {
-            "anchor": "O peso histórico do preconceito",
-            "query_en": "Stop Asian Hate protest sign New York"
-          }
-        ]
-      }
-    },
-    {
-      "id": "aa3dc9df-56dc-4a95-82e4-d6acc6179283",
-      "title": "Timor-Leste emerge como 'oceano azul' para empresas japonesas no Sudeste Asiático",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "East Timor business development and investment opportunities",
-        "images": [
-          {
-            "anchor": "O novo cenário de investimentos em Timor-Leste",
-            "query_en": "Dili East Timor cityscape"
-          },
-          {
-            "anchor": "Vantagens competitivas e ambiente de negócios",
-            "query_en": "Timor-Leste local market and business district"
-          },
-          {
-            "anchor": "Projetos de destaque e presença internacional",
-            "query_en": "Tsuneishi Shipbuilding shipyard construction"
-          },
-          {
-            "anchor": "Desafios e concorrência",
-            "query_en": "East Timor port and logistics infrastructure"
-          }
-        ]
-      }
-    },
-    {
-      "id": "66b9605d-dad4-419a-8fe8-d5f2ab87051e",
-      "title": "A superação da crise imobiliária na China e a expansão global do cimento para a América do Sul",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "China cement industry overcapacity global expansion",
-        "images": [
-          {
-            "anchor": "## O impacto da crise imobiliária na capacidade de cimento da China",
-            "query_en": "Chinese real estate construction site unfinished building"
-          },
-          {
-            "anchor": "## A queda nas taxas operacionais e as limitações das exportações",
-            "query_en": "cement factory production line facility interior"
-          },
-          {
-            "anchor": "## A estratégia internacional da Huaxin e dos concorrentes chineses",
-            "query_en": "cargo ship transporting industrial building materials"
-          },
-          {
-            "anchor": "## A aquisição bilionária no Brasil",
-            "query_en": "CSN steel industrial plant Brazil"
-          },
-          {
-            "anchor": "- A compra em 2025 de uma empresa local produtora de agregados para concreto, marcando a estreia da companhia no país.",
-            "query_en": "concrete aggregates mining site heavy machinery"
-          },
-          {
-            "anchor": "## Perfil da Huaxin e reestruturação interna na China",
-            "query_en": "industrial cityscape Hubei China factories"
-          }
-        ]
-      }
-    },
-    {
-      "id": "6b56b7aa-54c9-45e7-bd9a-c45caeb6aa14",
-      "title": "JPMorgan e BofA vão financiar fábricas de chips apoiadas pelo Japão em Nova York",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "GlobalFoundries New York semiconductor fabs Japan financing",
-        "images": [
-          {
-            "anchor": "Estrutura do financiamento",
-            "query_en": "Wall Street bank building exterior New York"
-          },
-          {
-            "anchor": "Detalhes das fábricas de chips",
-            "query_en": "GlobalFoundries semiconductor manufacturing cleanroom"
-          },
-          {
-            "anchor": "Histórico e rodadas anteriores",
-            "query_en": "US Japan economic agreement handshake press conference"
-          }
-        ]
-      }
-    },
-    {
-      "id": "e9107c85-91e4-4b63-8c7f-c6c3660e8e74",
-      "title": "Preço de memórias DRAM convencionais supera chips avançados impulsionado pelo boom da inteligência artificial",
-      "category": "Computadores",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "DRAM memory price shortage AI boom SK Hynix Samsung Counterpoint Research",
-        "images": [
-          {
-            "anchor": "O impacto da inteligência artificial no mercado de memórias",
-            "query_en": "artificial intelligence data center server memory semiconductors"
-          },
-          {
-            "anchor": "A concentração de mercado e a priorização da HBM",
-            "query_en": "SK Hynix semiconductor manufacturing cleanroom silicon wafer"
-          },
-          {
-            "anchor": "Redução na fabricação de DDR4 e LPDDR4 pelas três principais fornecedoras do mercado.",
-            "query_en": "DDR4 RAM memory module stick close up"
-          },
-          {
-            "anchor": "Efeito cascata em gerações anteriores de semicondutores",
-            "query_en": "electronic components circuit board microchip resistors"
-          },
-          {
-            "anchor": "Perspectivas futuras para os preços e o mercado",
-            "query_en": "Counterpoint Research analytics market charts screen"
-          }
-        ]
-      }
-    },
-    {
-      "id": "842272e2-9139-4ad5-bbfb-7eecb2da7840",
-      "title": "Suzuki se aproxima da Ford em vendas globais e impõe pressão na cadeia de suprimentos indiana",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Suzuki global sales India supply chain",
-        "images": [
-          {
-            "anchor": "Ascensão no ranking global de vendas",
-            "query_en": "Suzuki car factory assembly line"
-          },
-          {
-            "anchor": "O cenário de mercado na Índia e nos Estados Unidos",
-            "query_en": "Suzuki dealership India car market"
-          },
-          {
-            "anchor": "Alerta sobre os fundamentos de fabricação e segurança",
-            "query_en": "automotive manufacturing safety inspection"
-          },
-          {
-            "anchor": "Desafios na cadeia de suprimentos da Índia",
-            "query_en": "auto parts manufacturing plant India"
-          },
-          {
-            "anchor": "Escassez de mão de obra e concorrência acirrada",
-            "query_en": "automotive assembly workers training"
-          }
-        ]
-      }
-    },
-    {
-      "id": "90dbf53d-e002-40c5-b36b-637f94b72427",
-      "title": "Naver Lança Agente de Inteligência Artificial Bird para Buscas, Compras e Reservas",
-      "category": "Inteligência Artificial",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Naver AI agent Bird search shopping bookings",
-        "images": [
-          {
-            "anchor": "A Entrada da Naver no Mercado de Assistentes de IA",
-            "query_en": "Naver company building headquarters South Korea"
-          },
-          {
-            "anchor": "Contexto e Desafios de Financiamento",
-            "query_en": "Artificial intelligence technology Seoul South Korea"
-          },
-          {
-            "anchor": "Funcionalidades Principais do Agente Bird",
-            "query_en": "Mobile artificial intelligence assistant shopping app"
-          }
-        ]
-      }
-    },
-    {
-      "id": "3872e9ec-8c6b-46d1-9330-11a3ba1afadf",
-      "title": "Kakao Atualiza o KakaoTalk Logo Apos o Lançamento do Assistente Bird da Naver",
+      "id": "b307c524-1971-4264-ac35-2375763e1f2c",
+      "title": "Google mantém DNS 8.8.8.8 ativo na Bélgica e recorre contra bloqueios",
       "category": "Internet",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "KakaoTalk app features update overview",
+        "video_query_en": "Google DNS 8.8.8.8 blocking streaming debate",
         "images": [
           {
-            "anchor": "Novas Funcionalidades de Mídia no KakaoTalk",
-            "query_en": "KakaoTalk messaging app interface"
+            "anchor": "O cenário do bloqueio de DNS na Bélgica",
+            "query_en": "Google office building Europe technology"
           },
           {
-            "anchor": "Melhorias em Notificações e Gerenciamento de Amigos",
-            "query_en": "Mobile notification settings interface"
+            "anchor": "A movimentação da concorrente Cloudflare",
+            "query_en": "Cloudflare logo server infrastructure"
+          },
+          {
+            "anchor": "O impacto técnico e regulatório",
+            "query_en": "Network server racks data center"
           }
         ]
       }
     },
     {
-      "id": "ca13b173-a1af-467a-aa31-ec42f554eb76",
-      "title": "Victek fecha contrato de 11 bilhões de wons para equipamentos de guerra eletrônica",
+      "id": "563bd304-d31c-42a7-b0fe-9c7cc40415e1",
+      "title": "TSMC expande produção nos EUA com nova fábrica no Texas e Intel reforça capacidade de empacotamento avançado",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Victek electronic warfare patrol boat DAPA",
+        "video_query_en": "TSMC Texas fab Intel EMIB packaging semiconductor manufacturing",
         "images": [
           {
-            "anchor": "Detalhes do Acordo com a DAPA",
-            "query_en": "South Korean patrol boat PKX-B navy"
+            "anchor": "O novo complexo da TSMC no Texas",
+            "query_en": "TSMC semiconductor manufacturing cleanroom"
+          },
+          {
+            "anchor": "Avanços da Intel em empacotamento com o EMIB",
+            "query_en": "Intel EMIB advanced packaging technology"
           }
         ]
       }
     },
     {
-      "id": "df2caf9a-c6c5-434e-abd3-2025c0ba362d",
-      "title": "SES AI aposta em grupamento de ações e foco em baterias para drones para evitar deslistagem",
+      "id": "ccca20eb-355e-44f7-9dca-8ac02622cd94",
+      "title": "Bundesnetzagentur alerta para risco de escassez iminente de até 25 GW de capacidade energética na Alemanha",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "SES AI stock reverse split drone batteries",
+        "video_query_en": "Bundesnetzagentur energy supply Germany power plant capacity",
         "images": [
           {
-            "anchor": "O desafio da deslistagem na bolsa",
-            "query_en": "stock market trading floor financial chart"
+            "anchor": "Cenário energético em transformação",
+            "query_en": "German energy transition power plant infrastructure"
           },
           {
-            "anchor": "A estratégia de consolidação acionária",
-            "query_en": "stock exchange financial graph growth decline"
+            "anchor": "Projeções cautelosas da agência",
+            "query_en": "Bundesnetzagentur building Berlin office"
           },
           {
-            "anchor": "Nova direção estratégica no mercado de baterias",
-            "query_en": "drone battery technology manufacturing"
+            "anchor": "Desafios para a infraestrutura",
+            "query_en": "electric power transmission towers Germany"
           }
         ]
       }
     },
     {
-      "id": "2c1e4ad3-e9df-460d-9a9f-5dec9b1c2b61",
-      "title": "HD Construction Equipment fecha contrato bilionário para fornecimento de motores na América do Norte",
+      "id": "f01927ee-5c54-43fd-9370-c15102ec70df",
+      "title": "Clutch: Primeiras impressões do jogo de corrida com foco em furtos e Riviera",
+      "category": "Games",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Clutch racing game gameplay preview",
+        "images": [
+          {
+            "anchor": "O universo de Clutch e suas inspirações",
+            "query_en": "Clutch racing game Riviera setting"
+          },
+          {
+            "anchor": "Corridas ilegais e assaltos de grande porte",
+            "query_en": "Clutch game illegal street racing heist"
+          },
+          {
+            "anchor": "O peso dramático e o acidente trágico",
+            "query_en": "Clutch game dramatic story crash scene"
+          }
+        ]
+      }
+    },
+    {
+      "id": "e92389e7-17c6-41e4-bb2e-8d1163e42fa6",
+      "title": "Mercado negro de acessos ao Claude floresce na China, aponta reportagem",
+      "category": "Inteligência Artificial",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Anthropic Claude AI restrictions and black market in China",
+        "images": [
+          {
+            "anchor": "O avanço do mercado subterrâneo de IA",
+            "query_en": "Artificial intelligence technology concept abstract digital background"
+          },
+          {
+            "anchor": "A articulação das redes de intermediários",
+            "query_en": "Global digital network connection lines and data transfer"
+          },
+          {
+            "anchor": "Os desafios de controle para as desenvolvedoras de tecnologia",
+            "query_en": "Cybersecurity padlock digital protection concept screen"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2988a647-9ea7-4884-94e3-d3354c80d59f",
+      "title": "Cupra Raval Delta: Novo SUV elétrico compacto pode chegar ao mercado em 2027",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "HD Construction Equipment engine manufacturing power generation",
+        "video_query_en": "Cupra Raval electric SUV compact 2027",
         "images": [
           {
-            "anchor": "Detalhes do Acordo com a Mesa Power Solutions",
-            "query_en": "gas-fired power generation engine"
-          },
-          {
-            "anchor": "Expansão e Novos Negócios",
-            "query_en": "HD Construction Equipment heavy machinery factory"
+            "anchor": "Perspectivas de Lançamento e Calendário",
+            "query_en": "Cupra Raval electric car concept"
           }
         ]
       }
     },
     {
-      "id": "a80c0ed9-79a5-47a9-8982-ff171754653d",
-      "title": "LS Cable & System planeja fábrica de cobre na Virgínia impulsionada pelo boom de redes elétricas",
-      "category": "Empresas",
+      "id": "968db2ad-1e2c-464c-9cc7-cdcef73e78b2",
+      "title": "Snowpod: Impressora 3D para aço inoxidável chega ao Kickstarter",
+      "category": "Computadores",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "LS Cable and System manufacturing plant US data center power grid",
+        "video_query_en": "Snowpod 3D printer stainless steel Kickstarter",
         "images": [
           {
-            "anchor": "A expansão da LS Cable & System nos EUA",
-            "query_en": "LS Cable and System factory manufacturing"
+            "anchor": "O que é a Snowpod",
+            "query_en": "Snowpod 3D printer metal"
           },
           {
-            "anchor": "O papel da Korea Future Materials na Virgínia",
-            "query_en": "industrial factory site Virginia"
+            "anchor": "O processo de fabricação e materiais",
+            "query_en": "stainless steel 3D printing metal powder"
           },
           {
-            "anchor": "O impacto do boom de data centers de IA",
-            "query_en": "artificial intelligence data center power grid infrastructure"
+            "anchor": "Desafios e perspectivas do mercado",
+            "query_en": "Kickstarter 3D printer technology"
+          },
+          {
+            "anchor": "Fundição camada por camada de pó metálico para a formação de peças complexas.",
+            "query_en": "metal 3d printing powder layer by layer"
+          },
+          {
+            "anchor": "Foco em aço inoxidável para garantir resistência e durabilidade estrutural.",
+            "query_en": "stainless steel printed part industrial"
+          },
+          {
+            "anchor": "Financiamento coletivo na plataforma Kickstarter para viabilizar a produção.",
+            "query_en": "Kickstarter crowdfunding logo website"
           }
         ]
       }
     },
     {
-      "id": "1da19053-5f95-4396-8770-bfecac76ab28",
-      "title": "Agência de Defesa da Coreia do Sul demonstra criptografia quântica móvel",
+      "id": "9675d7ad-29f1-4593-9860-36af4b916997",
+      "title": "Implementação do Cyber Resilience Act na Rotina de Desenvolvimento de Produtos",
       "category": "Segurança",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "quantum cryptography mobile communication demonstration South Korea",
+        "video_query_en": "Cyber Resilience Act product development security compliance",
         "images": [
           {
-            "anchor": "Detalhes da Tecnologia e do Teste",
-            "query_en": "quantum cryptography technology laboratory equipment"
+            "anchor": "Desafios Técnicos na Prática de Engenharia",
+            "query_en": "software engineering security code development workspace"
+          },
+          {
+            "anchor": "Requisitos rígidos de segurança desde a fase inicial de projeto",
+            "query_en": "cybersecurity compliance framework engineering laptop"
+          },
+          {
+            "anchor": "Estrutura e Objetivos da Capacitação",
+            "query_en": "tech workshop team training cyber security"
           }
         ]
       }
     },
     {
-      "id": "084d48f7-fd69-4408-bacb-bf7045bf267b",
-      "title": "Hanwha Systems conquista contrato de 129,2 bilhões de wons para o KOMPSAT-8",
-      "category": "Empresas",
+      "id": "0fb60b09-bff4-444d-a552-f5c61b10fcba",
+      "title": "Airbus identifica 65 falhas críticas de segurança com auxílio de inteligência artificial",
+      "category": "Segurança",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Hanwha Systems KOMPSAT-8 Arirang-8 satellite",
+        "video_query_en": "Airbus AI security software vulnerability scan",
         "images": [
           {
-            "anchor": "O novo contrato espacial",
-            "query_en": "Hanwha Systems satellite technology"
+            "anchor": "O desafio da segurança no software moderno",
+            "query_en": "Airbus digital software development facility"
           },
           {
-            "anchor": "Papel do KARI e envolvimento institucional",
-            "query_en": "Korea Aerospace Research Institute KARI"
+            "anchor": "O papel da inteligência artificial na varredura",
+            "query_en": "Artificial intelligence code analysis screen"
+          },
+          {
+            "anchor": "Varredura automatizada de extensas bases de código de software",
+            "query_en": "Cybersecurity automated code vulnerability scanning"
+          },
+          {
+            "anchor": "Identificação rápida de padrões suspeitos em linhas de programação",
+            "query_en": "Programming code analysis on computer monitor"
+          },
+          {
+            "anchor": "Priorização de riscos com base no impacto potencial",
+            "query_en": "Cybersecurity risk management dashboard"
+          },
+          {
+            "anchor": "Constatação de vulnerabilidades críticas",
+            "query_en": "Security engineer reviewing critical alerts"
+          },
+          {
+            "anchor": "Localização de 65 falhas de segurança consideradas altamente críticas",
+            "query_en": "Software bug error logs on computer screen"
+          },
+          {
+            "anchor": "Necessidade de adaptação a prazos e janelas de correção reduzidos",
+            "query_en": "IT security team working in office"
+          },
+          {
+            "anchor": "Ajustes nos processos internos de resposta a incidentes",
+            "query_en": "Cybersecurity incident response meeting"
           }
         ]
       }
     },
     {
-      "id": "9d955786-6089-4552-bd37-b9772fa17320",
-      "title": "Hanwha Ocean Conquista Primeiro Pedido de Navios MGC em 22 Anos",
+      "id": "6dfff520-3e2f-45b2-b562-3d61dbb420ea",
+      "title": "Foxconn demite funcionários por suposto furto de produtos de IA, apontados como chips da Nvidia",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Hanwha Ocean shipyard gas carriers",
+        "video_query_en": "Foxconn Ingrasys AI server plant Nvidia chips theft Taiwan",
         "images": [
           {
-            "anchor": "Detalhes Técnicos dos Novos Navios",
-            "query_en": "medium gas carrier ship"
+            "anchor": "Detalhes da Ocorrência",
+            "query_en": "Foxconn factory Taiwan"
           },
           {
-            "anchor": "Dois navios transportadores de gás de médio porte (MGC) de 45.000 metros cúbicos de capacidade",
-            "query_en": "LPG dual fuel engine ship"
-          },
-          {
-            "anchor": "Retorno Histórico ao Mercado",
-            "query_en": "Hanwha Ocean shipyard"
+            "anchor": "Medidas e Desdobramentos",
+            "query_en": "Ingrasys server facility"
           }
         ]
       }
     },
     {
-      "id": "54555c2a-7c12-4bbd-9787-417d04a8ad53",
-      "title": "Hana Technology pede recuperação judicial após perdas financeiras",
+      "id": "96f8c63e-157b-4ef3-8894-f637052ee189",
+      "title": "UMC amplia orçamento de capital para NT$ 138,9 bilhões com foco em inteligência artificial e SiPh",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Hana Technology bankruptcy rehabilitation battery equipment maker",
+        "video_query_en": "UMC semiconductor AI advanced packaging SiPh",
         "images": [
           {
-            "anchor": "O pedido de reabilitação judicial",
-            "query_en": "Suwon Bankruptcy Court building"
+            "anchor": "Reajuste orçamentário e novos investimentos",
+            "query_en": "United Microelectronics UMC semiconductor wafer factory"
           },
           {
-            "anchor": "Motivos da crise financeira",
-            "query_en": "battery manufacturing equipment factory"
+            "anchor": "Parcerias estratégicas e acordos de tecnologia",
+            "query_en": "Faraday Technology corporate building semiconductor"
           },
           {
-            "anchor": "Objetivos da medida",
-            "query_en": "business rehabilitation and restructuring meeting"
+            "anchor": "Foco em SiPh e embalagens avançadas",
+            "query_en": "Silicon photonics SiPh advanced semiconductor packaging"
+          }
+        ]
+      }
+    },
+    {
+      "id": "63322944-867b-4ccb-b440-349484755ed5",
+      "title": "Comitê do Congresso dos EUA propõe produção conjunta e intercambiável de drones entre Estados Unidos, Taiwan, Japão e Ucrânia",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "US House committee drones Taiwan Japan Ukraine manufacturing standards",
+        "images": [
+          {
+            "anchor": "Uma iniciativa estratégica para sistemas não tripulados",
+            "query_en": "military drone manufacturing facility assembly line"
+          },
+          {
+            "anchor": "Padrões compartilhados e capacidade de substituição",
+            "query_en": "unmanned aerial vehicle drone technology components"
+          },
+          {
+            "anchor": "O contexto da segurança global e parcerias industriais",
+            "query_en": "US Capitol building Washington DC defense committee"
+          }
+        ]
+      }
+    },
+    {
+      "id": "acb26fb2-5a73-4166-846b-ea02a0521b53",
+      "title": "Nova regra de Washington sobre energia traseira coloca nó avançado da TSMC atrás de exigência de licença",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "TSMC A16 chip technology US export controls",
+        "images": [
+          {
+            "anchor": "O Impacto das Novas Regras dos Estados Unidos",
+            "query_en": "TSMC semiconductor facility Taiwan"
+          },
+          {
+            "anchor": "Detalhes Sobre a Regulamentação de Software",
+            "query_en": "chip design software semiconductor workspace"
+          },
+          {
+            "anchor": "Consequências para a Indústria de Semicondutores",
+            "query_en": "advanced silicon wafer manufacturing cleanroom"
+          }
+        ]
+      }
+    },
+    {
+      "id": "0f45fe7b-c9d2-4175-80e5-abf71589d4b9",
+      "title": "A guinada política no Texas e o futuro das empresas de tecnologia no estado",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Texas midterm elections political shift Tesla Austin",
+        "images": [
+          {
+            "anchor": "A guinada política no Texas",
+            "query_en": "Texas state capitol building Austin"
+          },
+          {
+            "anchor": "O impacto sobre a Tesla e outras gigantes",
+            "query_en": "Tesla Gigafactory Texas Austin"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d1560ec6-9007-44c4-98ac-33855f8d2561",
+      "title": "Comissão da Câmara dos EUA destaca semicondutores e servidores de IA de Taiwan para estreitar laços de defesa",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "US House China panel Taiwan semiconductors AI servers defense",
+        "images": [
+          {
+            "anchor": "A Importância Estratégica de Taiwan",
+            "query_en": "Taiwan semiconductor manufacturing cleanroom TSMC"
+          },
+          {
+            "anchor": "Contexto Geopolítico e Tecnológico",
+            "query_en": "US Capitol building Washington DC"
+          },
+          {
+            "anchor": "Próximos Passos na Relação Bilateral",
+            "query_en": "AI server racks data center hardware"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ab0b102e-9922-45a0-b416-9ff238095bd3",
+      "title": "Samsung espera estreia do DDR6 em 2030 enquanto LPDDR ganha força em servidores",
+      "category": "Computadores",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Samsung DDR6 LPDDR memory AI servers technology",
+        "images": [
+          {
+            "anchor": "A expansão do LPDDR no mercado de servidores",
+            "query_en": "Samsung LPDDR memory semiconductor server hardware"
+          },
+          {
+            "anchor": "Demanda crescente por largura de banda em servidores de inteligência artificial",
+            "query_en": "AI server rack data center memory bandwidth"
+          },
+          {
+            "anchor": "O cronograma de validação e o caminho até o DDR6",
+            "query_en": "Samsung electronics semiconductor technology laboratory"
+          }
+        ]
+      }
+    },
+    {
+      "id": "e5c79ba8-a359-425c-aaeb-800c282ab174",
+      "title": "Novas restrações a chips nos EUA sofrem nova derrota legislativa na Câmara",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "US chip export controls semiconductor legislation",
+        "images": [
+          {
+            "anchor": "Detalhes da Votação e Conteúdo Travado",
+            "query_en": "US House of Representatives voting chamber"
+          },
+          {
+            "anchor": "Impacto no Cenário de Exportações e Pressões Geopolíticas",
+            "query_en": "Advanced semiconductor manufacturing equipment"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b0760eaa-eb55-4145-bd7c-dfa0bc7adeb0",
+      "title": "Doosan avalia investimento em substrato de vidro e aquisição da SK Siltron",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Doosan semiconductor glass substrate SK Siltron",
+        "images": [
+          {
+            "anchor": "Contexto da aquisição da SK Siltron",
+            "query_en": "SK Siltron silicon wafer manufacturing"
+          },
+          {
+            "anchor": "O mercado de substratos de vidro",
+            "query_en": "semiconductor glass substrate technology"
+          },
+          {
+            "anchor": "Estratégia de entrada: Aporte financeiro em empresa de processamento de vidro de precisão.",
+            "query_en": "precision glass processing technology"
+          }
+        ]
+      }
+    },
+    {
+      "id": "aaa1df77-2b6f-4269-9ee1-2706b70199e3",
+      "title": "GTA 6 e Ocarina of Time impulsionam gastos com jogos nos EUA em 31% em novembro de 2026",
+      "category": "Games",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "GTA 6 and Ocarina of Time November 2026 Circana US video game spending report",
+        "images": [
+          {
+            "anchor": "Recorde histórico de gastos em novembro",
+            "query_en": "US video game spending chart Circana November 2026"
+          },
+          {
+            "anchor": "O impacto histórico de Grand Theft Auto 6",
+            "query_en": "Grand Theft Auto 6 gameplay artwork Rockstar Games"
+          },
+          {
+            "anchor": "O sucesso do remake de Ocarina of Time",
+            "query_en": "The Legend of Zelda Ocarina of Time remake Nintendo Switch 2"
+          },
+          {
+            "anchor": "Crescimento de hardware, acessórios e conteúdo",
+            "query_en": "Nintendo Switch 2 console hardware setup"
+          },
+          {
+            "anchor": "Os jogos mais vendidos de novembro de 2026",
+            "query_en": "video game controller gaming setup retail"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cbe73120-54ef-4323-8a06-b5931f6db7cc",
+      "title": "GTA 6 lidera rankings de novembro da Newzoo mesmo após apenas 12 dias de vendas",
+      "category": "Games",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "GTA 6 Newzoo November console revenue MAU charts analysis",
+        "images": [
+          {
+            "anchor": "O impacto de Fortnite e o sucesso no PC",
+            "query_en": "Fortnite One Piece crossover gameplay November 2026"
+          },
+          {
+            "anchor": "Remakes, DLCs e atualizações movimentam các rankings",
+            "query_en": "The Legend of Zelda Ocarina of Time remake gameplay"
+          },
+          {
+            "anchor": "Panorama dos consoles e computadores",
+            "query_en": "Grand Theft Auto 6 gameplay console graphics"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2b395730-e643-4b68-8494-13f4907e8fc4",
+      "title": "GTA 6 roubou mais jogadores do Minecraft em novembro, aponta estudo",
+      "category": "Games",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "GTA 6 impact on other games Ampere Analysis study",
+        "images": [
+          {
+            "anchor": "O impacto direto no Minecraft e em outros títulos",
+            "query_en": "Minecraft gameplay block world"
+          },
+          {
+            "anchor": "EA Sports FC 26, que viu 51% dos jogadores que testaram GTA 6 deixarem de retornar ao título esportivo em novembro.",
+            "query_en": "EA Sports FC video game match"
+          },
+          {
+            "anchor": "Battlefield 6, registrando uma taxa de abandono de 50% entre os usuários que migraram para o novo jogo.",
+            "query_en": "Battlefield action military shooter game"
+          },
+          {
+            "anchor": "GTA 5, o antecessor da franquia, que perdeu 37% de sua base recente para a novidade.",
+            "query_en": "Grand Theft Auto V game environment"
+          },
+          {
+            "anchor": "Rocket League, com 30% de jogadores que abandonaram o título temporariamente ou permanentemente.",
+            "query_en": "Rocket League cars playing soccer arena"
+          },
+          {
+            "anchor": "Roblox, que contabilizou uma taxa de 27% de migração sem retorno no período.",
+            "query_en": "Roblox virtual worlds avatars"
+          },
+          {
+            "anchor": "A dinâmica dos jogos como serviço e o ciclo de vida",
+            "query_en": "Fortnite battle royale gameplay season"
+          },
+          {
+            "anchor": "As ressalvas metodológicas e os próximos passos",
+            "query_en": "Video game analytics data charts screens"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d65f53ec-d0f6-4117-9143-c824f83ffc49",
+      "title": "Testamos Stage Fright: o novo jogo de puzzle cooperativo da Ghost Town Games",
+      "category": "Games",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Stage Fright Ghost Town Games preview gameplay",
+        "images": [
+          {
+            "anchor": "Primeiras impressões na sede da Hello Games",
+            "query_en": "Hello Games Guildford office exterior"
+          },
+          {
+            "anchor": "A mecânica de dois planos e mundos paralelos",
+            "query_en": "Cooperative puzzle game split screen gameplay"
+          },
+          {
+            "anchor": "Pacing e fases focadas em habilidade",
+            "query_en": "Escape room puzzle video game concept"
+          },
+          {
+            "anchor": "Expectativas técnicas para os consoles da Nintendo",
+            "query_en": "Nintendo Switch console gaming setup"
+          }
+        ]
+      }
+    },
+    {
+      "id": "0060eda0-2d69-494b-a81f-3cab587d850a",
+      "title": "Professor Layton conquista o topo dos gráficos de vendas físicos no Japão",
+      "category": "Games",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Japanese physical charts Professor Layton and The New World of Steam sales",
+        "images": [
+          {
+            "anchor": "O sucesso de Professor Layton e as estreias da semana",
+            "query_en": "Professor Layton and The New World of Steam gameplay"
+          },
+          {
+            "anchor": "Professor Layton and the New World of Steam",
+            "query_en": "Professor Layton and the New World of Steam artwork"
+          },
+          {
+            "anchor": "Rhythm Heaven Groove",
+            "query_en": "Rhythm Heaven Nintendo Switch"
+          },
+          {
+            "anchor": "Nintendo Switch Sports Resort",
+            "query_en": "Nintendo Switch Sports game"
+          },
+          {
+            "anchor": "Monster Hunter Wilds",
+            "query_en": "Monster Hunter Wilds gameplay"
+          },
+          {
+            "anchor": "The Legend of Zelda: Ocarina of Time",
+            "query_en": "The Legend of Zelda Ocarina of Time"
+          },
+          {
+            "anchor": "Dragon Quest Monsters: The Withered World",
+            "query_en": "Dragon Quest Monsters game"
+          },
+          {
+            "anchor": "Attack on Titan 3",
+            "query_en": "Attack on Titan game"
+          },
+          {
+            "anchor": "Panorama do mercado de hardware",
+            "query_en": "Nintendo Switch 2 console hardware"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1e8d0fd7-227e-4a91-af10-9a4b47285437",
+      "title": "Queen's Domain ultrapassa a marca de 500 mil cópias vendidas e ganha desconto na eShop",
+      "category": "Games",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Queens Domain Switch 2 gameplay review",
+        "images": [
+          {
+            "anchor": "Uma surpresa no cenário de jogos",
+            "query_en": "Freshly Baked game developer"
+          },
+          {
+            "anchor": "Crescimento expressivo nas vendas",
+            "query_en": "Queens Domain game screenshot"
+          },
+          {
+            "anchor": "Desconto promocional e recepção da crítica",
+            "query_en": "Nintendo eShop store logo"
           }
         ]
       }
@@ -763,148 +815,160 @@
       "error": "Categoria inválida retornada pelo Gemini: Séries e Animações"
     },
     {
-      "id": "25c459f5-ee71-4674-a0d5-8dfbbc707da5",
-      "title": "Lanternas Verdes ganham novidades com a chegada de Guy Gardner em jogo da DC",
-      "category": "Games",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Injustice 2 Mobile Guy Gardner Green Lantern gameplay",
-        "images": [
-          {
-            "anchor": "O cenário dos jogos da DC e o papel de Injustice 2 Mobile",
-            "query_en": "Injustice 2 Mobile game interface logo"
-          },
-          {
-            "anchor": "- Guy Gardner: Adicionado recentemente ao jogo com seu uniforme clássico das HQs e o icônico corte de cabelo tigelado.",
-            "query_en": "Guy Gardner Green Lantern comic book art"
-          },
-          {
-            "anchor": "A chegada de Guy Gardner ao universo mobile",
-            "query_en": "Injustice 2 Mobile Guy Gardner character model"
-          },
-          {
-            "anchor": "Perspectivas de futuras colaborações",
-            "query_en": "Injustice 2 Mobile Lex Luthor character"
-          }
-        ]
-      }
-    },
-    {
-      "id": "4186ac49-a7ff-445e-865b-aaca9a38171e",
-      "title": "Novo jogo gratuito de infiltração na Steam conquista fãs com estilo inspirado em Metal Gear Solid",
-      "category": "Games",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Intravenous 3 Borderline gameplay stealth Metal Gear vibe",
-        "images": [
-          {
-            "anchor": "A trama de vingança em Intravenous 3: Borderline",
-            "query_en": "Intravenous 3 Borderline game mercenary character"
-          },
-          {
-            "anchor": "Paralelos com Metal Gear Solid",
-            "query_en": "Intravenous 3 stealth tactical gameplay top down"
-          },
-          {
-            "anchor": "Uma abordagem mais implacável",
-            "query_en": "Intravenous 3 guard enemy alert combat pc game"
-          },
-          {
-            "anchor": "Combate tático e limitações do prólogo",
-            "query_en": "Intravenous 3 gunplay action stealth mission"
-          },
-          {
-            "anchor": "Intravenous 3: Borderline",
-            "query_en": "Intravenous 3 Borderline steam banner game"
-          }
-        ]
-      }
-    },
-    {
-      "id": "12be9ca6-cb53-4c38-a745-e7eb5ea168e1",
-      "title": "PlayStation Plus lança avatares gratuitos de Spider-Man: Brand New Day e jogos de outubro",
-      "category": "Games",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "PlayStation Plus October games and Spider Man Brand New Day avatars",
-        "images": [
-          {
-            "anchor": "Como resgatar os avatares de Spider-Man",
-            "query_en": "Spider-Man profile avatars PlayStation Network"
-          },
-          {
-            "anchor": "Jogos mensais do PlayStation Plus em outubro",
-            "query_en": "PlayStation Plus October monthly games F1 25 Hunt Showdown 1896"
-          }
-        ]
-      }
-    },
-    {
-      "id": "0577bfed-3555-4cfd-94b1-8c76ab308f00",
-      "title": "O Prime Big Deal Days de outubro chegou ao fim: confira as ofertas que ainda valem a pena",
-      "category": "Inteligência Artificial",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Amazon Prime Big Deal Days 2026 best tech deals recap",
-        "images": [
-          {
-            "anchor": "Melhores ofertas de áudio",
-            "query_en": "Bose QuietComfort headphones product shot"
-          },
-          {
-            "anchor": "Apple: Descontos em dispositivos e acessórios",
-            "query_en": "Apple AirPods Pro 3 charging case"
-          },
-          {
-            "anchor": "TVs e entretenimento doméstico",
-            "query_en": "Toshiba 43-inch M450 Series QLED TV"
-          },
-          {
-            "anchor": "Casa, cozinha e lazer ao ar livre",
-            "query_en": "Nespresso Vertuo Pop+ Deluxe coffee machine"
-          },
-          {
-            "anchor": "Coleman 100-Quart Marine",
-            "query_en": "Coleman 100-Quart Marine Cooler"
-          },
-          {
-            "anchor": "Beleza, jogos e acessórios",
-            "query_en": "Shark CryoGlow LED Face Mask"
-          },
-          {
-            "anchor": "Samsung 32-inch Odyssey G5",
-            "query_en": "Samsung Odyssey G5 gaming monitor"
-          },
-          {
-            "anchor": "Lego Star Wars Millennium Falcon",
-            "query_en": "Lego Star Wars Millennium Falcon set"
-          }
-        ]
-      }
-    },
-    {
-      "id": "91ffd7ab-9327-41c6-a07f-fdd566f769e2",
-      "title": "Melhores ofertas de Apple no Prime Big Deal Days: descontos em MacBooks, iPads e AirPods",
+      "id": "16682ac2-69fc-415c-8da6-060af05b7361",
+      "title": "Probaram e aprovaram: o protetor de respingos dobrável que facilita a limpeza na cozinha",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "October Prime Day 2026 Apple deals review",
+        "video_query_en": "Kuhn Rikon foldable splatter guard review",
         "images": [
           {
-            "anchor": "Oportunidades no Prime Big Deal Days",
-            "query_en": "Amazon Prime Big Deal Days sale banner"
+            "anchor": "O desafio da cúrcuma e dos preparos intensos",
+            "query_en": "turmeric soup cooking in a skillet"
           },
           {
-            "anchor": "Destaques em Áudio e Wearables",
-            "query_en": "Apple AirPods 4 and Apple Watch Series 12"
+            "anchor": "Como funciona o protetor de respingos da Kuhn Rikon",
+            "query_en": "Kuhn Rikon foldable splatter guard kitchen tool"
           },
           {
-            "anchor": "Performance com MacBooks e iPads",
-            "query_en": "Apple MacBook Air M5 and iPad Air M4"
+            "anchor": "Os testes práticos e a eficiência contra a sujeira",
+            "query_en": "stovetop cooking with splatter guard protection"
           },
           {
-            "anchor": "Acessórios e periféricos",
-            "query_en": "Apple AirTag 2 and Magic Mouse"
+            "anchor": "Pontos positivos e negativos do utensílio",
+            "query_en": "folded silicone kitchen splatter guard in drawer"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2ebcc854-9a71-45e4-8c36-069c0fd9c975",
+      "title": "Monster Hunter Rise Ultrapassa a Marca de 20 Milhões de Cópias Vendidas Globalmente",
+      "category": "Games",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Monster Hunter Rise 20 million sales celebration trailer",
+        "images": [
+          {
+            "anchor": "O Marco Histórico de Monster Hunter Rise",
+            "query_en": "Monster Hunter Rise key art Nintendo Switch"
+          },
+          {
+            "anchor": "Comparações com Outros Jogos da Franquia",
+            "query_en": "Monster Hunter World gameplay action Capcom"
+          },
+          {
+            "anchor": "Comemorações e Promoções Atuais",
+            "query_en": "Monster Hunter Rise Sunbreak expansion monster"
+          },
+          {
+            "anchor": "O Futuro da Franquia e Próximos Lançamentos",
+            "query_en": "Monster Hunter Wilds game trailer graphics"
+          }
+        ]
+      }
+    },
+    {
+      "id": "4c24b2f1-0534-49ea-8c5e-12e6fa4af191",
+      "title": "Nintendo anuncia novo pacote de hardware com opção de jogos para o Switch 2 no Japão",
+      "category": "Games",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Nintendo Switch 2 hardware bundle announcement",
+        "images": [
+          {
+            "anchor": "O novo pacote Choose-Your-Game",
+            "query_en": "Nintendo Switch 2 console box"
+          },
+          {
+            "anchor": "Mario Kart World",
+            "query_en": "Mario Kart World gameplay"
+          },
+          {
+            "anchor": "Tomodachi Life: Living the Dream",
+            "query_en": "Tomodachi Life Living the Dream"
+          },
+          {
+            "anchor": "Nintendo Switch Sports Resort",
+            "query_en": "Nintendo Switch Sports Resort game"
+          },
+          {
+            "anchor": "Detalhes do hardware e edições recentes",
+            "query_en": "Nintendo Switch 2 special edition bundle"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d4cc9553-b1d2-411d-9aca-fd880ec67dfd",
+      "title": "Frostpunk é anunciado para o Nintendo Switch com demonstração e data de lançamento",
+      "category": "Games",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Frostpunk Nintendo Switch announcement gameplay",
+        "images": [
+          {
+            "anchor": "Data de lançamento e demonstração no eShop",
+            "query_en": "Nintendo Switch eShop logo console"
+          },
+          {
+            "anchor": "Anúncio do Frostpunk 1886 e expansão da franquia",
+            "query_en": "Frostpunk gameplay snow city"
+          },
+          {
+            "anchor": "Dinâmicas de sobrevivência e jogabilidade",
+            "query_en": "Frostpunk steam city generator"
+          },
+          {
+            "anchor": "Recepção crítica e histórico",
+            "query_en": "Frostpunk survival game art"
+          },
+          {
+            "anchor": "Construir uma cidade impulsionada a vapor para enfrentar o frio avassalador",
+            "query_en": "Frostpunk frozen wasteland generator"
+          },
+          {
+            "anchor": "Estabelecer leis e governar a sociedade de acordo com a própria vontade",
+            "query_en": "Frostpunk laws interface"
+          },
+          {
+            "anchor": "Utilizar o calor como recurso essencial para a sobrevivência",
+            "query_en": "Frostpunk heat zone coal"
+          },
+          {
+            "anchor": "Garantir recursos cruciais em momentos de necessidade",
+            "query_en": "Frostpunk resource management"
+          },
+          {
+            "anchor": "Explorar os ermos congelados em busca de conhecimento, sobreviventes e suprimentos",
+            "query_en": "Frostpunk scout expedition snow"
+          },
+          {
+            "anchor": "Tomar decisões difíciles sob circunstâncias extremas",
+            "query_en": "Frostpunk moral choice event"
+          }
+        ]
+      }
+    },
+    {
+      "id": "392c991e-1472-42ca-8e3d-f3d086a848ce",
+      "title": "Star Wars: Galactic Racer chega ao Amazon Luna para assinantes Prime",
+      "category": "Games",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Star Wars Galactic Racer Amazon Luna gameplay trailer",
+        "images": [
+          {
+            "anchor": "Modos de Jogo e Plataformas",
+            "query_en": "Star Wars Galactic Racer gameplay Fuse Games"
+          },
+          {
+            "anchor": "A Visão da Amazon para o Cloud Gaming",
+            "query_en": "Amazon Luna cloud gaming service interface"
+          },
+          {
+            "anchor": "O Público-Alvo e o Futuro do Luna",
+            "query_en": "Jeff Gattis Amazon Gaming"
           }
         ]
       }
