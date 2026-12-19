@@ -1,610 +1,720 @@
 {
-  "updated_at": "2026-12-18T13:44:44.844Z",
+  "updated_at": "2026-12-18T19:51:52.993Z",
   "model": "gemini-3.5-flash-lite",
   "processed": [
     {
-      "id": "faf6b144-78b2-4c4e-8bf6-e998f9678ee2",
-      "title": "Shinjiro Koizumi evita pressões sobre morte de oficial das Forças de Autodefesa Terrestre",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Shinjiro Koizumi Japan Defense Minister GSDF press conference",
-        "images": [
-          {
-            "anchor": "A polêmica envolvendo o treinamento não oficial",
-            "query_en": "Japan Ground Self Defense Force uniform training"
-          },
-          {
-            "anchor": "As declarações do ministro da Defesa",
-            "query_en": "Shinjiro Koizumi press conference Japan"
-          }
-        ]
-      }
-    },
-    {
-      "id": "a2a1548a-ccda-4764-969e-c7fab6e3b2c1",
-      "title": "Quarterback Thomas Castellanos é liberado para jogar os playoffs pelo Texas Tech",
-      "category": "Games",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Thomas Castellanos Texas Tech football",
-        "images": [
-          {
-            "anchor": "Decisão judicial garante presença em campo",
-            "query_en": "Texas Tech football stadium"
-          },
-          {
-            "anchor": "Ação civil contra a NCAA",
-            "query_en": "NCAA headquarters building"
-          },
-          {
-            "anchor": "Detalhes da decisão e declarações",
-            "query_en": "Kirby Hocutt Texas Tech athletic director"
-          }
-        ]
-      }
-    },
-    {
-      "id": "4b2b8364-e066-4eac-97cb-471f6462da48",
-      "title": "Japão endurece regras para o descarte de baterias de íon-lítio após incidentes",
-      "category": "Segurança",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "lithium ion battery disposal fire safety japan waste management",
-        "images": [
-          {
-            "anchor": "O problema dos incêndios no descarte de lixo",
-            "query_en": "lithium ion battery fire hazard garbage truck"
-          },
-          {
-            "anchor": "Novas exigências para municípios e empresas",
-            "query_en": "waste sorting facility recycling japan"
-          },
-          {
-            "anchor": "Cronograma de implementação",
-            "query_en": "modern electronic waste recycling plant"
-          }
-        ]
-      }
-    },
-    {
-      "id": "df1e70d5-63d9-4e21-a7f8-2821f3e85fb9",
-      "title": "Japão aprova revisão profunda de documentos de segurança nacional",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Japan security policy revisions national defense strategy",
-        "images": [
-          {
-            "anchor": "Uma mudança estratégica antecipada",
-            "query_en": "Japan Prime Minister Sanae Takaichi cabinet meeting"
-          },
-          {
-            "anchor": "Declarações do governo e integração de recursos",
-            "query_en": "Japan Self Defense Forces defense technology"
-          }
-        ]
-      }
-    },
-    {
-      "id": "0a23e291-b8db-46ae-a72e-175905fde39c",
-      "title": "\"Política de prostituição\": quando rumores japoneses retornam como notícias estrangeiras",
-      "category": "Internet",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Japan misinformation social media foreign news",
-        "images": [
-          {
-            "anchor": "A origem do termo e o papel da imprensa sensacionalista",
-            "query_en": "Japanese media tabloid newspaper"
-          },
-          {
-            "anchor": "O fenômeno do auto-orientalismo e o olhar estrangeiro",
-            "query_en": "Social media smartphone screen timeline"
-          }
-        ]
-      }
-    },
-    {
-      "id": "252e3b6f-5089-4371-bdac-1b263e3314a7",
-      "title": "Sara Duterte's ouster raises questions over Philippines' next leader",
-      "status": "error",
-      "error": "Categoria inválida retornada pelo Gemini: Politica"
-    },
-    {
-      "id": "3c2db3bd-c3b8-4b4d-abd6-d06eef3e4dda",
-      "title": "A Eurásia no centro da competição estratégica entre Estados Unidos e China",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "G20 summit Miami geopolitics Eurasia US China competition",
-        "images": [
-          {
-            "anchor": "A recente cúpula do Grupo de 20 (G20) realizada no Trump National Doral Miami",
-            "query_en": "G20 leaders group photo Miami golf club"
-          },
-          {
-            "anchor": "Acordos e a Nova Conectividade Eurasiática",
-            "query_en": "Eurasian freight trains railway infrastructure Central Asia"
-          },
-          {
-            "anchor": "O Papel Estratégico do Uzbequistão",
-            "query_en": "Shavkat Mirziyoyev president of Uzbekistan"
-          },
-          {
-            "anchor": "O Impacto Geopolítico e a Competição Global",
-            "query_en": "Donald Trump G20 summit meeting leaders"
-          }
-        ]
-      }
-    },
-    {
-      "id": "701c7cc9-3854-4bcb-9e75-82d530dc440e",
-      "title": "BOJ chief Ueda puts wage talks, consumption tax cut in focus for 2027",
-      "status": "error",
-      "error": "Categoria inválida retornada pelo Gemini: Economia"
-    },
-    {
-      "id": "b2087d8b-773b-4cc7-bae2-c1fe4f0f2eea",
-      "title": "Japão realiza profunda reformulação em sua estratégia de defesa com foco em submarinos nucleares e inteligência artificial",
+      "id": "0a25d90c-a9f1-407f-8b73-7104caa80c08",
+      "title": "A grande reformulação da estratégia de defesa do Japão: 5 pontos essenciais",
       "category": "Ciência",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Japan new security strategy defense buildup submarines AI",
+        "video_query_en": "Japan new defense strategy nuclear submarines drones 2026",
         "images": [
           {
-            "anchor": "O o que dizem os novos documentos de segurança",
-            "query_en": "Japan Ground Self Defense Force equipment military"
+            "anchor": "O contexto e os motivos da revisão antecipada",
+            "query_en": "Sanae Takaichi press conference Japan prime minister"
           },
           {
-            "anchor": "Por que o Japão revisou sua estratégia agora",
-            "query_en": "Prime Minister Sanae Takaichi press conference Tokyo"
+            "anchor": "O que dizem os documentos estratégicos",
+            "query_en": "Japan Ground Self Defense Force tank military exercise"
           },
           {
-            "anchor": "O o debate em torno dos submarinos nucleares",
-            "query_en": "Japanese submarine fleet naval defense"
+            "anchor": "O debate sobre os submarinos nucleares",
+            "query_en": "nuclear submarine underwater naval fleet"
           },
           {
-            "anchor": "O orçamento e o desafio do financiamento",
-            "query_en": "Tokyo financial district skyscrapers Japan economy"
+            "anchor": "Custos e financiamento do plano de defesa",
+            "query_en": "Tokyo financial district skyline Japan economy"
           },
           {
-            "anchor": "As reações internacionais e divisão regional",
-            "query_en": "Japan Self Defense Force missile deployment Hokkaido"
+            "anchor": "Reações internacionais e impacto regional",
+            "query_en": "Japan Maritime Self Defense Force destroyer ship"
           }
         ]
       }
     },
     {
-      "id": "30cea6f3-ab61-44dc-b7f4-f93fa3c427d3",
-      "title": "MOT fecha contrato de 3,7 bilhões de wons para equipamentos de componentes de bateria",
+      "id": "ef699cec-58ed-4c50-af69-747f314540c1",
+      "title": "Fabricante japonesa de óleos Nisshin Oillio compra empresa nos EUA e construirá fábrica na Itália",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "MOT battery component manufacturing equipment automation",
+        "video_query_en": "Nisshin Oillio cooking oil factory production",
         "images": [
           {
-            "anchor": "Novo contrato no setor de baterias",
-            "query_en": "battery manufacturing equipment factory"
+            "anchor": "Aquisição da Boyd Station nos Estados Unidos",
+            "query_en": "organic soybean processing plant United States"
           },
           {
-            "anchor": "Detalhes do acordo financeiro e operacional",
-            "query_en": "industrial automation machinery"
-          },
-          {
-            "anchor": "Aplicação dos equipamentos fornecidos",
-            "query_en": "battery casing production line"
+            "anchor": "Nova planta industrial na Itália",
+            "query_en": "Liguria region Italy landscape architecture"
           }
         ]
       }
     },
     {
-      "id": "656c12e7-bb45-4000-8ecb-9e76520f3867",
-      "title": "Hanwha Aerospace Mantém Classificação AA em Avaliação de Conformidade de Livre Comércio",
+      "id": "62833168-4ef8-4829-b635-779e2702c5ef",
+      "title": "Renesas compra a desenvolvedora de software Aras por US$ 2,25 bilhões",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Hanwha Aerospace fair trade compliance program",
+        "video_query_en": "Renesas Aras acquisition semiconductor software deal",
         "images": [
           {
-            "anchor": "O Anúncio da Classificação",
-            "query_en": "Hanwha Aerospace corporate office building"
+            "anchor": "Detalhes da transação e cronograma",
+            "query_en": "Renesas Electronics corporate office Tokyo"
           },
           {
-            "anchor": "O que é a Avaliação de Conformidade",
-            "query_en": "Korea Fair Trade Commission building"
+            "anchor": "O papel do software no crescimento da Renesas",
+            "query_en": "semiconductor design software user interface"
+          },
+          {
+            "anchor": "Expansão do ecossistema e histórico de aquisições",
+            "query_en": "Renesas semiconductor microchip technology"
+          },
+          {
+            "anchor": "Movimentos recentes no mercado de software",
+            "query_en": "stock market trading board graph"
+          },
+          {
+            "anchor": "Metas de longo prazo e foco em inteligência artificial",
+            "query_en": "power semiconductor microchip silicon wafer"
           }
         ]
       }
     },
     {
-      "id": "5f85688f-5d72-4437-b1a5-69a167ac2b45",
-      "title": "Carteira de pedidos dos três maiores fabricantes de equipamentos elétricos da Coreia do Sul ultrapassa 44 trilhões de wons",
+      "id": "4ef5015d-4c82-47f6-bc57-806517149623",
+      "title": "Consórcio Noetra desenvolve modelos de inteligência artificial soberana para robôs no Japão",
+      "category": "Inteligência Artificial",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Japan sovereign physical AI robots Noetra SoftBank Sony",
+        "images": [
+          {
+            "anchor": "Os novos modelos de IA da Noetra",
+            "query_en": "artificial intelligence neural network data visualization"
+          },
+          {
+            "anchor": "Noetra-110B",
+            "query_en": "computer processor semiconductor chip manufacturing"
+          },
+          {
+            "anchor": "Noetra-226B-A20B",
+            "query_en": "advanced robotics laboratory artificial intelligence"
+          },
+          {
+            "anchor": "Aplicações práticas e testes iniciais",
+            "query_en": "industrial humanoid robot working in factory"
+          },
+          {
+            "anchor": "O cenário estratégico do Japão na inteligência artificial",
+            "query_en": "Tokyo city skyline technology innovation hub"
+          }
+        ]
+      }
+    },
+    {
+      "id": "31779f30-f650-4b3d-9b94-ca6d77913ad4",
+      "title": "Japan to boost offshore wind power with financial support",
+      "status": "error",
+      "error": "Categoria inválida retornada pelo Gemini: Energia"
+    },
+    {
+      "id": "02ac5557-039b-4413-ac5b-d647e2bc1890",
+      "title": "Kansai Electric compra o Rihga Royal Hotel Osaka da investidora BGO por mais de 100 bilhões de ienes",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "South Korea power equipment makers transformer backlog",
+        "video_query_en": "Kansai Electric Rihga Royal Hotel Osaka acquisition",
         "images": [
           {
-            "anchor": "O crescimento das líderes do setor",
-            "query_en": "Hyosung Heavy Industries HD Hyundai Electric LS Electric transformer factory"
+            "anchor": "Situação atual e planos futuros para o hotel",
+            "query_en": "Rihga Royal Hotel Osaka building exterior"
           },
           {
-            "anchor": "Hyosung Heavy Industries: Consolidação como uma das principais forças no fornecimento de equipamentos pesados para redes de energia.",
-            "query_en": "Hyosung Heavy Industries transformer equipment"
+            "anchor": "Contexto financeiro e histórico das empresas",
+            "query_en": "Kansai Electric Power headquarters Osaka"
           },
           {
-            "anchor": "HD Hyundai Electric: Participação ativa no atendimento aos pedidos internacionais e domésticos de alta tecnologia para o setor elétrico.",
-            "query_en": "HD Hyundai Electric power transformer"
+            "anchor": "O início das obras de reurbanização nos terrenos adjacentes ao Rihga Royal Hotel Osaka está programado para começar em torno de 2030.",
+            "query_en": "Nakanoshima Osaka skyline aerial view"
           },
           {
-            "anchor": "LS Electric: Contribuição expressiva para o montante total de 44,13 trilhões de wons com soluções avançadas de automação e distribuição de energia.",
-            "query_en": "LS Electric power equipment switchgear"
+            "anchor": "A conclusão de todo o projeto de revitalização e desenvolvimento urbano é esperada para por volta de 2035.",
+            "query_en": "Osaka city urban redevelopment construction"
           },
           {
-            "anchor": "Fatores impulsionadores da demanda",
-            "query_en": "high voltage power transformer manufacturing electricity grid"
+            "anchor": "A Kansai Electric, por meio de sua divisão imobiliária Kanden Realty & Development e parceiros, avalia a reconstrução do hotel no mesmo local ou sua mudança para uma nova edificação em uma área próxima.",
+            "query_en": "Modern Japanese luxury hotel interior lobby"
+          },
+          {
+            "anchor": "Há também a proposta de construção de uma torre residencial de alto padrão em formato de condomínio no terreno atual do hotel, caso a opção de mudança seja confirmada, servindo como estratégia para viabilizar o retorno financeiro diante da alta nos custos de construção.",
+            "query_en": "Osaka high rise condominium apartment building"
           }
         ]
       }
     },
     {
-      "id": "ae647af8-69c4-4a8b-b7d2-b9dbb5655157",
-      "title": "Philenergy adota estrutura de co-CEO e promove novo executivo",
+      "id": "b6dc8926-2b6c-4871-9c3b-c4bcd8b3f9be",
+      "title": "Construtora japonesa atrai compradores de imóveis com aspiradores robô e persianas inteligentes",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Philenergy battery equipment manufacturing",
+        "video_query_en": "Tokyo real estate smart home tech trends",
         "images": [
           {
-            "anchor": "Objetivos da nova estrutura",
-            "query_en": "Philenergy corporate building and battery equipment"
-          }
-        ]
-      }
-    },
-    {
-      "id": "2e628427-8636-479e-b7a1-12240c8f2709",
-      "title": "Korea Aerospace Industries conclui voo de validação para drone de longo alcance",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Korea Aerospace Industries KAI unmanned aircraft drone flight",
-        "images": [
-          {
-            "anchor": "O projeto KAI-LUCAS",
-            "query_en": "Korea Aerospace Industries military drone"
-          }
-        ]
-      }
-    },
-    {
-      "id": "7997d877-272e-4962-a7df-8d7020d301f8",
-      "title": "SK Innovation vende fatia de 50% na SK Incheon Petrochem por 918,5 bilhões de wons",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "SK Innovation Vitol SK Incheon Petrochem deal",
-        "images": [
-          {
-            "anchor": "Acordo aprovado pelo conselho",
-            "query_en": "SK Innovation building Seoul headquarters"
+            "anchor": "O novo empreendimento inteligente em Chuo Ward",
+            "query_en": "Tokyo modern condominium building exterior architecture"
           },
           {
-            "anchor": "Nova fase de gestão compartilhada",
-            "query_en": "Vitol energy trading office building"
+            "anchor": "Custos e perfil do público-alvo",
+            "query_en": "Modern minimalist smart home living room Tokyo apartment"
+          },
+          {
+            "anchor": "O cenário do mercado imobiliário em Tóquio",
+            "query_en": "Tokyo cityscape skyline real estate market"
           }
         ]
       }
     },
     {
-      "id": "f55a3503-81f4-428d-b65c-41b5d206a861",
-      "title": "Hyundai Rotem Revela Roteiro para Serviços de Lançamento Espacial",
+      "id": "5c8be475-b3f0-46ed-8829-2bf6cb28ea62",
+      "title": "Sindicato da Toyota estabelece primeira meta de aumento salarial conjunto em sete anos",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Toyota workers union pay raise Japan labor talks",
+        "images": [
+          {
+            "anchor": "Fatores Econômicos e Contexto de Mercado",
+            "query_en": "Bank of Japan building Tokyo economy"
+          },
+          {
+            "anchor": "Abrangência da Federação",
+            "query_en": "Toyota factory workers Japan assembly line"
+          }
+        ]
+      }
+    },
+    {
+      "id": "65b42cea-822e-401f-bf90-33f3b252179e",
+      "title": "Matemático calcula combinações possíveis para peças de Lego após 20 anos",
       "category": "Ciência",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Hyundai Rotem space launch services methane engines roadmap",
+        "video_query_en": "lego mathematics computer calculation AI",
         "images": [
           {
-            "anchor": "Entrada no Mercado de Pequenos e Médios Lançadores",
-            "query_en": "Hyundai Rotem space launch vehicle methane engine"
+            "anchor": "A jornada de duas décadas",
+            "query_en": "classic Lego bricks mathematical puzzle"
+          },
+          {
+            "anchor": "O auxílio da tecnologia moderna",
+            "query_en": "supercomputer artificial intelligence data processing"
           }
         ]
       }
     },
     {
-      "id": "9bf58247-21e8-40fd-94e1-8a847de73a6b",
-      "title": "Coway conquista certificação de empresa amiga da família pela sexta vez consecutiva na Coreia do Sul",
-      "category": "Empresas",
+      "id": "7092883c-e3b3-4e16-a847-4d6467dbe5d6",
+      "title": "Powerbank MagSafe ultrafina da Anker está em promoção na Amazon por 40 euros",
+      "category": "Smartphones",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Coway corporate culture family friendly certification",
+        "video_query_en": "Anker MagSafe Powerbank review",
         "images": [
           {
-            "anchor": "Reconhecimento na Coreia do Sul",
-            "query_en": "Coway office building South Korea"
+            "anchor": "Desconto na Amazon",
+            "query_en": "Amazon warehouse delivery package"
           },
           {
-            "anchor": "O programa de certificação",
-            "query_en": "South Korea government building Seoul"
+            "anchor": "Design e Portabilidade",
+            "query_en": "Anker ultra thin powerbank"
+          },
+          {
+            "anchor": "Carregamento Prático com MagSafe",
+            "query_en": "MagSafe battery pack on smartphone"
           }
         ]
       }
     },
     {
-      "id": "c579c0c9-6bfa-4f20-9873-bb901b8ee60f",
-      "title": "HD Hyundai Conclui Primeiro Navio em Estaleiro nas Filipinas",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "HD Hyundai ship christening Philippine shipyard",
-        "images": [
-          {
-            "anchor": "Marco Histórico na Produção Naval",
-            "query_en": "HD Hyundai shipyard operations"
-          },
-          {
-            "anchor": "Cerimônia e Especificações da Embarcação",
-            "query_en": "petroleum product carrier ship naming ceremony"
-          }
-        ]
-      }
-    },
-    {
-      "id": "2124b01c-aab8-4819-940f-c95268261c5a",
-      "title": "KAI Finaliza os Custos de Desenvolvimento do KF-21 em 6,88 Trilhões de Wons",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "KAI KF-21 fighter jet development cost",
-        "images": [
-          {
-            "anchor": "Conclusão do Processo de Desenvolvimento",
-            "query_en": "Korea Aerospace Industries KAI building"
-          },
-          {
-            "anchor": "Verificação de Gastos Reais",
-            "query_en": "KF-21 Boramae fighter jet flight"
-          }
-        ]
-      }
-    },
-    {
-      "id": "769e7aae-a8d7-40a3-9d7d-59a430ddee9c",
-      "title": "União Europeia aplica multa recorde de 1,9 bilhão de euros ao TikTok por design viciante",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "EU fines TikTok 1.9 billion euros addictive design",
-        "images": [
-          {
-            "anchor": "Reações oficiais e o impacto do design",
-            "query_en": "Henna Virkkunen European Commission press conference"
-          },
-          {
-            "anchor": "Histórico de sanções sob a Lei de Serviços Digitais",
-            "query_en": "European Union flag Brussels building"
-          },
-          {
-            "anchor": "Maior multa da história",
-            "query_en": "TikTok app smartphone screen addictive design"
-          },
-          {
-            "anchor": "Precedentes com outras empresas",
-            "query_en": "Elon Musk X social media headquarters"
-          },
-          {
-            "anchor": "Pressão sobre a Meta",
-            "query_en": "Meta headquarters sign California"
-          },
-          {
-            "anchor": "Prazos e exigências para o TikTok",
-            "query_en": "Teenager using smartphone at night bedroom"
-          },
-          {
-            "anchor": "Defesa da empresa e cenário internacional",
-            "query_en": "TikTok logo on mobile phone screen"
-          }
-        ]
-      }
-    },
-    {
-      "id": "e4e2d941-08e9-4a0e-a298-4ab1f70e23b9",
-      "title": "Centros de dados de inteligência artificial ganham gêmeos digitais antes da construção",
-      "category": "Inteligência Artificial",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "NVIDIA Omniverse data centre digital twin AI simulation",
-        "images": [
-          {
-            "anchor": "A expansão da infraestrutura de IA e a complexidade operacional",
-            "query_en": "artificial intelligence data centre server racks infrastructure"
-          },
-          {
-            "anchor": "O lançamento da Deloitte India com NVIDIA Omniverse",
-            "query_en": "NVIDIA Omniverse 3D digital twin technology visualization"
-          }
-        ]
-      }
-    },
-    {
-      "id": "8f41f8c8-5b44-44cb-83ba-cf6a2065f45b",
-      "title": "A multa recorde da União Europeia contra o TikTok devido ao design viciante",
+      "id": "e8d195ad-51d5-4d02-8fd0-e18e80da6c9d",
+      "title": "Controle de internet na Rússia: navegação móvel via VPN pode ficar mais cara",
       "category": "Internet",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "EU fine TikTok addictive design European Commission Digital Services Act",
+        "video_query_en": "Russia VPN internet control data traffic",
         "images": [
           {
-            "anchor": "A investigação que culminou nesta decisão drástica",
-            "query_en": "European Commission building Brussels"
+            "anchor": "Detalhes da proposta e limites de dados",
+            "query_en": "smartphone mobile data traffic connection"
           },
           {
-            "anchor": "Proteção de menores na plataforma",
-            "query_en": "TikTok app smartphone screen"
+            "anchor": "O impacto das redes virtuais privadas",
+            "query_en": "VPN symbol secure internet connection"
           },
           {
-            "anchor": "Transparência em publicidade",
-            "query_en": "Digital Services Act EU flag"
-          },
-          {
-            "anchor": "Acesso a dados para pesquisadores independentes",
-            "query_en": "Data research analytics screen"
-          },
-          {
-            "anchor": "Gerenciamento de riscos relacionados a design viciante",
-            "query_en": "Smartphone addiction concept"
+            "anchor": "O cenário regulatório russo",
+            "query_en": "server rack data center technology"
           }
         ]
       }
     },
     {
-      "id": "570813c6-84e8-45bf-bfac-cb2d215984ee",
-      "title": "Gerenciador de senhas 1Password sofre invasão através de processo seletivo falso",
-      "category": "Segurança",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "1Password security breach fake recruitment",
-        "images": [
-          {
-            "anchor": "O vetor do ataque por recrutamento falso",
-            "query_en": "cybersecurity phishing recruitment interview fake"
-          },
-          {
-            "anchor": "O ataque começou através de uma simulação de processo seletivo para atrair o funcionário.",
-            "query_en": "job interview fake laptop computer"
-          },
-          {
-            "anchor": "Resposta e impacto no ecossistema de segurança",
-            "query_en": "data privacy protection security shield lock"
-          }
-        ]
-      }
-    },
-    {
-      "id": "f10094a7-a34c-4927-acbf-d00ee61e19ff",
-      "title": "Tefal Dual Easy Fry: Fritadeira sem Óleo de Duas Câmeras em Promoção na Amazon",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Tefal Dual Easy Fry review airfryer",
-        "images": [
-          {
-            "anchor": "Versatilidade com Duas Gavetas Independentes",
-            "query_en": "Tefal Dual Easy Fry dual basket air fryer"
-          },
-          {
-            "anchor": "Preparo simultâneo de prato principal e acompanhamento",
-            "query_en": "air fryer cooking two different foods at once"
-          },
-          {
-            "anchor": "Economia e Acessibilidade no Mercado",
-            "query_en": "Amazon package delivery household appliances"
-          }
-        ]
-      }
-    },
-    {
-      "id": "8dd848a8-675f-41e4-92a8-00c57eab4896",
-      "title": "Gasspeicher: Bundesnetzagentur aconselha uso moderado de gás na Alemanha",
-      "category": "Empresas",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Bundesnetzagentur natural gas storage Germany winter",
-        "images": [
-          {
-            "anchor": "A situação crítica no Sul da Alemanha",
-            "query_en": "Germany natural gas storage facility pipeline infrastructure"
-          },
-          {
-            "anchor": "Medidas de precaução e infraestrutura energética",
-            "query_en": "natural gas meter heating system residential energy saving"
-          }
-        ]
-      }
-    },
-    {
-      "id": "c5ce69e0-85e9-4545-9cd1-b8c826082a6a",
-      "title": "Anzeige: Smart-Steckdose mit Matter-Unterst�tzung von Sonoff f�r unter 9 Euro",
-      "status": "error",
-      "error": "Categoria inválida retornada pelo Gemini: Smart Home"
-    },
-    {
-      "id": "38d87c63-3a31-4a21-9636-fa7e43d036e6",
-      "title": "Como funcionam os tokens: os blocos de construção da inteligência artificial",
-      "category": "Inteligência Artificial",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "how tokens work in artificial intelligence large language models",
-        "images": [
-          {
-            "anchor": "O conceito de tokens na computação moderna",
-            "query_en": "artificial intelligence neural network data processing visualization"
-          },
-          {
-            "anchor": "A divisão de textos e imagens",
-            "query_en": "multimodal AI tokenization text and image processing"
-          },
-          {
-            "anchor": "Limitações e impacto prático",
-            "query_en": "AI prompt engineering and context window limits"
-          }
-        ]
-      }
-    },
-    {
-      "id": "b49214dc-39ba-4fac-a401-054ac9370c25",
-      "title": "SSD Samsung 9100 Pro de 1 TByte com PCIe 5.0 aparece abaixo de 200 euros na Amazon",
+      "id": "c6218395-8920-4152-837e-d1f4f0f954bf",
+      "title": "MacBook Neo com chip do iPhone atinge menor preço em meses na Amazon",
       "category": "Computadores",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Samsung 9100 Pro PCIe 5.0 SSD review",
+        "video_query_en": "MacBook Neo Amazon discount and features",
         "images": [
           {
-            "anchor": "Contexto da oferta e disponibilidade",
-            "query_en": "Amazon website product page online shopping"
+            "anchor": "Desconto na Amazon",
+            "query_en": "Amazon warehouse logistics packaging"
           },
           {
-            "anchor": "Desempenho e especificações da Samsung 9100 Pro",
-            "query_en": "Samsung 9100 Pro NVMe M.2 SSD"
+            "anchor": "O poder do A18 Pro no chassi de alumínio",
+            "query_en": "MacBook aluminum laptop open"
           }
         ]
       }
     },
     {
-      "id": "0113a6be-acd5-4556-b372-776b1616b370",
-      "title": "Austrália avança na construção de novo espaçoporto na costa sul",
-      "category": "Ciência",
+      "id": "e77003be-fe51-4b42-9094-7c8addc01c2c",
+      "title": "Ucrânia apresenta sistema de câmera para rifle que permite mirar ao virar a esquina",
+      "category": "Segurança",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Australia spaceport rocket launch site southern coast",
+        "video_query_en": "Ukraine rifle camera corner shot technology",
         "images": [
           {
-            "anchor": "Mudanças regulatórias e cronograma",
-            "query_en": "Australian landscape southern coast nature"
+            "anchor": "O novo sistema de câmera para rifles",
+            "query_en": "military rifle camera tactical equipment"
           },
           {
-            "anchor": "Importância estratégica para o setor",
-            "query_en": "satellite launch pad futuristic spaceport"
+            "anchor": "Funcionamento e aplicação tática",
+            "query_en": "soldier aiming rifle around corner"
+          },
+          {
+            "anchor": "Contexto e repercussão",
+            "query_en": "ukraine conflict military technology"
           }
         ]
       }
     },
     {
-      "id": "12ddbba0-72f9-48a7-a62e-6031f9c4342f",
-      "title": "A Importância do Networking para Líderes de TI na Comunidade Golem",
+      "id": "1d509be1-58de-4c32-ada2-109c13bd818e",
+      "title": "Desenvolvimento de aplicativos com Vibe Coding e ChatGPT",
+      "category": "Inteligência Artificial",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "ChatGPT vibe coding application development workshop",
+        "images": [
+          {
+            "anchor": "O conceito de Vibe Coding",
+            "query_en": "artificial intelligence natural language coding interface"
+          },
+          {
+            "anchor": "O workshop online da Golem Karrierewelt",
+            "query_en": "online workshop coding screen tutorial"
+          }
+        ]
+      }
+    },
+    {
+      "id": "7e852df0-03e6-476e-8ff6-b6a5ac185c0f",
+      "title": "Expansão de TSMC, Micron e ASE impulsiona fornecedores de engenharia de semicondutores de Taiwan para o mercado dos Estados Unidos",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "IT leaders networking and management discussion",
+        "video_query_en": "TSMC Micron ASE fab engineering expansion US market",
         "images": [
           {
-            "anchor": "O Isolamento no Topo da Liderança Tecnológica",
-            "query_en": "tech executive working alone in office"
+            "anchor": "O panorama da expansão dos fabricantes de semicondutores",
+            "query_en": "TSMC semiconductor manufacturing cleanroom facility"
           },
           {
-            "anchor": "Conectando Profissionais na Comunidade Golem",
-            "query_en": "business professionals having a meeting in conference room"
+            "anchor": "O impacto na indústria de engenharia de Taiwan",
+            "query_en": "Taiwan semiconductor fab engineering construction"
+          }
+        ]
+      }
+    },
+    {
+      "id": "54ebe596-accb-4ccd-ae40-90cdeb200062",
+      "title": "Foxconn e a computação quântica: o verdadeiro valor na cadeia de suprimentos",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Foxconn quantum computing supply chain",
+        "images": [
+          {
+            "anchor": "A visão do Hon Hai Research Institute",
+            "query_en": "Dr Guin Dar Lin Hon Hai Research Institute"
+          },
+          {
+            "anchor": "Oportunidades na cadeia de suprimentos",
+            "query_en": "Foxconn quantum hardware manufacturing"
+          },
+          {
+            "anchor": "Desenvolvimento de hardware quântico escalável",
+            "query_en": "trapped ion quantum computing lab"
+          }
+        ]
+      }
+    },
+    {
+      "id": "480da710-58ea-495c-a7b5-356b32e29920",
+      "title": "Smart cockpits evolve into personal AI agents as ecosystem integration becomes key",
+      "category": "Inteligência Artificial",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "smart cockpit ai agent automotive 2030",
+        "images": [
+          {
+            "anchor": "A evolução dos cockpits inteligentes",
+            "query_en": "smart cockpit automotive interior display"
+          },
+          {
+            "anchor": "A importância da integração de ecossistemas",
+            "query_en": "AI defined vehicles ecosystem integration"
+          },
+          {
+            "anchor": "Expansão de serviços automotivos além da direção e do comando de voz básico",
+            "query_en": "automotive voice recognition smart dashboard"
+          },
+          {
+            "anchor": "Integração profunda com ecossistemas digitais e externos",
+            "query_en": "connected car digital ecosystem"
+          },
+          {
+            "anchor": "Transformação do painel em um assistente pessoal inteligente",
+            "query_en": "car personal ai assistant dashboard"
+          }
+        ]
+      }
+    },
+    {
+      "id": "41ead34c-aee6-4804-93b6-a8b8c479517c",
+      "title": "Como 2026 desenhou as linhas de batalha para a próxima década da indústria de videogames",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "video game industry trends 2026 analysis private equity AI",
+        "images": [
+          {
+            "anchor": "Mega-aquisições e o peso do capital privado",
+            "query_en": "EA headquarters video games building corporate"
+          },
+          {
+            "anchor": "A pressão de custos e a promessa da inteligência artificial",
+            "query_en": "game developers working in office computer monitors"
+          },
+          {
+            "anchor": "A revolta do consumidor contra a inteligência artificial",
+            "query_en": "gamer playing video game pc angry disappointed"
+          },
+          {
+            "anchor": "O choque de visões entre executivos e jogadores",
+            "query_en": "video game controller gaming setup moody lighting"
+          }
+        ]
+      }
+    },
+    {
+      "id": "48d575ac-cb62-482a-8c2f-44f80ad3ac12",
+      "title": "GTA 6 impulsiona índice de vendas no varejo do Reino Unido em novembro, aponta ONS",
+      "category": "Games",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Grand Theft Auto 6 UK retail sales boost November ONS",
+        "images": [
+          {
+            "anchor": "O impacto dos games no varejo britânico",
+            "query_en": "UK retail store shopping games video games"
+          },
+          {
+            "anchor": "Crescimento expressivo em hardware e acessórios",
+            "query_en": "gaming console controllers headsets hardware electronics store"
+          },
+          {
+            "anchor": "O desempenho de The Legend of Zelda: Ocarina of Time",
+            "query_en": "The Legend of Zelda Ocarina of Time remake game box"
+          }
+        ]
+      }
+    },
+    {
+      "id": "d9c29145-0321-415c-8b43-edd04ce3219a",
+      "title": "Filme live-action de The Legend of Zelda terá Nintendo Direct dedicado na próxima semana",
+      "category": "Filmes, Séries e Animações",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "The Legend of Zelda live action movie Nintendo Direct announcement",
+        "images": [
+          {
+            "anchor": "O que esperar da transmissão",
+            "query_en": "Benjamin Evan Ainsworth Link Zelda live action movie"
+          },
+          {
+            "anchor": "Lançamento nos cinemas",
+            "query_en": "The Legend of Zelda movie cinema release"
+          }
+        ]
+      }
+    },
+    {
+      "id": "6c749a20-9fb4-4d6f-bc7f-f86cdbfa6c91",
+      "title": "Sequência de 007 First Light é confirmada pela IO Interactive e Amazon MGM Studios",
+      "category": "Games",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "007 First Light gameplay trailer IO Interactive",
+        "images": [
+          {
+            "anchor": "O futuro da franquia nos videogames",
+            "query_en": "James Bond video game 007 concept art IO Interactive"
+          },
+          {
+            "anchor": "Uma história cinematográfica com ambientação global",
+            "query_en": "James Bond cinematic action scene video game"
+          },
+          {
+            "anchor": "Personagens marcantes e inesquecíveis",
+            "query_en": "James Bond characters video game render"
+          },
+          {
+            "anchor": "Grandes sequências de ação cinematográfica",
+            "query_en": "spy action video game shootout"
+          },
+          {
+            "anchor": "O uso clássico de engenhocas e dispositivos",
+            "query_en": "James Bond gadgets high tech"
+          },
+          {
+            "anchor": "Abordagem criativa e estratégica no núcleo da jogabilidade",
+            "query_en": "stealth strategy video game gameplay"
+          },
+          {
+            "anchor": "Declarações oficiais e parcerias",
+            "query_en": "Hakan Abrak IO Interactive CEO"
+          }
+        ]
+      }
+    },
+    {
+      "id": "16301159-5196-4762-a253-a4d79a9a81d7",
+      "title": "Nintendo comemora o sucesso do Switch 2 com vídeo retrospectivo dos melhores momentos de 2026",
+      "category": "Games",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Nintendo Switch 2 2026 highlights reel video",
+        "images": [
+          {
+            "anchor": "Uma viagem mês a mês pelo ecossistema Nintendo",
+            "query_en": "Nintendo Switch 2 console games 2026"
+          },
+          {
+            "anchor": "O forte apoio de produtoras parceiras e estúdios independentes",
+            "query_en": "Square Enix Capcom Nintendo Switch 2 games"
+          },
+          {
+            "anchor": "Expectativas elevadas para o futuro em 2027",
+            "query_en": "Metroid Ravenous Nintendo Switch 2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2b4bea85-a057-47d8-b6bf-be4e9dd0580d",
+      "title": "Atualização de Peak traz trava de FPS e melhorias para o Nintendo Switch 2",
+      "category": "Games",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Peak game Switch 2 update gameplay",
+        "images": [
+          {
+            "anchor": "Novidades exclusivas e correções para o Nintendo Switch 2",
+            "query_en": "Nintendo Switch 2 console"
+          },
+          {
+            "anchor": "Notas completas da atualização 3.2.0",
+            "query_en": "Peak co op climber game Aggro Crab"
+          },
+          {
+            "anchor": "Ajustes específicos para consoles e outras plataformas",
+            "query_en": "Xbox console gaming controller"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ea2b6c5c-dffe-4ca6-934b-ab0fef01dfea",
+      "title": "Smartwatch, anel inteligente ou pulseira? Os 5 rastreadores de fitness que não saem do meu pulso",
+      "category": "Smartphones",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "best fitness trackers 2026 review",
+        "images": [
+          {
+            "anchor": "Oura Ring 5: O equilíbrio entre joia e tecnologia",
+            "query_en": "Oura Ring 5 wearable"
+          },
+          {
+            "anchor": "Apple Watch Series 12: O parceiro de treino completo",
+            "query_en": "Apple Watch Series 12 fitness tracking"
+          },
+          {
+            "anchor": "Fitbit Air: A simplicidade sem tela",
+            "query_en": "Fitbit Air screenless tracker"
+          },
+          {
+            "anchor": "Galaxy Watch Ultra 2: O robusto para aventuras",
+            "query_en": "Samsung Galaxy Watch Ultra 2 trail running"
+          },
+          {
+            "anchor": "Menção honrosa: AirPods Pro 3",
+            "query_en": "Apple AirPods Pro 3 heart rate monitoring"
+          }
+        ]
+      }
+    },
+    {
+      "id": "7ae5df40-a45c-4892-b02b-a10b363adaaa",
+      "title": "Respostas do NYT Mini Crossword de sexta-feira, 18 de dezembro de 2026",
+      "category": "Games",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "NYT Mini Crossword gameplay solve",
+        "images": [
+          {
+            "anchor": "Respostas horizontais do Mini Crossword",
+            "query_en": "NYT Mini Crossword puzzle grid game"
+          },
+          {
+            "anchor": "Respostas verticais do Mini Crossword",
+            "query_en": "Crossword puzzle pen and paper solving"
+          }
+        ]
+      }
+    },
+    {
+      "id": "7774545d-d78c-4737-999b-21990dfebe3e",
+      "title": "Kodak SlideTag: o chaveiro inteligente que mistura porta-retratos e rastreador",
+      "category": "Smartphones",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Kodak SlideTag smart keychain tracker",
+        "images": [
+          {
+            "anchor": "Dupla função de rastreamento e exibição",
+            "query_en": "Kodak SlideTag E-Ink display keychain"
+          },
+          {
+            "anchor": "O mistério do formato blind box",
+            "query_en": "blind box packaging toy collectible"
+          }
+        ]
+      }
+    },
+    {
+      "id": "17c571d7-67c8-4067-a0a8-da5f7fed234d",
+      "title": "Denúncia na FAA aponta que sistema de inteligência artificial no controle de tráfego aéreo eleva risco de colisões entre aeronaves",
+      "category": "Segurança",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "FAA air traffic control AI system whistleblower",
+        "images": [
+          {
+            "anchor": "O funcionamento do sistema SMART",
+            "query_en": "air traffic control screen technology radar"
+          },
+          {
+            "anchor": "Riscos e confusão operacional",
+            "query_en": "air traffic controller working in radar room"
+          },
+          {
+            "anchor": "O alerta sobre o perigo de colisões",
+            "query_en": "commercial airplane cockpit flight deck"
+          },
+          {
+            "anchor": "A posição do sindicato dos controladores",
+            "query_en": "air traffic control tower professionals"
+          }
+        ]
+      }
+    },
+    {
+      "id": "623c2f7d-13a3-4c4b-ba3d-68afd384a565",
+      "title": "FDA aprova o primeiro exame de sangue para detectar múltiplos tipos de câncer",
+      "category": "Ciência",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "FDA approves first blood test to detect multiple cancers Galleri Grail",
+        "images": [
+          {
+            "anchor": "Detalhes do estudo e resultados de eficácia",
+            "query_en": "blood test laboratory cancer screening equipment"
+          },
+          {
+            "anchor": "Contexto histórico e comparações com casos passados",
+            "query_en": "medical research laboratory scientist analysis"
+          },
+          {
+            "anchor": "Opiniões da comunidade médica",
+            "query_en": "oncologist doctor consulting patient in clinic"
+          },
+          {
+            "anchor": "Riscos de falsas garantias e desdobramentos financeiros",
+            "query_en": "medical bill hospital cost healthcare insurance"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2a783efd-8ede-4ad1-95ca-9d18d7ba2a5a",
+      "title": "Avengers: Doomsday e o formato Infinity Vision são satirizados em Spaceballs: The New One",
+      "category": "Filmes, Séries e Animações",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Spaceballs The New One teaser trailer Avengers Doomsday Infinity Vision",
+        "images": [
+          {
+            "anchor": "O que é o Infinity Vision",
+            "query_en": "Avengers Doomsday movie theater screen IMAX"
+          },
+          {
+            "anchor": "A resposta de Spaceballs: The New One",
+            "query_en": "Rick Moranis Dark Helmet Spaceballs"
+          },
+          {
+            "anchor": "Participação especial e referências ao universo Marvel",
+            "query_en": "Josh Gad Keke Palmer Lewis Pullman"
+          }
+        ]
+      }
+    },
+    {
+      "id": "e208f40b-c06e-475d-8878-7f1271f4b12e",
+      "title": "Mark Meer, a voz do Comandante Shepard em Mass Effect, queria apenas dublar um alienígena",
+      "category": "Games",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "Mark Meer Mass Effect Commander Shepard interview",
+        "images": [
+          {
+            "anchor": "Os primeiros passos na BioWare",
+            "query_en": "Mark Meer Mass Effect actor"
+          },
+          {
+            "anchor": "A mudança de rumo para o protagonismo",
+            "query_en": "Commander Shepard Mass Effect male"
+          },
+          {
+            "anchor": "O destino das gravações iniciais",
+            "query_en": "Mass Effect Salarian alien"
           }
         ]
       }
@@ -640,144 +750,92 @@
       "error": "Categoria inválida retornada pelo Gemini: Séries e Animações"
     },
     {
-      "id": "3f7bd2aa-30e7-4889-8185-ba3cf3c4ccba",
-      "title": "Apple torna obrigatória a submissão de capturas de tela para o 'iPhone Duo' na App Store a partir de abril de 2027",
+      "id": "921b4cf7-1ace-49f7-9366-544e29f9aeb4",
+      "title": "ADATA registra receita recorde no terceiro trimestre de 2026 impulsionada pela alta de preços das memórias",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Apple App Store submission guidelines update 2027",
+        "video_query_en": "ADATA memory revenue 2026 semiconductor market",
         "images": [
           {
-            "anchor": "Nova exigência para desenvolvedores na App Store",
-            "query_en": "Apple App Store developer submission interface"
+            "anchor": "Crescimento expressivo no terceiro trimestre de 2026",
+            "query_en": "ADATA technology corporate office building Taipei Taiwan"
           },
           {
-            "anchor": "Impacto no ciclo de vida dos aplicativos",
-            "query_en": "Apple iPhone app store update process"
-          },
-          {
-            "anchor": "Preparação para o futuro do hardware",
-            "query_en": "Apple foldable smartphone concept"
-          },
-          {
-            "anchor": "Processo de revisão e conformidade",
-            "query_en": "Apple App Store review guidelines"
+            "anchor": "Desempenho mensal e ajustes estratégicos",
+            "query_en": "Computer memory RAM modules manufacturing assembly line"
           }
         ]
       }
     },
     {
-      "id": "f4db43d5-f857-4022-bec7-7a384e9c9ed7",
-      "title": "SoftBank reduz preço do OPPO Reno15 A na Y!mobile com portabilidade e pacote M/L",
-      "category": "Smartphones",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "OPPO Reno15 A review Y mobile",
-        "images": [
-          {
-            "anchor": "Oferta promocional na Y!mobile Online Store",
-            "query_en": "Y mobile store signboard Japan"
-          },
-          {
-            "anchor": "Condições e requisitos para o desconto",
-            "query_en": "Japanese smartphone shop counter"
-          },
-          {
-            "anchor": "Posicionamento de mercado do aparelho",
-            "query_en": "OPPO smartphone display device"
-          }
-        ]
-      }
-    },
-    {
-      "id": "2e9534d2-6277-4fab-b56d-33062ff97cde",
-      "title": "Incidente de Segurança afeta o Rakuten Drive com 15.382 registros de dados acessados",
-      "category": "Segurança",
-      "status": "review",
-      "media_search_terms": {
-        "video_query_en": "Rakuten Drive security breach data leak cloud storage",
-        "images": [
-          {
-            "anchor": "Detalhes do impacto e dados comprometidos",
-            "query_en": "cybersecurity data leak database breach analysis"
-          },
-          {
-            "anchor": "15.382 registros de dados salvos no sistema foram visualizados de forma não autorizada pelos invasores.",
-            "query_en": "cloud storage data security warning screen"
-          },
-          {
-            "anchor": "313 senhas de usuários também foram acessadas durante a brecha de segurança.",
-            "query_en": "password security breach hacker warning"
-          },
-          {
-            "anchor": "Informações de membros e cadastros vinculados à plataforma foram expostas ao longo do incidente.",
-            "query_en": "user account data privacy protection shield"
-          },
-          {
-            "anchor": "Resposta da empresa e medidas de contenção",
-            "query_en": "IT security team monitoring network infrastructure"
-          }
-        ]
-      }
-    },
-    {
-      "id": "c588d10d-4486-49d6-b53a-169c8c76986e",
-      "title": "Note registra lucro operacional 6,7 vezes maior no acumulado de 3 trimestres impulsionado por IA",
+      "id": "35c279d5-6a01-4d1f-90e0-ba642b71be24",
+      "title": "Ações da Cerebras se recuperam após Sam Altman confirmar parceria com a OpenAI",
       "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "Note AI efficiency corporate results business growth",
+        "video_query_en": "Cerebras stock Sam Altman OpenAI partnership",
         "images": [
           {
-            "anchor": "Eficiência impulsionada por inteligência artificial",
-            "query_en": "artificial intelligence corporate office technology business workflow"
+            "anchor": "Reação do mercado após declarações de Sam Altman",
+            "query_en": "Sam Altman OpenAI CEO portrait"
           },
           {
-            "anchor": "Impactos na gestão de recursos humanos",
-            "query_en": "business analytics dashboard team efficiency corporate management"
+            "anchor": "O impacto de relatórios anteriores na bolsa",
+            "query_en": "Stock market trading floor charts"
+          },
+          {
+            "anchor": "Desafios estruturais e dependência de grandes clientes",
+            "query_en": "Advanced computer semiconductor chips manufacturing"
           }
         ]
       }
     },
     {
-      "id": "aeb6d7b9-e4eb-473e-80a1-82ae20bad08a",
-      "title": "Vazamento de dados de usuários do sistema nimoca após acesso não autorizado",
-      "category": "Segurança",
+      "id": "f12780fa-a252-4c66-8191-a5cf47559dba",
+      "title": "Movimentação em torno do plano Terafab de Elon Musk e TSMC acelera cadeia de suprimentos em Taiwan rumo ao Texas",
+      "category": "Empresas",
       "status": "review",
       "media_search_terms": {
-        "video_query_en": "nimoca data breach public transportation security Japan",
+        "video_query_en": "TSMC Texas expansion semiconductor supply chain",
         "images": [
           {
-            "anchor": "Detalhes do Vazamento de Dados",
-            "query_en": "data breach cybersecurity security vulnerability analysis"
+            "anchor": "A Corrida para o Texas",
+            "query_en": "TSMC manufacturing facility semiconductor cleanroom"
           },
           {
-            "anchor": "Quantidade de registros afetados: 521 casos de informações de usuários foram vazados.",
-            "query_en": "cyber security warning alert screen"
-          },
+            "anchor": "O Impacto no Setor de Tecnologia",
+            "query_en": "Texas semiconductor manufacturing plant construction"
+          }
+        ]
+      }
+    },
+    {
+      "id": "87f259df-1e0c-4a8f-8f21-944f1a182278",
+      "title": "LG fecha acordo de 5GW para fornecimento de resfriamento em data centers na América do Norte",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "LG Electronics data center cooling chillers",
+        "images": [
           {
-            "anchor": "Origem da descoberta: Consultas e reclamações direcionadas ao call center relatando recebimento de e-mails indesejados.",
-            "query_en": "customer support call center agent computer"
-          },
+            "anchor": "Expansão no mercado norte-americano",
+            "query_en": "LG Electronics data center cooling system chiller"
+          }
+        ]
+      }
+    },
+    {
+      "id": "14cd053b-1a2c-42dd-b39e-87e6c2a15b17",
+      "title": "BenQ Materials expande a sua atuação no mercado de têxteis circulares com a marca Xpore",
+      "category": "Empresas",
+      "status": "review",
+      "media_search_terms": {
+        "video_query_en": "BenQ Materials Xpore TITAS 2026 eco-friendly fabric",
+        "images": [
           {
-            "anchor": "Causa principal: Acesso não autorizado de terceiros direcionado especificamente ao serviço de consulta de histórico de uso.",
-            "query_en": "unauthorized access cybersecurity threat alert"
-          },
-          {
-            "anchor": "Medidas e Recomendações aos Usuários",
-            "query_en": "user account security protection settings"
-          },
-          {
-            "anchor": "Verificação de e-mails: Usuários devem ficar atentos a mensagens suspeitas ou que aleguem proveniência da central do nimoca.",
-            "query_en": "phishing email scam warning security"
-          },
-          {
-            "anchor": "Contato com o suporte: Recomenda-se relatar qualquer comunicação anômala diretamente aos canais oficiais de atendimento.",
-            "query_en": "customer service support help desk"
-          },
-          {
-            "anchor": "Monitoramento de contas: Acompanhar o histórico de transações e consultas para identificar eventuais movimentações ou acessos atípicos.",
-            "query_en": "financial transaction history monitoring dashboard"
+            "anchor": "Tecnologias e linhas apresentadas",
+            "query_en": "Taipei Innovative Textile Application Show exhibition booth"
           }
         ]
       }
